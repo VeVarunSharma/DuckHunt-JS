@@ -63,18 +63,18 @@
 /******/ 	__webpack_require__.p = "";
 /******/
 /******/ 	// Load entry module and return exports
-/******/ 	return __webpack_require__(__webpack_require__.s = 314);
+/******/ 	return __webpack_require__(__webpack_require__.s = 701);
 /******/ })
 /************************************************************************/
 /******/ ([
 /* 0 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseMatches = __webpack_require__(188),
-    baseMatchesProperty = __webpack_require__(189),
+var baseMatches = __webpack_require__(187),
+    baseMatchesProperty = __webpack_require__(188),
     identity = __webpack_require__(33),
-    isArray = __webpack_require__(3),
-    property = __webpack_require__(255);
+    isArray = __webpack_require__(2),
+    property = __webpack_require__(254);
 
 /**
  * The base implementation of `_.iteratee`.
@@ -108,8 +108,8 @@ module.exports = baseIteratee;
 /***/ (function(module, exports, __webpack_require__) {
 
 var identity = __webpack_require__(33),
-    overRest = __webpack_require__(228),
-    setToString = __webpack_require__(135);
+    overRest = __webpack_require__(227),
+    setToString = __webpack_require__(133);
 
 /**
  * The base implementation of `_.rest` which doesn't validate or coerce arguments.
@@ -128,6 +128,38 @@ module.exports = baseRest;
 
 /***/ }),
 /* 2 */
+/***/ (function(module, exports) {
+
+/**
+ * Checks if `value` is classified as an `Array` object.
+ *
+ * @static
+ * @memberOf _
+ * @since 0.1.0
+ * @category Lang
+ * @param {*} value The value to check.
+ * @returns {boolean} Returns `true` if `value` is an array, else `false`.
+ * @example
+ *
+ * _.isArray([1, 2, 3]);
+ * // => true
+ *
+ * _.isArray(document.body.children);
+ * // => false
+ *
+ * _.isArray('abc');
+ * // => false
+ *
+ * _.isArray(_.noop);
+ * // => false
+ */
+var isArray = Array.isArray;
+
+module.exports = isArray;
+
+
+/***/ }),
+/* 3 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -475,38 +507,6 @@ var UPDATE_PRIORITY = exports.UPDATE_PRIORITY = {
 //# sourceMappingURL=const.js.map
 
 /***/ }),
-/* 3 */
-/***/ (function(module, exports) {
-
-/**
- * Checks if `value` is classified as an `Array` object.
- *
- * @static
- * @memberOf _
- * @since 0.1.0
- * @category Lang
- * @param {*} value The value to check.
- * @returns {boolean} Returns `true` if `value` is an array, else `false`.
- * @example
- *
- * _.isArray([1, 2, 3]);
- * // => true
- *
- * _.isArray(document.body.children);
- * // => false
- *
- * _.isArray('abc');
- * // => false
- *
- * _.isArray(_.noop);
- * // => false
- */
-var isArray = Array.isArray;
-
-module.exports = isArray;
-
-
-/***/ }),
 /* 4 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -516,7 +516,7 @@ module.exports = isArray;
 exports.__esModule = true;
 exports.autoDetectRenderer = exports.Application = exports.Filter = exports.SpriteMaskFilter = exports.Quad = exports.RenderTarget = exports.ObjectRenderer = exports.WebGLManager = exports.Shader = exports.CanvasRenderTarget = exports.TextureUvs = exports.VideoBaseTexture = exports.BaseRenderTexture = exports.RenderTexture = exports.BaseTexture = exports.TextureMatrix = exports.Texture = exports.Spritesheet = exports.CanvasGraphicsRenderer = exports.GraphicsRenderer = exports.GraphicsData = exports.Graphics = exports.TextMetrics = exports.TextStyle = exports.Text = exports.SpriteRenderer = exports.CanvasTinter = exports.CanvasSpriteRenderer = exports.Sprite = exports.TransformBase = exports.TransformStatic = exports.Transform = exports.Container = exports.DisplayObject = exports.Bounds = exports.glCore = exports.WebGLRenderer = exports.CanvasRenderer = exports.ticker = exports.utils = exports.settings = undefined;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 Object.keys(_const).forEach(function (key) {
   if (key === "default" || key === "__esModule") return;
@@ -549,7 +549,7 @@ Object.defineProperty(exports, 'glCore', {
   }
 });
 
-var _Bounds = __webpack_require__(148);
+var _Bounds = __webpack_require__(146);
 
 Object.defineProperty(exports, 'Bounds', {
   enumerable: true,
@@ -558,7 +558,7 @@ Object.defineProperty(exports, 'Bounds', {
   }
 });
 
-var _DisplayObject = __webpack_require__(276);
+var _DisplayObject = __webpack_require__(275);
 
 Object.defineProperty(exports, 'DisplayObject', {
   enumerable: true,
@@ -576,7 +576,7 @@ Object.defineProperty(exports, 'Container', {
   }
 });
 
-var _Transform = __webpack_require__(277);
+var _Transform = __webpack_require__(276);
 
 Object.defineProperty(exports, 'Transform', {
   enumerable: true,
@@ -585,7 +585,7 @@ Object.defineProperty(exports, 'Transform', {
   }
 });
 
-var _TransformStatic = __webpack_require__(278);
+var _TransformStatic = __webpack_require__(277);
 
 Object.defineProperty(exports, 'TransformStatic', {
   enumerable: true,
@@ -594,7 +594,7 @@ Object.defineProperty(exports, 'TransformStatic', {
   }
 });
 
-var _TransformBase = __webpack_require__(149);
+var _TransformBase = __webpack_require__(147);
 
 Object.defineProperty(exports, 'TransformBase', {
   enumerable: true,
@@ -603,7 +603,7 @@ Object.defineProperty(exports, 'TransformBase', {
   }
 });
 
-var _Sprite = __webpack_require__(153);
+var _Sprite = __webpack_require__(151);
 
 Object.defineProperty(exports, 'Sprite', {
   enumerable: true,
@@ -612,7 +612,7 @@ Object.defineProperty(exports, 'Sprite', {
   }
 });
 
-var _CanvasSpriteRenderer = __webpack_require__(641);
+var _CanvasSpriteRenderer = __webpack_require__(637);
 
 Object.defineProperty(exports, 'CanvasSpriteRenderer', {
   enumerable: true,
@@ -621,7 +621,7 @@ Object.defineProperty(exports, 'CanvasSpriteRenderer', {
   }
 });
 
-var _CanvasTinter = __webpack_require__(98);
+var _CanvasTinter = __webpack_require__(99);
 
 Object.defineProperty(exports, 'CanvasTinter', {
   enumerable: true,
@@ -630,7 +630,7 @@ Object.defineProperty(exports, 'CanvasTinter', {
   }
 });
 
-var _SpriteRenderer = __webpack_require__(643);
+var _SpriteRenderer = __webpack_require__(639);
 
 Object.defineProperty(exports, 'SpriteRenderer', {
   enumerable: true,
@@ -639,7 +639,7 @@ Object.defineProperty(exports, 'SpriteRenderer', {
   }
 });
 
-var _Text = __webpack_require__(645);
+var _Text = __webpack_require__(641);
 
 Object.defineProperty(exports, 'Text', {
   enumerable: true,
@@ -648,7 +648,7 @@ Object.defineProperty(exports, 'Text', {
   }
 });
 
-var _TextStyle = __webpack_require__(289);
+var _TextStyle = __webpack_require__(288);
 
 Object.defineProperty(exports, 'TextStyle', {
   enumerable: true,
@@ -657,7 +657,7 @@ Object.defineProperty(exports, 'TextStyle', {
   }
 });
 
-var _TextMetrics = __webpack_require__(288);
+var _TextMetrics = __webpack_require__(287);
 
 Object.defineProperty(exports, 'TextMetrics', {
   enumerable: true,
@@ -666,7 +666,7 @@ Object.defineProperty(exports, 'TextMetrics', {
   }
 });
 
-var _Graphics = __webpack_require__(613);
+var _Graphics = __webpack_require__(609);
 
 Object.defineProperty(exports, 'Graphics', {
   enumerable: true,
@@ -675,7 +675,7 @@ Object.defineProperty(exports, 'Graphics', {
   }
 });
 
-var _GraphicsData = __webpack_require__(279);
+var _GraphicsData = __webpack_require__(278);
 
 Object.defineProperty(exports, 'GraphicsData', {
   enumerable: true,
@@ -684,7 +684,7 @@ Object.defineProperty(exports, 'GraphicsData', {
   }
 });
 
-var _GraphicsRenderer = __webpack_require__(616);
+var _GraphicsRenderer = __webpack_require__(612);
 
 Object.defineProperty(exports, 'GraphicsRenderer', {
   enumerable: true,
@@ -693,7 +693,7 @@ Object.defineProperty(exports, 'GraphicsRenderer', {
   }
 });
 
-var _CanvasGraphicsRenderer = __webpack_require__(614);
+var _CanvasGraphicsRenderer = __webpack_require__(610);
 
 Object.defineProperty(exports, 'CanvasGraphicsRenderer', {
   enumerable: true,
@@ -702,7 +702,7 @@ Object.defineProperty(exports, 'CanvasGraphicsRenderer', {
   }
 });
 
-var _Spritesheet = __webpack_require__(646);
+var _Spritesheet = __webpack_require__(642);
 
 Object.defineProperty(exports, 'Spritesheet', {
   enumerable: true,
@@ -720,7 +720,7 @@ Object.defineProperty(exports, 'Texture', {
   }
 });
 
-var _TextureMatrix = __webpack_require__(291);
+var _TextureMatrix = __webpack_require__(290);
 
 Object.defineProperty(exports, 'TextureMatrix', {
   enumerable: true,
@@ -738,7 +738,7 @@ Object.defineProperty(exports, 'BaseTexture', {
   }
 });
 
-var _RenderTexture = __webpack_require__(154);
+var _RenderTexture = __webpack_require__(152);
 
 Object.defineProperty(exports, 'RenderTexture', {
   enumerable: true,
@@ -747,7 +747,7 @@ Object.defineProperty(exports, 'RenderTexture', {
   }
 });
 
-var _BaseRenderTexture = __webpack_require__(290);
+var _BaseRenderTexture = __webpack_require__(289);
 
 Object.defineProperty(exports, 'BaseRenderTexture', {
   enumerable: true,
@@ -756,7 +756,7 @@ Object.defineProperty(exports, 'BaseRenderTexture', {
   }
 });
 
-var _VideoBaseTexture = __webpack_require__(293);
+var _VideoBaseTexture = __webpack_require__(292);
 
 Object.defineProperty(exports, 'VideoBaseTexture', {
   enumerable: true,
@@ -765,7 +765,7 @@ Object.defineProperty(exports, 'VideoBaseTexture', {
   }
 });
 
-var _TextureUvs = __webpack_require__(292);
+var _TextureUvs = __webpack_require__(291);
 
 Object.defineProperty(exports, 'TextureUvs', {
   enumerable: true,
@@ -774,7 +774,7 @@ Object.defineProperty(exports, 'TextureUvs', {
   }
 });
 
-var _CanvasRenderTarget = __webpack_require__(283);
+var _CanvasRenderTarget = __webpack_require__(282);
 
 Object.defineProperty(exports, 'CanvasRenderTarget', {
   enumerable: true,
@@ -801,7 +801,7 @@ Object.defineProperty(exports, 'WebGLManager', {
   }
 });
 
-var _ObjectRenderer = __webpack_require__(96);
+var _ObjectRenderer = __webpack_require__(97);
 
 Object.defineProperty(exports, 'ObjectRenderer', {
   enumerable: true,
@@ -810,7 +810,7 @@ Object.defineProperty(exports, 'ObjectRenderer', {
   }
 });
 
-var _RenderTarget = __webpack_require__(97);
+var _RenderTarget = __webpack_require__(98);
 
 Object.defineProperty(exports, 'RenderTarget', {
   enumerable: true,
@@ -819,7 +819,7 @@ Object.defineProperty(exports, 'RenderTarget', {
   }
 });
 
-var _Quad = __webpack_require__(287);
+var _Quad = __webpack_require__(286);
 
 Object.defineProperty(exports, 'Quad', {
   enumerable: true,
@@ -828,7 +828,7 @@ Object.defineProperty(exports, 'Quad', {
   }
 });
 
-var _SpriteMaskFilter = __webpack_require__(286);
+var _SpriteMaskFilter = __webpack_require__(285);
 
 Object.defineProperty(exports, 'SpriteMaskFilter', {
   enumerable: true,
@@ -837,7 +837,7 @@ Object.defineProperty(exports, 'SpriteMaskFilter', {
   }
 });
 
-var _Filter = __webpack_require__(285);
+var _Filter = __webpack_require__(284);
 
 Object.defineProperty(exports, 'Filter', {
   enumerable: true,
@@ -846,7 +846,7 @@ Object.defineProperty(exports, 'Filter', {
   }
 });
 
-var _Application = __webpack_require__(274);
+var _Application = __webpack_require__(273);
 
 Object.defineProperty(exports, 'Application', {
   enumerable: true,
@@ -855,7 +855,7 @@ Object.defineProperty(exports, 'Application', {
   }
 });
 
-var _autoDetectRenderer = __webpack_require__(275);
+var _autoDetectRenderer = __webpack_require__(274);
 
 Object.defineProperty(exports, 'autoDetectRenderer', {
   enumerable: true,
@@ -868,7 +868,7 @@ var _utils = __webpack_require__(5);
 
 var utils = _interopRequireWildcard(_utils);
 
-var _ticker = __webpack_require__(155);
+var _ticker = __webpack_require__(153);
 
 var ticker = _interopRequireWildcard(_ticker);
 
@@ -880,7 +880,7 @@ var _CanvasRenderer = __webpack_require__(67);
 
 var _CanvasRenderer2 = _interopRequireDefault(_CanvasRenderer);
 
-var _WebGLRenderer = __webpack_require__(95);
+var _WebGLRenderer = __webpack_require__(96);
 
 var _WebGLRenderer2 = _interopRequireDefault(_WebGLRenderer);
 
@@ -925,7 +925,7 @@ exports.premultiplyTint = premultiplyTint;
 exports.premultiplyRgba = premultiplyRgba;
 exports.premultiplyTintToRgba = premultiplyTintToRgba;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -935,27 +935,27 @@ var _eventemitter = __webpack_require__(43);
 
 var _eventemitter2 = _interopRequireDefault(_eventemitter);
 
-var _pluginTarget = __webpack_require__(653);
+var _pluginTarget = __webpack_require__(649);
 
 var _pluginTarget2 = _interopRequireDefault(_pluginTarget);
 
-var _mixin = __webpack_require__(652);
+var _mixin = __webpack_require__(648);
 
 var mixins = _interopRequireWildcard(_mixin);
 
-var _ismobilejs = __webpack_require__(106);
+var _ismobilejs = __webpack_require__(104);
 
 var isMobile = _interopRequireWildcard(_ismobilejs);
 
-var _removeArrayItems = __webpack_require__(700);
+var _removeArrayItems = __webpack_require__(696);
 
 var _removeArrayItems2 = _interopRequireDefault(_removeArrayItems);
 
-var _mapPremultipliedBlendModes = __webpack_require__(650);
+var _mapPremultipliedBlendModes = __webpack_require__(646);
 
 var _mapPremultipliedBlendModes2 = _interopRequireDefault(_mapPremultipliedBlendModes);
 
-var _earcut = __webpack_require__(104);
+var _earcut = __webpack_require__(102);
 
 var _earcut2 = _interopRequireDefault(_earcut);
 
@@ -1389,7 +1389,7 @@ function premultiplyTintToRgba(tint, alpha, out, premultiply) {
 /* 6 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toFinite = __webpack_require__(93);
+var toFinite = __webpack_require__(94);
 
 /**
  * Converts `value` to an integer.
@@ -1463,11 +1463,11 @@ module.exports = arrayMap;
 
 exports.__esModule = true;
 
-var _maxRecommendedTextures = __webpack_require__(651);
+var _maxRecommendedTextures = __webpack_require__(647);
 
 var _maxRecommendedTextures2 = _interopRequireDefault(_maxRecommendedTextures);
 
-var _canUploadSameBuffer = __webpack_require__(649);
+var _canUploadSameBuffer = __webpack_require__(645);
 
 var _canUploadSameBuffer2 = _interopRequireDefault(_canUploadSameBuffer);
 
@@ -1750,7 +1750,7 @@ module.exports = isObject;
 
 exports.__esModule = true;
 
-var _Point = __webpack_require__(151);
+var _Point = __webpack_require__(149);
 
 Object.defineProperty(exports, 'Point', {
   enumerable: true,
@@ -1759,7 +1759,7 @@ Object.defineProperty(exports, 'Point', {
   }
 });
 
-var _ObservablePoint = __webpack_require__(281);
+var _ObservablePoint = __webpack_require__(280);
 
 Object.defineProperty(exports, 'ObservablePoint', {
   enumerable: true,
@@ -1768,7 +1768,7 @@ Object.defineProperty(exports, 'ObservablePoint', {
   }
 });
 
-var _Matrix = __webpack_require__(150);
+var _Matrix = __webpack_require__(148);
 
 Object.defineProperty(exports, 'Matrix', {
   enumerable: true,
@@ -1777,7 +1777,7 @@ Object.defineProperty(exports, 'Matrix', {
   }
 });
 
-var _GroupD = __webpack_require__(280);
+var _GroupD = __webpack_require__(279);
 
 Object.defineProperty(exports, 'GroupD8', {
   enumerable: true,
@@ -1786,7 +1786,7 @@ Object.defineProperty(exports, 'GroupD8', {
   }
 });
 
-var _Circle = __webpack_require__(623);
+var _Circle = __webpack_require__(619);
 
 Object.defineProperty(exports, 'Circle', {
   enumerable: true,
@@ -1795,7 +1795,7 @@ Object.defineProperty(exports, 'Circle', {
   }
 });
 
-var _Ellipse = __webpack_require__(624);
+var _Ellipse = __webpack_require__(620);
 
 Object.defineProperty(exports, 'Ellipse', {
   enumerable: true,
@@ -1804,7 +1804,7 @@ Object.defineProperty(exports, 'Ellipse', {
   }
 });
 
-var _Polygon = __webpack_require__(625);
+var _Polygon = __webpack_require__(621);
 
 Object.defineProperty(exports, 'Polygon', {
   enumerable: true,
@@ -1813,7 +1813,7 @@ Object.defineProperty(exports, 'Polygon', {
   }
 });
 
-var _Rectangle = __webpack_require__(152);
+var _Rectangle = __webpack_require__(150);
 
 Object.defineProperty(exports, 'Rectangle', {
   enumerable: true,
@@ -1822,7 +1822,7 @@ Object.defineProperty(exports, 'Rectangle', {
   }
 });
 
-var _RoundedRectangle = __webpack_require__(626);
+var _RoundedRectangle = __webpack_require__(622);
 
 Object.defineProperty(exports, 'RoundedRectangle', {
   enumerable: true,
@@ -1838,8 +1838,8 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 /* 11 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayPush = __webpack_require__(51),
-    isFlattenable = __webpack_require__(398);
+var arrayPush = __webpack_require__(52),
+    isFlattenable = __webpack_require__(393);
 
 /**
  * The base implementation of `_.flatten` with support for restricting flattening.
@@ -1882,7 +1882,7 @@ module.exports = baseFlatten;
 /* 12 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var freeGlobal = __webpack_require__(216);
+var freeGlobal = __webpack_require__(215);
 
 /** Detect free variable `self`. */
 var freeSelf = typeof self == 'object' && self && self.Object === Object && self;
@@ -1897,8 +1897,8 @@ module.exports = root;
 /* 13 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayLikeKeys = __webpack_require__(173),
-    baseKeys = __webpack_require__(186),
+var arrayLikeKeys = __webpack_require__(172),
+    baseKeys = __webpack_require__(185),
     isArrayLike = __webpack_require__(22);
 
 /**
@@ -1940,6 +1940,44 @@ module.exports = keys;
 /* 14 */
 /***/ (function(module, exports, __webpack_require__) {
 
+var arrayLikeKeys = __webpack_require__(172),
+    baseKeysIn = __webpack_require__(348),
+    isArrayLike = __webpack_require__(22);
+
+/**
+ * Creates an array of the own and inherited enumerable property names of `object`.
+ *
+ * **Note:** Non-object values are coerced to objects.
+ *
+ * @static
+ * @memberOf _
+ * @since 3.0.0
+ * @category Object
+ * @param {Object} object The object to query.
+ * @returns {Array} Returns the array of property names.
+ * @example
+ *
+ * function Foo() {
+ *   this.a = 1;
+ *   this.b = 2;
+ * }
+ *
+ * Foo.prototype.c = 3;
+ *
+ * _.keysIn(new Foo);
+ * // => ['a', 'b', 'c'] (iteration order is not guaranteed)
+ */
+function keysIn(object) {
+  return isArrayLike(object) ? arrayLikeKeys(object, true) : baseKeysIn(object);
+}
+
+module.exports = keysIn;
+
+
+/***/ }),
+/* 15 */
+/***/ (function(module, exports, __webpack_require__) {
+
 var isArrayLike = __webpack_require__(22),
     isObjectLike = __webpack_require__(17);
 
@@ -1973,44 +2011,6 @@ function isArrayLikeObject(value) {
 }
 
 module.exports = isArrayLikeObject;
-
-
-/***/ }),
-/* 15 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var arrayLikeKeys = __webpack_require__(173),
-    baseKeysIn = __webpack_require__(354),
-    isArrayLike = __webpack_require__(22);
-
-/**
- * Creates an array of the own and inherited enumerable property names of `object`.
- *
- * **Note:** Non-object values are coerced to objects.
- *
- * @static
- * @memberOf _
- * @since 3.0.0
- * @category Object
- * @param {Object} object The object to query.
- * @returns {Array} Returns the array of property names.
- * @example
- *
- * function Foo() {
- *   this.a = 1;
- *   this.b = 2;
- * }
- *
- * Foo.prototype.c = 3;
- *
- * _.keysIn(new Foo);
- * // => ['a', 'b', 'c'] (iteration order is not guaranteed)
- */
-function keysIn(object) {
-  return isArrayLike(object) ? arrayLikeKeys(object, true) : baseKeysIn(object);
-}
-
-module.exports = keysIn;
 
 
 /***/ }),
@@ -2080,14 +2080,14 @@ module.exports = isObjectLike;
 /***/ (function(module, exports, __webpack_require__) {
 
 var gl = {
-    createContext:          __webpack_require__(609),
-    setVertexAttribArrays:  __webpack_require__(265),
-    GLBuffer:               __webpack_require__(605),
-    GLFramebuffer:          __webpack_require__(606),
-    GLShader:               __webpack_require__(607),
-    GLTexture:              __webpack_require__(264),
-    VertexArrayObject:      __webpack_require__(608),
-    shader:                 __webpack_require__(610)
+    createContext:          __webpack_require__(605),
+    setVertexAttribArrays:  __webpack_require__(264),
+    GLBuffer:               __webpack_require__(601),
+    GLFramebuffer:          __webpack_require__(602),
+    GLShader:               __webpack_require__(603),
+    GLTexture:              __webpack_require__(263),
+    VertexArrayObject:      __webpack_require__(604),
+    shader:                 __webpack_require__(606)
 };
 
 // Export for Node-compatible environments
@@ -2111,7 +2111,7 @@ if (typeof window !== 'undefined')
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* WEBPACK VAR INJECTION */(function(module, global) {/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return TweenLite; });
+/* WEBPACK VAR INJECTION */(function(module, global) {/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "c", function() { return TweenLite; });
 /*!
  * VERSION: 1.20.5
  * DATE: 2018-05-21
@@ -2133,7 +2133,7 @@ if (typeof window !== 'undefined')
 	- remove the "export to multiple environments" in Definition().
  */
 const _gsScope = (typeof(window) !== "undefined") ? window : (typeof(module) !== "undefined" && module.exports && typeof(global) !== "undefined") ? global : this;
-/* harmony export (immutable) */ __webpack_exports__["j"] = _gsScope;
+/* harmony export (immutable) */ __webpack_exports__["a"] = _gsScope;
 
 
 const TweenLite = (function(window, moduleName) {
@@ -4080,33 +4080,33 @@ const TweenLite = (function(window, moduleName) {
 const gs = _gsScope.com.greensock;
 
 const SimpleTimeline = gs.core.SimpleTimeline;
-/* harmony export (immutable) */ __webpack_exports__["k"] = SimpleTimeline;
+/* harmony export (immutable) */ __webpack_exports__["b"] = SimpleTimeline;
 
 const Animation = gs.core.Animation;
-/* harmony export (immutable) */ __webpack_exports__["l"] = Animation;
+/* harmony export (immutable) */ __webpack_exports__["d"] = Animation;
 
 const {Ease, Linear, Power0, Power1, Power2, Power3, Power4, TweenPlugin} = _gsScope;
-/* harmony export (immutable) */ __webpack_exports__["c"] = Ease;
+/* harmony export (immutable) */ __webpack_exports__["e"] = Ease;
 
-/* harmony export (immutable) */ __webpack_exports__["i"] = Linear;
+/* unused harmony export Linear */
 
-/* harmony export (immutable) */ __webpack_exports__["d"] = Power0;
+/* unused harmony export Power0 */
 
-/* harmony export (immutable) */ __webpack_exports__["e"] = Power1;
+/* unused harmony export Power1 */
 
-/* harmony export (immutable) */ __webpack_exports__["f"] = Power2;
+/* unused harmony export Power2 */
 
-/* harmony export (immutable) */ __webpack_exports__["g"] = Power3;
+/* unused harmony export Power3 */
 
-/* harmony export (immutable) */ __webpack_exports__["h"] = Power4;
+/* unused harmony export Power4 */
 
-/* harmony export (immutable) */ __webpack_exports__["b"] = TweenPlugin;
+/* harmony export (immutable) */ __webpack_exports__["f"] = TweenPlugin;
 
 const EventDispatcher = gs.events.EventDispatcher;
 /* unused harmony export EventDispatcher */
 
 
-/* WEBPACK VAR INJECTION */}.call(__webpack_exports__, __webpack_require__(706)(module), __webpack_require__(34)))
+/* WEBPACK VAR INJECTION */}.call(__webpack_exports__, __webpack_require__(708)(module), __webpack_require__(34)))
 
 /***/ }),
 /* 20 */
@@ -4185,8 +4185,8 @@ module.exports = isIterateeCall;
 /* 22 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isFunction = __webpack_require__(48),
-    isLength = __webpack_require__(139);
+var isFunction = __webpack_require__(49),
+    isLength = __webpack_require__(137);
 
 /**
  * Checks if `value` is array-like. A value is considered array-like if it's
@@ -4672,13 +4672,13 @@ var substr = 'ab'.substr(-1) === 'b'
     }
 ;
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(158)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(156)))
 
 /***/ }),
 /* 29 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var defineProperty = __webpack_require__(214);
+var defineProperty = __webpack_require__(213);
 
 /**
  * The base implementation of `assignValue` and `assignMergeValue` without
@@ -4729,15 +4729,15 @@ module.exports = baseUnary;
 /* 31 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSetData = __webpack_require__(195),
-    createBind = __webpack_require__(377),
-    createCurry = __webpack_require__(378),
-    createHybrid = __webpack_require__(209),
-    createPartial = __webpack_require__(379),
-    getData = __webpack_require__(130),
-    mergeData = __webpack_require__(412),
-    setData = __webpack_require__(231),
-    setWrapToString = __webpack_require__(232),
+var baseSetData = __webpack_require__(194),
+    createBind = __webpack_require__(372),
+    createCurry = __webpack_require__(373),
+    createHybrid = __webpack_require__(208),
+    createPartial = __webpack_require__(374),
+    getData = __webpack_require__(128),
+    mergeData = __webpack_require__(407),
+    setData = __webpack_require__(230),
+    setWrapToString = __webpack_require__(231),
     toInteger = __webpack_require__(6);
 
 /** Error message constants. */
@@ -4970,7 +4970,7 @@ module.exports = arrayFilter;
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseForOwn = __webpack_require__(44),
-    createBaseEach = __webpack_require__(205);
+    createBaseEach = __webpack_require__(204);
 
 /**
  * The base implementation of `_.forEach` without support for iteratee shorthands.
@@ -4989,9 +4989,9 @@ module.exports = baseEach;
 /* 37 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49),
-    getRawTag = __webpack_require__(386),
-    objectToString = __webpack_require__(415);
+var Symbol = __webpack_require__(50),
+    getRawTag = __webpack_require__(381),
+    objectToString = __webpack_require__(410);
 
 /** `Object#toString` result references. */
 var nullTag = '[object Null]',
@@ -5023,10 +5023,10 @@ module.exports = baseGetTag;
 /* 38 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isArray = __webpack_require__(3),
-    isKey = __webpack_require__(132),
-    stringToPath = __webpack_require__(234),
-    toString = __webpack_require__(145);
+var isArray = __webpack_require__(2),
+    isKey = __webpack_require__(130),
+    stringToPath = __webpack_require__(233),
+    toString = __webpack_require__(143);
 
 /**
  * Casts `value` to a path array if it's not one.
@@ -5050,9 +5050,9 @@ module.exports = castPath;
 /* 39 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var flatten = __webpack_require__(245),
-    overRest = __webpack_require__(228),
-    setToString = __webpack_require__(135);
+var flatten = __webpack_require__(244),
+    overRest = __webpack_require__(227),
+    setToString = __webpack_require__(133);
 
 /**
  * A specialized version of `baseRest` which flattens the rest array.
@@ -5149,11 +5149,11 @@ var _BaseTexture = __webpack_require__(57);
 
 var _BaseTexture2 = _interopRequireDefault(_BaseTexture);
 
-var _VideoBaseTexture = __webpack_require__(293);
+var _VideoBaseTexture = __webpack_require__(292);
 
 var _VideoBaseTexture2 = _interopRequireDefault(_VideoBaseTexture);
 
-var _TextureUvs = __webpack_require__(292);
+var _TextureUvs = __webpack_require__(291);
 
 var _TextureUvs2 = _interopRequireDefault(_TextureUvs);
 
@@ -6166,7 +6166,7 @@ if (true) {
 /* 44 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFor = __webpack_require__(113),
+var baseFor = __webpack_require__(111),
     keys = __webpack_require__(13);
 
 /**
@@ -6188,12 +6188,42 @@ module.exports = baseForOwn;
 /* 45 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var SetCache = __webpack_require__(72),
-    arrayIncludes = __webpack_require__(74),
-    arrayIncludesWith = __webpack_require__(111),
-    cacheHas = __webpack_require__(82),
-    createSet = __webpack_require__(380),
-    setToArray = __webpack_require__(134);
+var castPath = __webpack_require__(38),
+    toKey = __webpack_require__(27);
+
+/**
+ * The base implementation of `_.get` without support for default values.
+ *
+ * @private
+ * @param {Object} object The object to query.
+ * @param {Array|string} path The path of the property to get.
+ * @returns {*} Returns the resolved value.
+ */
+function baseGet(object, path) {
+  path = castPath(path, object);
+
+  var index = 0,
+      length = path.length;
+
+  while (object != null && index < length) {
+    object = object[toKey(path[index++])];
+  }
+  return (index && index == length) ? object : undefined;
+}
+
+module.exports = baseGet;
+
+
+/***/ }),
+/* 46 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var SetCache = __webpack_require__(73),
+    arrayIncludes = __webpack_require__(75),
+    arrayIncludesWith = __webpack_require__(109),
+    cacheHas = __webpack_require__(83),
+    createSet = __webpack_require__(375),
+    setToArray = __webpack_require__(132);
 
 /** Used as the size to enable large array optimizations. */
 var LARGE_ARRAY_SIZE = 200;
@@ -6263,11 +6293,11 @@ module.exports = baseUniq;
 
 
 /***/ }),
-/* 46 */
+/* 47 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsNative = __webpack_require__(351),
-    getValue = __webpack_require__(387);
+var baseIsNative = __webpack_require__(345),
+    getValue = __webpack_require__(382);
 
 /**
  * Gets the native function at `key` of `object`.
@@ -6286,7 +6316,7 @@ module.exports = getNative;
 
 
 /***/ }),
-/* 47 */
+/* 48 */
 /***/ (function(module, exports) {
 
 /** Used as the internal argument placeholder. */
@@ -6321,7 +6351,7 @@ module.exports = replaceHolders;
 
 
 /***/ }),
-/* 48 */
+/* 49 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
@@ -6364,7 +6394,7 @@ module.exports = isFunction;
 
 
 /***/ }),
-/* 49 */
+/* 50 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var root = __webpack_require__(12);
@@ -6376,7 +6406,7 @@ module.exports = Symbol;
 
 
 /***/ }),
-/* 50 */
+/* 51 */
 /***/ (function(module, exports) {
 
 /**
@@ -6404,7 +6434,7 @@ module.exports = arrayEach;
 
 
 /***/ }),
-/* 51 */
+/* 52 */
 /***/ (function(module, exports) {
 
 /**
@@ -6430,7 +6460,7 @@ module.exports = arrayPush;
 
 
 /***/ }),
-/* 52 */
+/* 53 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(9);
@@ -6463,36 +6493,6 @@ var baseCreate = (function() {
 }());
 
 module.exports = baseCreate;
-
-
-/***/ }),
-/* 53 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var castPath = __webpack_require__(38),
-    toKey = __webpack_require__(27);
-
-/**
- * The base implementation of `_.get` without support for default values.
- *
- * @private
- * @param {Object} object The object to query.
- * @param {Array|string} path The path of the property to get.
- * @returns {*} Returns the resolved value.
- */
-function baseGet(object, path) {
-  path = castPath(path, object);
-
-  var index = 0,
-      length = path.length;
-
-  while (object != null && index < length) {
-    object = object[toKey(path[index++])];
-  }
-  return (index && index == length) ? object : undefined;
-}
-
-module.exports = baseGet;
 
 
 /***/ }),
@@ -6561,13 +6561,13 @@ module.exports = getHolder;
 /* 56 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var DataView = __webpack_require__(326),
-    Map = __webpack_require__(109),
-    Promise = __webpack_require__(328),
-    Set = __webpack_require__(169),
-    WeakMap = __webpack_require__(171),
+var DataView = __webpack_require__(320),
+    Map = __webpack_require__(107),
+    Promise = __webpack_require__(322),
+    Set = __webpack_require__(168),
+    WeakMap = __webpack_require__(170),
     baseGetTag = __webpack_require__(37),
-    toSource = __webpack_require__(235);
+    toSource = __webpack_require__(234);
 
 /** `Object#toString` result references. */
 var mapTag = '[object Map]',
@@ -6640,11 +6640,11 @@ var _eventemitter = __webpack_require__(43);
 
 var _eventemitter2 = _interopRequireDefault(_eventemitter);
 
-var _determineCrossOrigin = __webpack_require__(294);
+var _determineCrossOrigin = __webpack_require__(293);
 
 var _determineCrossOrigin2 = _interopRequireDefault(_determineCrossOrigin);
 
-var _bitTwiddle = __webpack_require__(103);
+var _bitTwiddle = __webpack_require__(101);
 
 var _bitTwiddle2 = _interopRequireDefault(_bitTwiddle);
 
@@ -7510,27 +7510,28 @@ module.exports = assignValue;
 /* 59 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Stack = __webpack_require__(73),
-    arrayEach = __webpack_require__(50),
+var Stack = __webpack_require__(74),
+    arrayEach = __webpack_require__(51),
     assignValue = __webpack_require__(58),
-    baseAssign = __webpack_require__(176),
-    baseAssignIn = __webpack_require__(337),
-    cloneBuffer = __webpack_require__(200),
+    baseAssign = __webpack_require__(175),
+    baseAssignIn = __webpack_require__(331),
+    cloneBuffer = __webpack_require__(199),
     copyArray = __webpack_require__(25),
-    copySymbols = __webpack_require__(373),
-    copySymbolsIn = __webpack_require__(374),
-    getAllKeys = __webpack_require__(217),
-    getAllKeysIn = __webpack_require__(129),
+    copySymbols = __webpack_require__(368),
+    copySymbolsIn = __webpack_require__(369),
+    getAllKeys = __webpack_require__(216),
+    getAllKeysIn = __webpack_require__(127),
     getTag = __webpack_require__(56),
-    initCloneArray = __webpack_require__(395),
-    initCloneByTag = __webpack_require__(396),
-    initCloneObject = __webpack_require__(221),
-    isArray = __webpack_require__(3),
+    initCloneArray = __webpack_require__(390),
+    initCloneByTag = __webpack_require__(391),
+    initCloneObject = __webpack_require__(220),
+    isArray = __webpack_require__(2),
     isBuffer = __webpack_require__(62),
-    isMap = __webpack_require__(506),
+    isMap = __webpack_require__(502),
     isObject = __webpack_require__(9),
-    isSet = __webpack_require__(507),
-    keys = __webpack_require__(13);
+    isSet = __webpack_require__(503),
+    keys = __webpack_require__(13),
+    keysIn = __webpack_require__(14);
 
 /** Used to compose bitmasks for cloning. */
 var CLONE_DEEP_FLAG = 1,
@@ -7681,12 +7682,12 @@ module.exports = baseClone;
 /* 60 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var SetCache = __webpack_require__(72),
-    arrayIncludes = __webpack_require__(74),
-    arrayIncludesWith = __webpack_require__(111),
+var SetCache = __webpack_require__(73),
+    arrayIncludes = __webpack_require__(75),
+    arrayIncludesWith = __webpack_require__(109),
     arrayMap = __webpack_require__(7),
     baseUnary = __webpack_require__(30),
-    cacheHas = __webpack_require__(82);
+    cacheHas = __webpack_require__(83);
 
 /** Used as the size to enable large array optimizations. */
 var LARGE_ARRAY_SIZE = 200;
@@ -7785,6 +7786,10 @@ function baseSet(object, path, value, customizer) {
     var key = toKey(path[index]),
         newValue = value;
 
+    if (key === '__proto__' || key === 'constructor' || key === 'prototype') {
+      return object;
+    }
+
     if (index != lastIndex) {
       var objValue = nested[key];
       newValue = customizer ? customizer(objValue, key, nested) : undefined;
@@ -7808,7 +7813,7 @@ module.exports = baseSet;
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(module) {var root = __webpack_require__(12),
-    stubFalse = __webpack_require__(257);
+    stubFalse = __webpack_require__(256);
 
 /** Detect free variable `exports`. */
 var freeExports = typeof exports == 'object' && exports && !exports.nodeType && exports;
@@ -7852,14 +7857,12 @@ module.exports = isBuffer;
 /* 63 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isObject = __webpack_require__(9),
+var baseTrim = __webpack_require__(361),
+    isObject = __webpack_require__(9),
     isSymbol = __webpack_require__(41);
 
 /** Used as references for various `Number` constants. */
 var NAN = 0 / 0;
-
-/** Used to match leading and trailing whitespace. */
-var reTrim = /^\s+|\s+$/g;
 
 /** Used to detect bad signed hexadecimal string values. */
 var reIsBadHex = /^[-+]0x[0-9a-f]+$/i;
@@ -7910,7 +7913,7 @@ function toNumber(value) {
   if (typeof value != 'string') {
     return value === 0 ? value : +value;
   }
-  value = value.replace(reTrim, '');
+  value = baseTrim(value);
   var isBinary = reIsBinary.test(value);
   return (isBinary || reIsOctal.test(value))
     ? freeParseInt(value.slice(2), isBinary ? 2 : 8)
@@ -7924,7 +7927,7 @@ module.exports = toNumber;
 /* 64 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseValues = __webpack_require__(198),
+var baseValues = __webpack_require__(197),
     keys = __webpack_require__(13);
 
 /**
@@ -8045,7 +8048,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 var _utils = __webpack_require__(5);
 
-var _DisplayObject2 = __webpack_require__(276);
+var _DisplayObject2 = __webpack_require__(275);
 
 var _DisplayObject3 = _interopRequireDefault(_DisplayObject2);
 
@@ -8664,25 +8667,25 @@ Container.prototype.containerUpdateTransform = Container.prototype.updateTransfo
 
 exports.__esModule = true;
 
-var _SystemRenderer2 = __webpack_require__(282);
+var _SystemRenderer2 = __webpack_require__(281);
 
 var _SystemRenderer3 = _interopRequireDefault(_SystemRenderer2);
 
-var _CanvasMaskManager = __webpack_require__(627);
+var _CanvasMaskManager = __webpack_require__(623);
 
 var _CanvasMaskManager2 = _interopRequireDefault(_CanvasMaskManager);
 
-var _CanvasRenderTarget = __webpack_require__(283);
+var _CanvasRenderTarget = __webpack_require__(282);
 
 var _CanvasRenderTarget2 = _interopRequireDefault(_CanvasRenderTarget);
 
-var _mapCanvasBlendModesToPixi = __webpack_require__(628);
+var _mapCanvasBlendModesToPixi = __webpack_require__(624);
 
 var _mapCanvasBlendModesToPixi2 = _interopRequireDefault(_mapCanvasBlendModesToPixi);
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -9087,6 +9090,124 @@ exports.default = WebGLManager;
 
 /***/ }),
 /* 69 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(global) {
+
+exports.__esModule = true;
+exports.loader = exports.prepare = exports.particles = exports.mesh = exports.loaders = exports.interaction = exports.filters = exports.extras = exports.extract = exports.accessibility = undefined;
+
+var _polyfill = __webpack_require__(686);
+
+Object.keys(_polyfill).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    Object.defineProperty(exports, key, {
+        enumerable: true,
+        get: function get() {
+            return _polyfill[key];
+        }
+    });
+});
+
+var _core = __webpack_require__(4);
+
+Object.keys(_core).forEach(function (key) {
+    if (key === "default" || key === "__esModule") return;
+    Object.defineProperty(exports, key, {
+        enumerable: true,
+        get: function get() {
+            return _core[key];
+        }
+    });
+});
+
+var _deprecation = __webpack_require__(651);
+
+var _deprecation2 = _interopRequireDefault(_deprecation);
+
+var _accessibility = __webpack_require__(608);
+
+var accessibility = _interopRequireWildcard(_accessibility);
+
+var _extract = __webpack_require__(653);
+
+var extract = _interopRequireWildcard(_extract);
+
+var _extras = __webpack_require__(294);
+
+var extras = _interopRequireWildcard(_extras);
+
+var _filters = __webpack_require__(667);
+
+var filters = _interopRequireWildcard(_filters);
+
+var _interaction = __webpack_require__(670);
+
+var interaction = _interopRequireWildcard(_interaction);
+
+var _loaders = __webpack_require__(671);
+
+var loaders = _interopRequireWildcard(_loaders);
+
+var _mesh = __webpack_require__(676);
+
+var mesh = _interopRequireWildcard(_mesh);
+
+var _particles = __webpack_require__(679);
+
+var particles = _interopRequireWildcard(_particles);
+
+var _prepare = __webpack_require__(689);
+
+var prepare = _interopRequireWildcard(_prepare);
+
+function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+
+// export core
+_core.utils.mixins.performMixins();
+
+/**
+ * Alias for {@link PIXI.loaders.shared}.
+ * @name loader
+ * @memberof PIXI
+ * @type {PIXI.loader.Loader}
+ */
+
+
+// handle mixins now, after all code has been added, including deprecation
+
+
+// export libs
+// import polyfills. Done as an export to make sure polyfills are imported first
+var loader = loaders.shared || null;
+
+exports.accessibility = accessibility;
+exports.extract = extract;
+exports.extras = extras;
+exports.filters = filters;
+exports.interaction = interaction;
+exports.loaders = loaders;
+exports.mesh = mesh;
+exports.particles = particles;
+exports.prepare = prepare;
+exports.loader = loader;
+
+// Apply the deprecations
+
+if (typeof _deprecation2.default === 'function') {
+    (0, _deprecation2.default)(exports);
+}
+
+// Always export PixiJS globally.
+global.PIXI = exports; // eslint-disable-line
+//# sourceMappingURL=index.js.map
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
+
+/***/ }),
+/* 70 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -9522,7 +9643,7 @@ Mesh.DRAW_MODES = {
 //# sourceMappingURL=Mesh.js.map
 
 /***/ }),
-/* 70 */
+/* 71 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -9535,10 +9656,10 @@ Mesh.DRAW_MODES = {
 
 /* eslint-disable no-undef */
 
-var Loader = __webpack_require__(701).Loader;
-var Resource = __webpack_require__(159).Resource;
-var async = __webpack_require__(310);
-var b64 = __webpack_require__(311);
+var Loader = __webpack_require__(697).Loader;
+var Resource = __webpack_require__(157).Resource;
+var async = __webpack_require__(309);
+var b64 = __webpack_require__(310);
 
 /**
  *
@@ -9584,14 +9705,14 @@ module.exports.default = Loader;
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 71 */
+/* 72 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var listCacheClear = __webpack_require__(401),
-    listCacheDelete = __webpack_require__(402),
-    listCacheGet = __webpack_require__(403),
-    listCacheHas = __webpack_require__(404),
-    listCacheSet = __webpack_require__(405);
+var listCacheClear = __webpack_require__(396),
+    listCacheDelete = __webpack_require__(397),
+    listCacheGet = __webpack_require__(398),
+    listCacheHas = __webpack_require__(399),
+    listCacheSet = __webpack_require__(400);
 
 /**
  * Creates an list cache object.
@@ -9622,12 +9743,12 @@ module.exports = ListCache;
 
 
 /***/ }),
-/* 72 */
+/* 73 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var MapCache = __webpack_require__(110),
-    setCacheAdd = __webpack_require__(418),
-    setCacheHas = __webpack_require__(419);
+var MapCache = __webpack_require__(108),
+    setCacheAdd = __webpack_require__(413),
+    setCacheHas = __webpack_require__(414);
 
 /**
  *
@@ -9655,15 +9776,15 @@ module.exports = SetCache;
 
 
 /***/ }),
-/* 73 */
+/* 74 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ListCache = __webpack_require__(71),
-    stackClear = __webpack_require__(421),
-    stackDelete = __webpack_require__(422),
-    stackGet = __webpack_require__(423),
-    stackHas = __webpack_require__(424),
-    stackSet = __webpack_require__(425);
+var ListCache = __webpack_require__(72),
+    stackClear = __webpack_require__(416),
+    stackDelete = __webpack_require__(417),
+    stackGet = __webpack_require__(418),
+    stackHas = __webpack_require__(419),
+    stackSet = __webpack_require__(420);
 
 /**
  * Creates a stack cache object to store key-value pairs.
@@ -9688,10 +9809,10 @@ module.exports = Stack;
 
 
 /***/ }),
-/* 74 */
+/* 75 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIndexOf = __webpack_require__(78);
+var baseIndexOf = __webpack_require__(79);
 
 /**
  * A specialized version of `_.includes` for arrays without support for
@@ -9711,7 +9832,7 @@ module.exports = arrayIncludes;
 
 
 /***/ }),
-/* 75 */
+/* 76 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var eq = __webpack_require__(32);
@@ -9738,7 +9859,7 @@ module.exports = assocIndexOf;
 
 
 /***/ }),
-/* 76 */
+/* 77 */
 /***/ (function(module, exports) {
 
 /**
@@ -9766,7 +9887,7 @@ module.exports = baseClamp;
 
 
 /***/ }),
-/* 77 */
+/* 78 */
 /***/ (function(module, exports) {
 
 /**
@@ -9796,12 +9917,12 @@ module.exports = baseFindIndex;
 
 
 /***/ }),
-/* 78 */
+/* 79 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindIndex = __webpack_require__(77),
-    baseIsNaN = __webpack_require__(185),
-    strictIndexOf = __webpack_require__(426);
+var baseFindIndex = __webpack_require__(78),
+    baseIsNaN = __webpack_require__(184),
+    strictIndexOf = __webpack_require__(421);
 
 /**
  * The base implementation of `_.indexOf` without `fromIndex` bounds checks.
@@ -9822,13 +9943,13 @@ module.exports = baseIndexOf;
 
 
 /***/ }),
-/* 79 */
+/* 80 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
     castPath = __webpack_require__(38),
     last = __webpack_require__(23),
-    parent = __webpack_require__(229),
+    parent = __webpack_require__(228),
     toKey = __webpack_require__(27);
 
 /**
@@ -9852,10 +9973,10 @@ module.exports = baseInvoke;
 
 
 /***/ }),
-/* 80 */
+/* 81 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedIndexBy = __webpack_require__(122),
+var baseSortedIndexBy = __webpack_require__(120),
     identity = __webpack_require__(33),
     isSymbol = __webpack_require__(41);
 
@@ -9900,7 +10021,7 @@ module.exports = baseSortedIndex;
 
 
 /***/ }),
-/* 81 */
+/* 82 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20);
@@ -9932,7 +10053,7 @@ module.exports = baseWhile;
 
 
 /***/ }),
-/* 82 */
+/* 83 */
 /***/ (function(module, exports) {
 
 /**
@@ -9951,13 +10072,13 @@ module.exports = cacheHas;
 
 
 /***/ }),
-/* 83 */
+/* 84 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayAggregator = __webpack_require__(329),
-    baseAggregator = __webpack_require__(336),
+var arrayAggregator = __webpack_require__(323),
+    baseAggregator = __webpack_require__(330),
     baseIteratee = __webpack_require__(0),
-    isArray = __webpack_require__(3);
+    isArray = __webpack_require__(2);
 
 /**
  * Creates a function like `_.groupBy`.
@@ -9980,10 +10101,10 @@ module.exports = createAggregator;
 
 
 /***/ }),
-/* 84 */
+/* 85 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseCreate = __webpack_require__(52),
+var baseCreate = __webpack_require__(53),
     isObject = __webpack_require__(9);
 
 /**
@@ -10023,10 +10144,10 @@ module.exports = createCtor;
 
 
 /***/ }),
-/* 85 */
+/* 86 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isKeyable = __webpack_require__(399);
+var isKeyable = __webpack_require__(394);
 
 /**
  * Gets the data for `map`.
@@ -10047,10 +10168,10 @@ module.exports = getMapData;
 
 
 /***/ }),
-/* 86 */
+/* 87 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var overArg = __webpack_require__(227);
+var overArg = __webpack_require__(226);
 
 /** Built-in value references. */
 var getPrototype = overArg(Object.getPrototypeOf, Object);
@@ -10059,7 +10180,7 @@ module.exports = getPrototype;
 
 
 /***/ }),
-/* 87 */
+/* 88 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -10083,10 +10204,10 @@ module.exports = isPrototype;
 
 
 /***/ }),
-/* 88 */
+/* 89 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46);
+var getNative = __webpack_require__(47);
 
 /* Built-in method references that are verified to be native. */
 var nativeCreate = getNative(Object, 'create');
@@ -10095,10 +10216,10 @@ module.exports = nativeCreate;
 
 
 /***/ }),
-/* 89 */
+/* 90 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseRandom = __webpack_require__(121);
+var baseRandom = __webpack_require__(119);
 
 /**
  * A specialized version of `_.shuffle` which mutates and sets the size of `array`.
@@ -10129,10 +10250,10 @@ module.exports = shuffleSelf;
 
 
 /***/ }),
-/* 90 */
+/* 91 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsArguments = __webpack_require__(347),
+var baseIsArguments = __webpack_require__(341),
     isObjectLike = __webpack_require__(17);
 
 /** Used for built-in method references. */
@@ -10171,12 +10292,12 @@ module.exports = isArguments;
 
 
 /***/ }),
-/* 91 */
+/* 92 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsTypedArray = __webpack_require__(353),
+var baseIsTypedArray = __webpack_require__(347),
     baseUnary = __webpack_require__(30),
-    nodeUtil = __webpack_require__(133);
+    nodeUtil = __webpack_require__(131);
 
 /* Node.js helper references. */
 var nodeIsTypedArray = nodeUtil && nodeUtil.isTypedArray;
@@ -10204,13 +10325,13 @@ module.exports = isTypedArray;
 
 
 /***/ }),
-/* 92 */
+/* 93 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
     baseIteratee = __webpack_require__(0),
-    baseMap = __webpack_require__(187),
-    isArray = __webpack_require__(3);
+    baseMap = __webpack_require__(186),
+    isArray = __webpack_require__(2);
 
 /**
  * Creates an array of values by running each element in `collection` thru
@@ -10263,7 +10384,7 @@ module.exports = map;
 
 
 /***/ }),
-/* 93 */
+/* 94 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toNumber = __webpack_require__(63);
@@ -10311,7 +10432,7 @@ module.exports = toFinite;
 
 
 /***/ }),
-/* 94 */
+/* 95 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -10590,7 +10711,7 @@ function buildNativeLine(graphicsData, webGLData) {
 //# sourceMappingURL=buildLine.js.map
 
 /***/ }),
-/* 95 */
+/* 96 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -10598,31 +10719,31 @@ function buildNativeLine(graphicsData, webGLData) {
 
 exports.__esModule = true;
 
-var _SystemRenderer2 = __webpack_require__(282);
+var _SystemRenderer2 = __webpack_require__(281);
 
 var _SystemRenderer3 = _interopRequireDefault(_SystemRenderer2);
 
-var _MaskManager = __webpack_require__(635);
+var _MaskManager = __webpack_require__(631);
 
 var _MaskManager2 = _interopRequireDefault(_MaskManager);
 
-var _StencilManager = __webpack_require__(636);
+var _StencilManager = __webpack_require__(632);
 
 var _StencilManager2 = _interopRequireDefault(_StencilManager);
 
-var _FilterManager = __webpack_require__(634);
+var _FilterManager = __webpack_require__(630);
 
 var _FilterManager2 = _interopRequireDefault(_FilterManager);
 
-var _RenderTarget = __webpack_require__(97);
+var _RenderTarget = __webpack_require__(98);
 
 var _RenderTarget2 = _interopRequireDefault(_RenderTarget);
 
-var _ObjectRenderer = __webpack_require__(96);
+var _ObjectRenderer = __webpack_require__(97);
 
 var _ObjectRenderer2 = _interopRequireDefault(_ObjectRenderer);
 
-var _TextureManager = __webpack_require__(630);
+var _TextureManager = __webpack_require__(626);
 
 var _TextureManager2 = _interopRequireDefault(_TextureManager);
 
@@ -10630,19 +10751,19 @@ var _BaseTexture = __webpack_require__(57);
 
 var _BaseTexture2 = _interopRequireDefault(_BaseTexture);
 
-var _TextureGarbageCollector = __webpack_require__(629);
+var _TextureGarbageCollector = __webpack_require__(625);
 
 var _TextureGarbageCollector2 = _interopRequireDefault(_TextureGarbageCollector);
 
-var _WebGLState = __webpack_require__(631);
+var _WebGLState = __webpack_require__(627);
 
 var _WebGLState2 = _interopRequireDefault(_WebGLState);
 
-var _mapWebGLDrawModesToPixi = __webpack_require__(639);
+var _mapWebGLDrawModesToPixi = __webpack_require__(635);
 
 var _mapWebGLDrawModesToPixi2 = _interopRequireDefault(_mapWebGLDrawModesToPixi);
 
-var _validateContext = __webpack_require__(640);
+var _validateContext = __webpack_require__(636);
 
 var _validateContext2 = _interopRequireDefault(_validateContext);
 
@@ -10652,7 +10773,7 @@ var _pixiGlCore = __webpack_require__(18);
 
 var _pixiGlCore2 = _interopRequireDefault(_pixiGlCore);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -11434,7 +11555,7 @@ _utils.pluginTarget.mixin(WebGLRenderer);
 //# sourceMappingURL=WebGLRenderer.js.map
 
 /***/ }),
-/* 96 */
+/* 97 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -11517,7 +11638,7 @@ exports.default = ObjectRenderer;
 //# sourceMappingURL=ObjectRenderer.js.map
 
 /***/ }),
-/* 97 */
+/* 98 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -11527,7 +11648,7 @@ exports.__esModule = true;
 
 var _math = __webpack_require__(10);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -11860,7 +11981,7 @@ exports.default = RenderTarget;
 //# sourceMappingURL=RenderTarget.js.map
 
 /***/ }),
-/* 98 */
+/* 99 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -11870,7 +11991,7 @@ exports.__esModule = true;
 
 var _utils = __webpack_require__(5);
 
-var _canUseNewCanvasBlendModes = __webpack_require__(284);
+var _canUseNewCanvasBlendModes = __webpack_require__(283);
 
 var _canUseNewCanvasBlendModes2 = _interopRequireDefault(_canUseNewCanvasBlendModes);
 
@@ -12116,124 +12237,6 @@ exports.default = CanvasTinter;
 //# sourceMappingURL=CanvasTinter.js.map
 
 /***/ }),
-/* 99 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(global) {
-
-exports.__esModule = true;
-exports.loader = exports.prepare = exports.particles = exports.mesh = exports.loaders = exports.interaction = exports.filters = exports.extras = exports.extract = exports.accessibility = undefined;
-
-var _polyfill = __webpack_require__(690);
-
-Object.keys(_polyfill).forEach(function (key) {
-    if (key === "default" || key === "__esModule") return;
-    Object.defineProperty(exports, key, {
-        enumerable: true,
-        get: function get() {
-            return _polyfill[key];
-        }
-    });
-});
-
-var _core = __webpack_require__(4);
-
-Object.keys(_core).forEach(function (key) {
-    if (key === "default" || key === "__esModule") return;
-    Object.defineProperty(exports, key, {
-        enumerable: true,
-        get: function get() {
-            return _core[key];
-        }
-    });
-});
-
-var _deprecation = __webpack_require__(655);
-
-var _deprecation2 = _interopRequireDefault(_deprecation);
-
-var _accessibility = __webpack_require__(612);
-
-var accessibility = _interopRequireWildcard(_accessibility);
-
-var _extract = __webpack_require__(657);
-
-var extract = _interopRequireWildcard(_extract);
-
-var _extras = __webpack_require__(295);
-
-var extras = _interopRequireWildcard(_extras);
-
-var _filters = __webpack_require__(671);
-
-var filters = _interopRequireWildcard(_filters);
-
-var _interaction = __webpack_require__(674);
-
-var interaction = _interopRequireWildcard(_interaction);
-
-var _loaders = __webpack_require__(675);
-
-var loaders = _interopRequireWildcard(_loaders);
-
-var _mesh = __webpack_require__(680);
-
-var mesh = _interopRequireWildcard(_mesh);
-
-var _particles = __webpack_require__(683);
-
-var particles = _interopRequireWildcard(_particles);
-
-var _prepare = __webpack_require__(693);
-
-var prepare = _interopRequireWildcard(_prepare);
-
-function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-// export core
-_core.utils.mixins.performMixins();
-
-/**
- * Alias for {@link PIXI.loaders.shared}.
- * @name loader
- * @memberof PIXI
- * @type {PIXI.loader.Loader}
- */
-
-
-// handle mixins now, after all code has been added, including deprecation
-
-
-// export libs
-// import polyfills. Done as an export to make sure polyfills are imported first
-var loader = loaders.shared || null;
-
-exports.accessibility = accessibility;
-exports.extract = extract;
-exports.extras = extras;
-exports.filters = filters;
-exports.interaction = interaction;
-exports.loaders = loaders;
-exports.mesh = mesh;
-exports.particles = particles;
-exports.prepare = prepare;
-exports.loader = loader;
-
-// Apply the deprecations
-
-if (typeof _deprecation2.default === 'function') {
-    (0, _deprecation2.default)(exports);
-}
-
-// Always export PixiJS globally.
-global.PIXI = exports; // eslint-disable-line
-//# sourceMappingURL=index.js.map
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
-
-/***/ }),
 /* 100 */
 /***/ (function(module, exports) {
 
@@ -12263,83 +12266,6 @@ module.exports = function(module) {
 
 /***/ }),
 /* 101 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-module.exports.pointDistance = function (point1, point2) {
-  return Math.sqrt(Math.pow(point1.x - point2.x, 2) + Math.pow(point1.y - point2.y, 2));
-};
-
-module.exports.directionOfTravel = function (pointStart, pointEnd) {
-  var direction = '';
-
-  //positive means down
-  var rise = pointEnd.y - pointStart.y;
-  //positive means right
-  var run = pointEnd.x - pointStart.x;
-
-  if (run < 1 && rise < 1) {
-    direction = 'top-left';
-  } else if (run < 1 && rise > 1) {
-    direction = 'bottom-left';
-  } else if (run > 1 && rise < 1) {
-    direction = 'top-right';
-  } else if (run > 1 && rise > 1) {
-    direction = 'bottom-right';
-  }
-
-  if (run !== 0 && Math.abs(rise / run) < 0.3) {
-    if (run > 1) {
-      direction = 'right';
-    } else {
-      direction = 'left';
-    }
-  }
-
-  return direction;
-};
-
-module.exports.toggleFullscreen = function () {
-  var doc = window.document;
-  var docEl = doc.documentElement;
-
-  var requestFullScreen = docEl.requestFullscreen || docEl.mozRequestFullScreen || docEl.webkitRequestFullScreen || docEl.msRequestFullscreen;
-  var cancelFullScreen = doc.exitFullscreen || doc.mozCancelFullScreen || doc.webkitExitFullscreen || doc.msExitFullscreen;
-
-  if (!doc.fullscreenElement && !doc.mozFullScreenElement && !doc.webkitFullscreenElement && !doc.msFullscreenElement) {
-    requestFullScreen.call(docEl);
-  } else {
-    cancelFullScreen.call(doc);
-  }
-};
-
-/***/ }),
-/* 102 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _howler = __webpack_require__(323);
-
-var _audio = __webpack_require__(324);
-
-var _audio2 = _interopRequireDefault(_audio);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-var sound = new _howler.Howl(_audio2.default);
-
-exports.default = sound;
-
-/***/ }),
-/* 103 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -12550,7 +12476,7 @@ exports.nextCombination = function(v) {
 
 
 /***/ }),
-/* 104 */
+/* 102 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -13236,7 +13162,7 @@ earcut.flatten = function (data) {
 
 
 /***/ }),
-/* 105 */
+/* 103 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -13255,10 +13181,10 @@ earcut.flatten = function (data) {
  */
 
 
-__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TimelineLite", ["core.Animation","core.SimpleTimeline","TweenLite"], function() {
+__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine("TimelineLite", ["core.Animation","core.SimpleTimeline","TweenLite"], function() {
 
 		var TimelineLite = function(vars) {
-				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */].call(this, vars);
+				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */].call(this, vars);
 				this._labels = {};
 				this.autoRemoveChildren = (this.vars.autoRemoveChildren === true);
 				this.smoothChildTiming = (this.vars.smoothChildTiming === true);
@@ -13277,13 +13203,13 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				}
 			},
 			_tinyNum = 0.0000000001,
-			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]._internals,
+			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]._internals,
 			_internals = TimelineLite._internals = {},
 			_isSelector = TweenLiteInternals.isSelector,
 			_isArray = TweenLiteInternals.isArray,
 			_lazyTweens = TweenLiteInternals.lazyTweens,
 			_lazyRender = TweenLiteInternals.lazyRender,
-			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.globals,
+			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.globals,
 			_copy = function(vars) {
 				var copy = {}, p;
 				for (p in vars) {
@@ -13308,7 +13234,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				for (i = 0; i !== l; b.push(a[i++]));
 				return b;
 			},
-			p = TimelineLite.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */]();
+			p = TimelineLite.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */]();
 
 		TimelineLite.version = "1.20.5";
 		p.constructor = TimelineLite;
@@ -13337,16 +13263,16 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		*/
 
 		p.to = function(target, duration, vars, position) {
-			var Engine = (vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */];
+			var Engine = (vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */];
 			return duration ? this.add( new Engine(target, duration, vars), position) : this.set(target, vars, position);
 		};
 
 		p.from = function(target, duration, vars, position) {
-			return this.add( ((vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]).from(target, duration, vars), position);
+			return this.add( ((vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]).from(target, duration, vars), position);
 		};
 
 		p.fromTo = function(target, duration, fromVars, toVars, position) {
-			var Engine = (toVars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */];
+			var Engine = (toVars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */];
 			return duration ? this.add( Engine.fromTo(target, duration, fromVars, toVars), position) : this.set(target, toVars, position);
 		};
 
@@ -13355,7 +13281,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				cycle = vars.cycle,
 				copy, i;
 			if (typeof(targets) === "string") {
-				targets = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].selector(targets) || targets;
+				targets = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].selector(targets) || targets;
 			}
 			targets = targets || [];
 			if (_isSelector(targets)) { //senses if the targets object is a selector. If it is, we should translate it into an array.
@@ -13400,7 +13326,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		};
 
 		p.call = function(callback, params, scope, position) {
-			return this.add( __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0, callback, params, scope), position);
+			return this.add( __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0, callback, params, scope), position);
 		};
 
 		p.set = function(target, vars, position) {
@@ -13408,7 +13334,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			if (vars.immediateRender == null) {
 				vars.immediateRender = (position === this._time && !this._paused);
 			}
-			return this.add( new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */](target, 0, vars), position);
+			return this.add( new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */](target, 0, vars), position);
 		};
 
 		TimelineLite.exportRoot = function(vars, ignoreDelayedCalls) {
@@ -13428,7 +13354,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			tween = root._first;
 			while (tween) {
 				next = tween._next;
-				if (!ignoreDelayedCalls || !(tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */] && tween.target === tween.vars.onComplete)) {
+				if (!ignoreDelayedCalls || !(tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */] && tween.target === tween.vars.onComplete)) {
 					time = tween._startTime - tween._delay;
 					if (time < 0) {
 						hasNegativeStart = 1;
@@ -13449,7 +13375,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			if (typeof(position) !== "number") {
 				position = this._parseTimeOrLabel(position, 0, true, value);
 			}
-			if (!(value instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */])) {
+			if (!(value instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */])) {
 				if ((value instanceof Array) || (value && value.push && _isArray(value))) {
 					align = align || "normal";
 					stagger = stagger || 0;
@@ -13473,13 +13399,13 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				} else if (typeof(value) === "string") {
 					return this.addLabel(value, position);
 				} else if (typeof(value) === "function") {
-					value = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0, value);
+					value = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0, value);
 				} else {
 					throw("Cannot add " + value + " into the timeline; it is not a tween, timeline, function, or string.");
 				}
 			}
 
-			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */].prototype.add.call(this, value, position);
+			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */].prototype.add.call(this, value, position);
 
 			if (value._time) { //in case, for example, the _startTime is moved on a tween that has already rendered. Imagine it's at its end state, then the startTime is moved WAY later (after the end of this timeline), it should render at its beginning.
 				value.render((this.rawTime() - value._startTime) * value._timeScale, false, false);
@@ -13504,9 +13430,9 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		};
 
 		p.remove = function(value) {
-			if (value instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]) {
+			if (value instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]) {
 				this._remove(value, false);
-				var tl = value._timeline = value.vars.useFrames ? __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootFramesTimeline : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootTimeline; //now that it's removed, default it to the root timeline so that if it gets played again, it doesn't jump back into this timeline.
+				var tl = value._timeline = value.vars.useFrames ? __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootFramesTimeline : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootTimeline; //now that it's removed, default it to the root timeline so that if it gets played again, it doesn't jump back into this timeline.
 				value._startTime = (value._paused ? value._pauseTime : tl._time) - ((!value._reversed ? value._totalTime : value.totalDuration() - value._totalTime) / value._timeScale); //ensure that if it gets played again, the timing is correct.
 				return this;
 			} else if (value instanceof Array || (value && value.push && _isArray(value))) {
@@ -13522,7 +13448,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		};
 
 		p._remove = function(tween, skipDisable) {
-			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */].prototype._remove.call(this, tween, skipDisable);
+			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */].prototype._remove.call(this, tween, skipDisable);
 			var last = this._last;
 			if (!last) {
 				this._time = this._totalTime = this._duration = this._totalDuration = 0;
@@ -13551,7 +13477,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		};
 
 		p.addPause = function(position, callback, params, scope) {
-			var t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0, _pauseCallback, params, scope || this);
+			var t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0, _pauseCallback, params, scope || this);
 			t.vars.onComplete = t.vars.onReverseComplete = callback;
 			t.data = "isPause";
 			this._hasPause = true;
@@ -13570,12 +13496,12 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		p._parseTimeOrLabel = function(timeOrLabel, offsetOrLabel, appendIfAbsent, ignore) {
 			var clippedDuration, i;
 			//if we're about to add a tween/timeline (or an array of them) that's already a child of this timeline, we should remove it first so that it doesn't contaminate the duration().
-			if (ignore instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */] && ignore.timeline === this) {
+			if (ignore instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */] && ignore.timeline === this) {
 				this.remove(ignore);
 			} else if (ignore && ((ignore instanceof Array) || (ignore.push && _isArray(ignore)))) {
 				i = ignore.length;
 				while (--i > -1) {
-					if (ignore[i] instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */] && ignore[i].timeline === this) {
+					if (ignore[i] instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */] && ignore[i].timeline === this) {
 						this.remove(ignore[i]);
 					}
 				}
@@ -13807,7 +13733,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			while (tween) {
 				if (tween._startTime < ignoreBeforeTime) {
 					//do nothing
-				} else if (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]) {
+				} else if (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]) {
 					if (tweens !== false) {
 						a[cnt++] = tween;
 					}
@@ -13833,7 +13759,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			if (disabled) {
 				this._enabled(true, true); //getTweensOf() filters out disabled tweens, and we have to mark them as _gc = true when the timeline completes in order to allow clean garbage collection, so temporarily re-enable the timeline here.
 			}
-			tweens = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].getTweensOf(target);
+			tweens = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].getTweensOf(target);
 			i = tweens.length;
 			while (--i > -1) {
 				if (tweens[i].timeline === this || (nested && this._contains(tweens[i]))) {
@@ -13916,7 +13842,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				tween.invalidate();
 				tween = tween._next;
 			}
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */].prototype.invalidate.call(this);;
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */].prototype.invalidate.call(this);;
 		};
 
 		p._enabled = function(enabled, ignoreTimeline) {
@@ -13927,12 +13853,12 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 					tween = tween._next;
 				}
 			}
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */].prototype._enabled.call(this, enabled, ignoreTimeline);
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */].prototype._enabled.call(this, enabled, ignoreTimeline);
 		};
 
 		p.totalTime = function(time, suppressEvents, uncapped) {
 			this._forcingPlayhead = true;
-			var val = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */].prototype.totalTime.apply(this, arguments);
+			var val = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */].prototype.totalTime.apply(this, arguments);
 			this._forcingPlayhead = false;
 			return val;
 		};
@@ -14005,7 +13931,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 					tween = tween._next;
 				}
 			}
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */].prototype.paused.apply(this, arguments);
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */].prototype.paused.apply(this, arguments);
 		};
 
 		p.usesFrames = function() {
@@ -14013,7 +13939,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 			while (tl._timeline) {
 				tl = tl._timeline;
 			}
-			return (tl === __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootFramesTimeline);
+			return (tl === __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootFramesTimeline);
 		};
 
 		p.rawTime = function(wrapRepeats) {
@@ -14024,14 +13950,14 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 
 	}, true);
 
-const TimelineLite = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].TimelineLite;
+const TimelineLite = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].TimelineLite;
 /* unused harmony export TimelineLite */
 
 
 
 
 /***/ }),
-/* 106 */
+/* 104 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;!function(e){var n=/iPhone/i,t=/iPod/i,r=/iPad/i,a=/\bAndroid(?:.+)Mobile\b/i,p=/Android/i,b=/\bAndroid(?:.+)SD4930UR\b/i,l=/\bAndroid(?:.+)(?:KF[A-Z]{2,4})\b/i,f=/Windows Phone/i,s=/\bWindows(?:.+)ARM\b/i,u=/BlackBerry/i,c=/BB10/i,h=/Opera Mini/i,v=/\b(CriOS|Chrome)(?:.+)Mobile/i,w=/Mobile(?:.+)Firefox\b/i;function m(e,i){return e.test(i)}function i(e){var i=e||("undefined"!=typeof navigator?navigator.userAgent:""),o=i.split("[FBAN");void 0!==o[1]&&(i=o[0]),void 0!==(o=i.split("Twitter"))[1]&&(i=o[0]);var d={apple:{phone:m(n,i)&&!m(f,i),ipod:m(t,i),tablet:!m(n,i)&&m(r,i)&&!m(f,i),device:(m(n,i)||m(t,i)||m(r,i))&&!m(f,i)},amazon:{phone:m(b,i),tablet:!m(b,i)&&m(l,i),device:m(b,i)||m(l,i)},android:{phone:!m(f,i)&&m(b,i)||!m(f,i)&&m(a,i),tablet:!m(f,i)&&!m(b,i)&&!m(a,i)&&(m(l,i)||m(p,i)),device:!m(f,i)&&(m(b,i)||m(l,i)||m(a,i)||m(p,i))||m(/\bokhttp\b/i,i)},windows:{phone:m(f,i),tablet:m(s,i),device:m(f,i)||m(s,i)},other:{blackberry:m(u,i),blackberry10:m(c,i),opera:m(h,i),firefox:m(w,i),chrome:m(v,i),device:m(u,i)||m(c,i)||m(h,i)||m(w,i)||m(v,i)}};return d.any=d.apple.device||d.android.device||d.windows.device||d.other.device,d.phone=d.apple.phone||d.android.phone||d.windows.phone,d.tablet=d.apple.tablet||d.android.tablet||d.windows.tablet,d}"undefined"!=typeof module&&module.exports&&"undefined"==typeof window?module.exports=i:"undefined"!=typeof module&&module.exports&&"undefined"!=typeof window?(module.exports=i(),module.exports.isMobile=i): true?!(__WEBPACK_AMD_DEFINE_ARRAY__ = [], __WEBPACK_AMD_DEFINE_FACTORY__ = (e.isMobile=i()),
@@ -14040,11 +13966,11 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 				__WEBPACK_AMD_DEFINE_RESULT__ !== undefined && (module.exports = __WEBPACK_AMD_DEFINE_RESULT__)):e.isMobile=i()}(this);
 
 /***/ }),
-/* 107 */
+/* 105 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseCreate = __webpack_require__(52),
-    baseLodash = __webpack_require__(117);
+var baseCreate = __webpack_require__(53),
+    baseLodash = __webpack_require__(115);
 
 /** Used as references for the maximum length and index of an array. */
 var MAX_ARRAY_LENGTH = 4294967295;
@@ -14074,11 +14000,11 @@ module.exports = LazyWrapper;
 
 
 /***/ }),
-/* 108 */
+/* 106 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseCreate = __webpack_require__(52),
-    baseLodash = __webpack_require__(117);
+var baseCreate = __webpack_require__(53),
+    baseLodash = __webpack_require__(115);
 
 /**
  * The base constructor for creating `lodash` wrapper objects.
@@ -14102,10 +14028,10 @@ module.exports = LodashWrapper;
 
 
 /***/ }),
-/* 109 */
+/* 107 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46),
+var getNative = __webpack_require__(47),
     root = __webpack_require__(12);
 
 /* Built-in method references that are verified to be native. */
@@ -14115,14 +14041,14 @@ module.exports = Map;
 
 
 /***/ }),
-/* 110 */
+/* 108 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var mapCacheClear = __webpack_require__(406),
-    mapCacheDelete = __webpack_require__(407),
-    mapCacheGet = __webpack_require__(408),
-    mapCacheHas = __webpack_require__(409),
-    mapCacheSet = __webpack_require__(410);
+var mapCacheClear = __webpack_require__(401),
+    mapCacheDelete = __webpack_require__(402),
+    mapCacheGet = __webpack_require__(403),
+    mapCacheHas = __webpack_require__(404),
+    mapCacheSet = __webpack_require__(405);
 
 /**
  * Creates a map cache object to store key-value pairs.
@@ -14153,7 +14079,7 @@ module.exports = MapCache;
 
 
 /***/ }),
-/* 111 */
+/* 109 */
 /***/ (function(module, exports) {
 
 /**
@@ -14181,7 +14107,7 @@ module.exports = arrayIncludesWith;
 
 
 /***/ }),
-/* 112 */
+/* 110 */
 /***/ (function(module, exports) {
 
 /**
@@ -14210,10 +14136,10 @@ module.exports = arraySome;
 
 
 /***/ }),
-/* 113 */
+/* 111 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createBaseFor = __webpack_require__(206);
+var createBaseFor = __webpack_require__(205);
 
 /**
  * The base implementation of `baseForOwn` which iterates over `object`
@@ -14232,10 +14158,10 @@ module.exports = baseFor;
 
 
 /***/ }),
-/* 114 */
+/* 112 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseForRight = __webpack_require__(182),
+var baseForRight = __webpack_require__(181),
     keys = __webpack_require__(13);
 
 /**
@@ -14254,11 +14180,11 @@ module.exports = baseForOwnRight;
 
 
 /***/ }),
-/* 115 */
+/* 113 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
-    isFunction = __webpack_require__(48);
+    isFunction = __webpack_require__(49);
 
 /**
  * The base implementation of `_.functions` which creates an array of
@@ -14279,15 +14205,15 @@ module.exports = baseFunctions;
 
 
 /***/ }),
-/* 116 */
+/* 114 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var SetCache = __webpack_require__(72),
-    arrayIncludes = __webpack_require__(74),
-    arrayIncludesWith = __webpack_require__(111),
+var SetCache = __webpack_require__(73),
+    arrayIncludes = __webpack_require__(75),
+    arrayIncludesWith = __webpack_require__(109),
     arrayMap = __webpack_require__(7),
     baseUnary = __webpack_require__(30),
-    cacheHas = __webpack_require__(82);
+    cacheHas = __webpack_require__(83);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
 var nativeMin = Math.min;
@@ -14359,7 +14285,7 @@ module.exports = baseIntersection;
 
 
 /***/ }),
-/* 117 */
+/* 115 */
 /***/ (function(module, exports) {
 
 /**
@@ -14375,16 +14301,16 @@ module.exports = baseLodash;
 
 
 /***/ }),
-/* 118 */
+/* 116 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Stack = __webpack_require__(73),
-    assignMergeValue = __webpack_require__(175),
-    baseFor = __webpack_require__(113),
-    baseMergeDeep = __webpack_require__(355),
+var Stack = __webpack_require__(74),
+    assignMergeValue = __webpack_require__(174),
+    baseFor = __webpack_require__(111),
+    baseMergeDeep = __webpack_require__(349),
     isObject = __webpack_require__(9),
-    keysIn = __webpack_require__(15),
-    safeGet = __webpack_require__(230);
+    keysIn = __webpack_require__(14),
+    safeGet = __webpack_require__(229);
 
 /**
  * The base implementation of `_.merge` without support for multiple sources.
@@ -14423,7 +14349,7 @@ module.exports = baseMerge;
 
 
 /***/ }),
-/* 119 */
+/* 117 */
 /***/ (function(module, exports) {
 
 /**
@@ -14443,12 +14369,12 @@ module.exports = baseProperty;
 
 
 /***/ }),
-/* 120 */
+/* 118 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    baseIndexOf = __webpack_require__(78),
-    baseIndexOfWith = __webpack_require__(345),
+    baseIndexOf = __webpack_require__(79),
+    baseIndexOfWith = __webpack_require__(339),
     baseUnary = __webpack_require__(30),
     copyArray = __webpack_require__(25);
 
@@ -14500,7 +14426,7 @@ module.exports = basePullAll;
 
 
 /***/ }),
-/* 121 */
+/* 119 */
 /***/ (function(module, exports) {
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -14524,7 +14450,7 @@ module.exports = baseRandom;
 
 
 /***/ }),
-/* 122 */
+/* 120 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isSymbol = __webpack_require__(41);
@@ -14551,11 +14477,14 @@ var nativeFloor = Math.floor,
  *  into `array`.
  */
 function baseSortedIndexBy(array, value, iteratee, retHighest) {
-  value = iteratee(value);
-
   var low = 0,
-      high = array == null ? 0 : array.length,
-      valIsNaN = value !== value,
+      high = array == null ? 0 : array.length;
+  if (high === 0) {
+    return 0;
+  }
+
+  value = iteratee(value);
+  var valIsNaN = value !== value,
       valIsNull = value === null,
       valIsSymbol = isSymbol(value),
       valIsUndefined = value === undefined;
@@ -14594,7 +14523,7 @@ module.exports = baseSortedIndexBy;
 
 
 /***/ }),
-/* 123 */
+/* 121 */
 /***/ (function(module, exports) {
 
 /**
@@ -14620,12 +14549,12 @@ module.exports = baseTimes;
 
 
 /***/ }),
-/* 124 */
+/* 122 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var castPath = __webpack_require__(38),
     last = __webpack_require__(23),
-    parent = __webpack_require__(229),
+    parent = __webpack_require__(228),
     toKey = __webpack_require__(27);
 
 /**
@@ -14646,12 +14575,12 @@ module.exports = baseUnset;
 
 
 /***/ }),
-/* 125 */
+/* 123 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseDifference = __webpack_require__(60),
     baseFlatten = __webpack_require__(11),
-    baseUniq = __webpack_require__(45);
+    baseUniq = __webpack_require__(46);
 
 /**
  * The base implementation of methods like `_.xor`, without support for
@@ -14688,10 +14617,10 @@ module.exports = baseXor;
 
 
 /***/ }),
-/* 126 */
+/* 124 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isArrayLikeObject = __webpack_require__(14);
+var isArrayLikeObject = __webpack_require__(15);
 
 /**
  * Casts `value` to an empty array if it's not an array like object.
@@ -14708,10 +14637,10 @@ module.exports = castArrayLikeObject;
 
 
 /***/ }),
-/* 127 */
+/* 125 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Uint8Array = __webpack_require__(170);
+var Uint8Array = __webpack_require__(169);
 
 /**
  * Creates a clone of `arrayBuffer`.
@@ -14730,7 +14659,7 @@ module.exports = cloneArrayBuffer;
 
 
 /***/ }),
-/* 128 */
+/* 126 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
@@ -14763,12 +14692,12 @@ module.exports = createOver;
 
 
 /***/ }),
-/* 129 */
+/* 127 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetAllKeys = __webpack_require__(183),
-    getSymbolsIn = __webpack_require__(219),
-    keysIn = __webpack_require__(15);
+var baseGetAllKeys = __webpack_require__(182),
+    getSymbolsIn = __webpack_require__(218),
+    keysIn = __webpack_require__(14);
 
 /**
  * Creates an array of own and inherited enumerable property names and
@@ -14786,11 +14715,11 @@ module.exports = getAllKeysIn;
 
 
 /***/ }),
-/* 130 */
+/* 128 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var metaMap = __webpack_require__(226),
-    noop = __webpack_require__(142);
+var metaMap = __webpack_require__(225),
+    noop = __webpack_require__(140);
 
 /**
  * Gets metadata for `func`.
@@ -14807,11 +14736,11 @@ module.exports = getData;
 
 
 /***/ }),
-/* 131 */
+/* 129 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
-    stubArray = __webpack_require__(144);
+    stubArray = __webpack_require__(142);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -14843,10 +14772,10 @@ module.exports = getSymbols;
 
 
 /***/ }),
-/* 132 */
+/* 130 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isArray = __webpack_require__(3),
+var isArray = __webpack_require__(2),
     isSymbol = __webpack_require__(41);
 
 /** Used to match property names within property paths. */
@@ -14878,10 +14807,10 @@ module.exports = isKey;
 
 
 /***/ }),
-/* 133 */
+/* 131 */
 /***/ (function(module, exports, __webpack_require__) {
 
-/* WEBPACK VAR INJECTION */(function(module) {var freeGlobal = __webpack_require__(216);
+/* WEBPACK VAR INJECTION */(function(module) {var freeGlobal = __webpack_require__(215);
 
 /** Detect free variable `exports`. */
 var freeExports = typeof exports == 'object' && exports && !exports.nodeType && exports;
@@ -14915,7 +14844,7 @@ module.exports = nodeUtil;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(100)(module)))
 
 /***/ }),
-/* 134 */
+/* 132 */
 /***/ (function(module, exports) {
 
 /**
@@ -14939,11 +14868,11 @@ module.exports = setToArray;
 
 
 /***/ }),
-/* 135 */
+/* 133 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSetToString = __webpack_require__(361),
-    shortOut = __webpack_require__(233);
+var baseSetToString = __webpack_require__(355),
+    shortOut = __webpack_require__(232);
 
 /**
  * Sets the `toString` method of `func` to return `string`.
@@ -14959,7 +14888,7 @@ module.exports = setToString;
 
 
 /***/ }),
-/* 136 */
+/* 134 */
 /***/ (function(module, exports) {
 
 /**
@@ -14991,10 +14920,10 @@ module.exports = constant;
 
 
 /***/ }),
-/* 137 */
+/* 135 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53);
+var baseGet = __webpack_require__(45);
 
 /**
  * Gets the value at `path` of `object`. If the resolved value is
@@ -15030,11 +14959,11 @@ module.exports = get;
 
 
 /***/ }),
-/* 138 */
+/* 136 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseHasIn = __webpack_require__(343),
-    hasPath = __webpack_require__(220);
+var baseHasIn = __webpack_require__(337),
+    hasPath = __webpack_require__(219);
 
 /**
  * Checks if `path` is a direct or inherited property of `object`.
@@ -15070,7 +14999,7 @@ module.exports = hasIn;
 
 
 /***/ }),
-/* 139 */
+/* 137 */
 /***/ (function(module, exports) {
 
 /** Used as references for various `Number` constants. */
@@ -15111,11 +15040,11 @@ module.exports = isLength;
 
 
 /***/ }),
-/* 140 */
+/* 138 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
-    getPrototype = __webpack_require__(86),
+    getPrototype = __webpack_require__(87),
     isObjectLike = __webpack_require__(17);
 
 /** `Object#toString` result references. */
@@ -15179,7 +15108,7 @@ module.exports = isPlainObject;
 
 
 /***/ }),
-/* 141 */
+/* 139 */
 /***/ (function(module, exports) {
 
 /** Error message constants. */
@@ -15225,7 +15154,7 @@ module.exports = negate;
 
 
 /***/ }),
-/* 142 */
+/* 140 */
 /***/ (function(module, exports) {
 
 /**
@@ -15248,62 +15177,62 @@ module.exports = noop;
 
 
 /***/ }),
-/* 143 */
+/* 141 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'assign': __webpack_require__(434),
-  'assignIn': __webpack_require__(237),
-  'assignInWith': __webpack_require__(238),
-  'assignWith': __webpack_require__(435),
-  'at': __webpack_require__(436),
-  'create': __webpack_require__(447),
-  'defaults': __webpack_require__(451),
-  'defaultsDeep': __webpack_require__(452),
-  'entries': __webpack_require__(464),
-  'entriesIn': __webpack_require__(465),
-  'extend': __webpack_require__(467),
-  'extendWith': __webpack_require__(468),
-  'findKey': __webpack_require__(472),
-  'findLastKey': __webpack_require__(474),
-  'forIn': __webpack_require__(484),
-  'forInRight': __webpack_require__(485),
-  'forOwn': __webpack_require__(486),
-  'forOwnRight': __webpack_require__(487),
-  'functions': __webpack_require__(490),
-  'functionsIn': __webpack_require__(491),
-  'get': __webpack_require__(137),
-  'has': __webpack_require__(493),
-  'hasIn': __webpack_require__(138),
-  'invert': __webpack_require__(501),
-  'invertBy': __webpack_require__(502),
-  'invoke': __webpack_require__(503),
+  'assign': __webpack_require__(430),
+  'assignIn': __webpack_require__(236),
+  'assignInWith': __webpack_require__(237),
+  'assignWith': __webpack_require__(431),
+  'at': __webpack_require__(432),
+  'create': __webpack_require__(443),
+  'defaults': __webpack_require__(447),
+  'defaultsDeep': __webpack_require__(448),
+  'entries': __webpack_require__(460),
+  'entriesIn': __webpack_require__(461),
+  'extend': __webpack_require__(463),
+  'extendWith': __webpack_require__(464),
+  'findKey': __webpack_require__(468),
+  'findLastKey': __webpack_require__(470),
+  'forIn': __webpack_require__(480),
+  'forInRight': __webpack_require__(481),
+  'forOwn': __webpack_require__(482),
+  'forOwnRight': __webpack_require__(483),
+  'functions': __webpack_require__(486),
+  'functionsIn': __webpack_require__(487),
+  'get': __webpack_require__(135),
+  'has': __webpack_require__(489),
+  'hasIn': __webpack_require__(136),
+  'invert': __webpack_require__(497),
+  'invertBy': __webpack_require__(498),
+  'invoke': __webpack_require__(499),
   'keys': __webpack_require__(13),
-  'keysIn': __webpack_require__(15),
-  'mapKeys': __webpack_require__(512),
-  'mapValues': __webpack_require__(513),
-  'merge': __webpack_require__(516),
-  'mergeWith': __webpack_require__(251),
-  'omit': __webpack_require__(523),
-  'omitBy': __webpack_require__(524),
-  'pick': __webpack_require__(533),
-  'pickBy': __webpack_require__(254),
-  'result': __webpack_require__(548),
-  'set': __webpack_require__(552),
-  'setWith': __webpack_require__(553),
-  'toPairs': __webpack_require__(258),
-  'toPairsIn': __webpack_require__(259),
-  'transform': __webpack_require__(581),
-  'unset': __webpack_require__(590),
-  'update': __webpack_require__(591),
-  'updateWith': __webpack_require__(592),
+  'keysIn': __webpack_require__(14),
+  'mapKeys': __webpack_require__(508),
+  'mapValues': __webpack_require__(509),
+  'merge': __webpack_require__(512),
+  'mergeWith': __webpack_require__(250),
+  'omit': __webpack_require__(519),
+  'omitBy': __webpack_require__(520),
+  'pick': __webpack_require__(529),
+  'pickBy': __webpack_require__(253),
+  'result': __webpack_require__(544),
+  'set': __webpack_require__(548),
+  'setWith': __webpack_require__(549),
+  'toPairs': __webpack_require__(257),
+  'toPairsIn': __webpack_require__(258),
+  'transform': __webpack_require__(577),
+  'unset': __webpack_require__(586),
+  'update': __webpack_require__(587),
+  'updateWith': __webpack_require__(588),
   'values': __webpack_require__(64),
-  'valuesIn': __webpack_require__(593)
+  'valuesIn': __webpack_require__(589)
 };
 
 
 /***/ }),
-/* 144 */
+/* 142 */
 /***/ (function(module, exports) {
 
 /**
@@ -15332,10 +15261,10 @@ module.exports = stubArray;
 
 
 /***/ }),
-/* 145 */
+/* 143 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseToString = __webpack_require__(366);
+var baseToString = __webpack_require__(360);
 
 /**
  * Converts `value` to a string. An empty string is returned for `null`
@@ -15366,14 +15295,14 @@ module.exports = toString;
 
 
 /***/ }),
-/* 146 */
+/* 144 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
     arrayMap = __webpack_require__(7),
-    baseProperty = __webpack_require__(119),
-    baseTimes = __webpack_require__(123),
-    isArrayLikeObject = __webpack_require__(14);
+    baseProperty = __webpack_require__(117),
+    baseTimes = __webpack_require__(121),
+    isArrayLikeObject = __webpack_require__(15);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
 var nativeMax = Math.max;
@@ -15417,7 +15346,7 @@ module.exports = unzip;
 
 
 /***/ }),
-/* 147 */
+/* 145 */
 /***/ (function(module, exports) {
 
 
@@ -15469,7 +15398,7 @@ module.exports = mapType;
 
 
 /***/ }),
-/* 148 */
+/* 146 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -15817,7 +15746,7 @@ exports.default = Bounds;
 //# sourceMappingURL=Bounds.js.map
 
 /***/ }),
-/* 149 */
+/* 147 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -15909,7 +15838,7 @@ TransformBase.IDENTITY = new TransformBase();
 //# sourceMappingURL=TransformBase.js.map
 
 /***/ }),
-/* 150 */
+/* 148 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -15919,11 +15848,11 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _Point = __webpack_require__(151);
+var _Point = __webpack_require__(149);
 
 var _Point2 = _interopRequireDefault(_Point);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -16431,7 +16360,7 @@ exports.default = Matrix;
 //# sourceMappingURL=Matrix.js.map
 
 /***/ }),
-/* 151 */
+/* 149 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -16527,7 +16456,7 @@ exports.default = Point;
 //# sourceMappingURL=Point.js.map
 
 /***/ }),
-/* 152 */
+/* 150 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -16537,7 +16466,7 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
@@ -16796,7 +16725,7 @@ exports.default = Rectangle;
 //# sourceMappingURL=Rectangle.js.map
 
 /***/ }),
-/* 153 */
+/* 151 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -16810,7 +16739,7 @@ var _math = __webpack_require__(10);
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _Texture = __webpack_require__(42);
 
@@ -17442,7 +17371,7 @@ exports.default = Sprite;
 //# sourceMappingURL=Sprite.js.map
 
 /***/ }),
-/* 154 */
+/* 152 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17450,7 +17379,7 @@ exports.default = Sprite;
 
 exports.__esModule = true;
 
-var _BaseRenderTexture = __webpack_require__(290);
+var _BaseRenderTexture = __webpack_require__(289);
 
 var _BaseRenderTexture2 = _interopRequireDefault(_BaseRenderTexture);
 
@@ -17601,7 +17530,7 @@ exports.default = RenderTexture;
 //# sourceMappingURL=RenderTexture.js.map
 
 /***/ }),
-/* 155 */
+/* 153 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17610,7 +17539,7 @@ exports.default = RenderTexture;
 exports.__esModule = true;
 exports.Ticker = exports.shared = undefined;
 
-var _Ticker = __webpack_require__(647);
+var _Ticker = __webpack_require__(643);
 
 var _Ticker2 = _interopRequireDefault(_Ticker);
 
@@ -17686,7 +17615,7 @@ exports.Ticker = _Ticker2.default;
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 156 */
+/* 154 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17725,7 +17654,7 @@ function createIndicesForQuads(size) {
 //# sourceMappingURL=createIndicesForQuads.js.map
 
 /***/ }),
-/* 157 */
+/* 155 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17737,7 +17666,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _CountLimiter = __webpack_require__(309);
+var _CountLimiter = __webpack_require__(308);
 
 var _CountLimiter2 = _interopRequireDefault(_CountLimiter);
 
@@ -18218,7 +18147,7 @@ function findTextStyle(item, queue) {
 //# sourceMappingURL=BasePrepare.js.map
 
 /***/ }),
-/* 158 */
+/* 156 */
 /***/ (function(module, exports) {
 
 // shim for using process in browser
@@ -18408,7 +18337,7 @@ process.umask = function() { return 0; };
 
 
 /***/ }),
-/* 159 */
+/* 157 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -18419,11 +18348,11 @@ exports.Resource = undefined;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _parseUri = __webpack_require__(263);
+var _parseUri = __webpack_require__(262);
 
 var _parseUri2 = _interopRequireDefault(_parseUri);
 
-var _miniSignals = __webpack_require__(262);
+var _miniSignals = __webpack_require__(261);
 
 var _miniSignals2 = _interopRequireDefault(_miniSignals);
 
@@ -19662,176 +19591,84 @@ if (true) {
 //# sourceMappingURL=Resource.js.map
 
 /***/ }),
-/* 160 */
-/***/ (function(module, exports, __webpack_require__) {
+/* 158 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _pixi = __webpack_require__(99);
-
-var _gsap = __webpack_require__(168);
-
-var _collection = __webpack_require__(241);
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var Character = function (_extras$AnimatedSprit) {
-  _inherits(Character, _extras$AnimatedSprit);
-
-  /**
-   * Character Constructor
-   * @param {String} spriteId The leading id of this Character's resources in the spritesheet
-   * @param {String} spritesheet The object property to ask PIXI's resource loader for
-   * @param {{name:String, animationSpeed:Number}[]} states The states that can be found in the spritesheet for the
-   *   given sprite id.
-   */
-  function Character(spriteId, spritesheet, states) {
-    var _ret;
-
-    _classCallCheck(this, Character);
-
-    var gameTextures = _pixi.loader.resources[spritesheet].textures;
-    for (var textureKey in gameTextures) {
-      if (!Object.prototype.hasOwnProperty.call(gameTextures, textureKey) || textureKey.indexOf(spriteId) === -1) {
-        continue;
-      }
-
-      var parts = textureKey.split('/');
-      parts.length -= 1; //truncate to remove media file
-
-      var state = parts.join('/').replace(spriteId + '/', '');
-
-      // Only add textures if the state is supported by the class
-      var stateObj = (0, _collection.find)(states, { name: state });
-      if (!stateObj) {
-        continue;
-      }
-
-      if (Object.prototype.hasOwnProperty.call(stateObj, 'textures')) {
-        stateObj.textures.push(gameTextures[textureKey]);
-      } else {
-        Object.defineProperty(stateObj, 'textures', {
-          value: [gameTextures[textureKey]],
-          writable: true,
-          enumerable: true,
-          configurable: true
-        });
-      }
+/* harmony export (immutable) */ __webpack_exports__["b"] = pointDistance;
+/* harmony export (immutable) */ __webpack_exports__["c"] = directionOfTravel;
+/* harmony export (immutable) */ __webpack_exports__["a"] = toggleFullscreen;
+// Utility functions for Duck Hunt game
+function pointDistance(point1, point2) {
+    return Math.sqrt(Math.pow(point1.x - point2.x, 2) + Math.pow(point1.y - point2.y, 2));
+}
+function directionOfTravel(pointStart, pointEnd) {
+    let direction = "";
+    // positive means down
+    const rise = pointEnd.y - pointStart.y;
+    // positive means right
+    const run = pointEnd.x - pointStart.x;
+    if (run < 1 && rise < 1) {
+        direction = "top-left";
     }
-
-    var _this = _possibleConstructorReturn(this, (Character.__proto__ || Object.getPrototypeOf(Character)).call(this, states[0].textures));
-
-    _this.states = states;
-    _this.animationSpeed = _this.states[0].animationSpeed;
-    _this.timeline = new _gsap.TimelineLite({
-      autoRemoveChildren: true
-    });
-    return _ret = _this, _possibleConstructorReturn(_this, _ret);
-  }
-
-  /**
-   * stopAndClearTimeline
-   * Helper method that stops any existing animation where it is, and removes all other animations
-   * that are scheduled to run in the Character's timeline.
-   * @returns {Character}
-   */
-
-
-  _createClass(Character, [{
-    key: 'stopAndClearTimeline',
-    value: function stopAndClearTimeline() {
-      this.timeline.pause();
-      var timelineItem = this.timeline.getChildren();
-      for (var i = 0; i < timelineItem.length; i++) {
-        timelineItem[i].kill();
-      }
-      this.timeline.play();
-      return this;
+    else if (run < 1 && rise > 1) {
+        direction = "bottom-left";
     }
-
-    /**
-     * isActive
-     * Helper method that determines whether the Character's timeline is active
-     * @returns {Boolean}
-     */
-
-  }, {
-    key: 'isActive',
-    value: function isActive() {
-      return this.timeline.isActive();
+    else if (run > 1 && rise < 1) {
+        direction = "top-right";
     }
-
-    /**
-     * addToTimeline
-     * Adds any valid item to the timeline, typically this will be a function or a tween
-     * @param {Function|PIXI.Tween} item
-     * @returns {Character}
-     */
-
-  }, {
-    key: 'addToTimeline',
-    value: function addToTimeline(item) {
-      this.timeline.add(item);
-      return this;
+    else if (run > 1 && rise > 1) {
+        direction = "bottom-right";
     }
-
-    /**
-     * state - setter
-     * Helper method that sets the state on the character and adjusts the object's texture if possible
-     * @param {String} value Name of the state to set on the character which should match a texture
-     *   specified in the spritesheet
-     * @throws {Error} In order for a state to be set, a texture must be specified in the spritesheet
-     */
-
-  }, {
-    key: 'state',
-    set: function set(value) {
-      var stateObj = (0, _collection.find)(this.states, { name: value });
-      if (!stateObj) {
-        throw new Error('The requested state (' + value + ') is not availble for this Character.');
-      }
-      this.stateVal = value;
-      // animation is jacked when there's only one texture in latest pixi
-      // this hack is gross, prolly better to render two identical frames
-      // or fix general jank
-      if (stateObj.textures.length === 1) {
-        stateObj.textures = stateObj.textures.concat(stateObj.textures);
-      }
-      this.textures = stateObj.textures;
-      this.animationSpeed = stateObj.animationSpeed;
-      this.loop = Object.prototype.hasOwnProperty.call(stateObj, 'loop') ? stateObj.loop : true;
-      this.play();
+    if (run !== 0 && Math.abs(rise / run) < 0.3) {
+        if (run > 1) {
+            direction = "right";
+        }
+        else {
+            direction = "left";
+        }
     }
-
-    /**
-     * state - get
-     * Helper methods that returns the existin
-     * @returns {String}
-     */
-    ,
-    get: function get() {
-      return this.stateVal ? this.stateVal : '';
+    return direction;
+}
+function toggleFullscreen() {
+    const doc = window.document;
+    const docEl = doc.documentElement;
+    const requestFullScreen = docEl.requestFullscreen ||
+        docEl.mozRequestFullScreen ||
+        docEl.webkitRequestFullScreen ||
+        docEl.msRequestFullscreen;
+    const cancelFullScreen = doc.exitFullscreen ||
+        doc.mozCancelFullScreen ||
+        doc.webkitExitFullscreen ||
+        doc.msExitFullscreen;
+    const isFullscreen = doc.fullscreenElement ||
+        doc.mozFullScreenElement ||
+        doc.webkitFullscreenElement ||
+        doc.msFullscreenElement;
+    if (!isFullscreen) {
+        requestFullScreen.call(docEl);
     }
-  }]);
+    else {
+        cancelFullScreen.call(doc);
+    }
+}
 
-  return Character;
-}(_pixi.extras.AnimatedSprite);
-
-exports.default = Character;
 
 /***/ }),
-/* 161 */
+/* 159 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dist_audio_json__ = __webpack_require__(318);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__dist_audio_json___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0__dist_audio_json__);
+
+const Howler = __webpack_require__(317);
+const sound = new Howler.Howl(__WEBPACK_IMPORTED_MODULE_0__dist_audio_json___default.a);
+/* harmony default export */ __webpack_exports__["a"] = (sound);
+
+
+/***/ }),
+/* 160 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19851,7 +19688,7 @@ exports.default = Character;
 
 
 
-const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.plugin({
+const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.plugin({
 	propName: "attr",
 	API: 2,
 	version: "0.6.1",
@@ -19884,7 +19721,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 
 
 /***/ }),
-/* 162 */
+/* 161 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19909,7 +19746,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 			_r2 = [],
 			_r3 = [],
 			_corProps = {},
-			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.globals,
+			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.globals,
 			Segment = function(a, b, c, d) {
 				if (c === d) { //if c and d match, the final autoRotate value could lock at -90 degrees, so differentiate them slightly.
 					c = d - (d - b) / 1000000;
@@ -20201,7 +20038,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 
 
 
-			BezierPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.plugin({
+			BezierPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.plugin({
 					propName: "bezier",
 					priority: -1,
 					version: "1.3.8",
@@ -20496,7 +20333,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 
 
 /***/ }),
-/* 163 */
+/* 162 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -20515,21 +20352,21 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
  */
 
 
-	__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("plugins.CSSPlugin", ["plugins.TweenPlugin","TweenLite"], function() {
+	__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine("plugins.CSSPlugin", ["plugins.TweenPlugin","TweenLite"], function() {
 
 		/** @constructor **/
 		var CSSPlugin = function() {
-				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* TweenPlugin */].call(this, "css");
+				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["f" /* TweenPlugin */].call(this, "css");
 				this._overwriteProps.length = 0;
 				this.setRatio = CSSPlugin.prototype.setRatio; //speed optimization (avoid prototype lookup on this "hot" method)
 			},
-			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.globals,
+			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.globals,
 			_hasPriority, //turns true whenever a CSSPropTween instance is created that has a priority other than 0. This helps us discern whether or not we should spend the time organizing the linked list or not after a CSSPlugin's _onInitTween() method is called.
 			_suffixMap, //we set this in _onInitTween() each time as a way to have a persistent variable we can use in other methods like _parse() without having to pass it around as a parameter and we keep _parse() decoupled from a particular CSSPlugin instance
 			_cs, //computed style (we store this in a shared variable to conserve memory and make minification tighter
 			_overwriteProps, //alias to the currently instantiating CSSPlugin's _overwriteProps array. We use this closure in order to avoid having to pass a reference around from method to method and aid in minification.
 			_specialProps = {},
-			p = CSSPlugin.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* TweenPlugin */]("css");
+			p = CSSPlugin.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["f" /* TweenPlugin */]("css");
 
 		p.constructor = CSSPlugin;
 		CSSPlugin.version = "1.20.5";
@@ -20563,14 +20400,14 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 			_RAD2DEG = 180 / Math.PI,
 			_forcePT = {},
 			_dummyElement = {style:{}},
-			_doc = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].document || {createElement: function() {return _dummyElement;}},
+			_doc = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].document || {createElement: function() {return _dummyElement;}},
 			_createElement = function(type, ns) {
 				return _doc.createElementNS ? _doc.createElementNS(ns || "http://www.w3.org/1999/xhtml", type) : _doc.createElement(type);
 			},
 			_tempDiv = _createElement("div"),
 			_tempImg = _createElement("img"),
 			_internals = CSSPlugin._internals = {_specialProps:_specialProps}, //provides a hook to a few internal methods that we need to access from inside other plugins
-			_agent = (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].navigator || {}).userAgent || "",
+			_agent = (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].navigator || {}).userAgent || "",
 			_autoRound,
 			_reqSafariFix, //we won't apply the Safari transform fix until we actually come across a tween that affects a transform property (to maintain best performance).
 
@@ -20597,7 +20434,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 				return (_opacityExp.test( ((typeof(v) === "string") ? v : (v.currentStyle ? v.currentStyle.filter : v.style.filter) || "") ) ? ( parseFloat( RegExp.$1 ) / 100 ) : 1);
 			},
 			_log = function(s) {//for logging messages, but in a way that won't throw errors in old versions of IE.
-				if (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].console) {
+				if (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].console) {
 					console.log(s);
 				}
 			},
@@ -20694,7 +20531,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 							style.position = "absolute";
 						}
 						cache = node._gsCache;
-						time = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].ticker.frame;
+						time = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].ticker.frame;
 						if (cache && horiz && cache.time === time) { //performance optimization: we record the width of elements along with the ticker frame so that we can quickly get it again on the same tick (seems relatively safe to assume it wouldn't change on the same tick)
 							return cache.width * v / 100;
 						}
@@ -21076,8 +20913,8 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 			_colorExp.lastIndex = 0;
 		};
 
-		if (!__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].defaultStringFilter) {
-			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].defaultStringFilter = CSSPlugin.colorStringFilter;
+		if (!__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].defaultStringFilter) {
+			__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].defaultStringFilter = CSSPlugin.colorStringFilter;
 		}
 
 		/**
@@ -21708,7 +21545,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 				this.perspective = parseFloat(CSSPlugin.defaultTransformPerspective) || 0;
 				this.force3D = (CSSPlugin.defaultForce3D === false || !_supports3D) ? false : CSSPlugin.defaultForce3D || "auto";
 			},
-			_SVGElement = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].SVGElement,
+			_SVGElement = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].SVGElement,
 			_useSVGTransformAttr,
 			//Some browsers (like Firefox and IE) don't honor transform-origin properly in SVG elements, so we need to manually adjust the matrix accordingly. We feature detect here rather than always doing the conversion for certain browsers because they may fix the problem at some point in the future.
 
@@ -21725,7 +21562,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 			_docElement = _doc.documentElement || {},
 			_forceSVGTransformAttr = (function() {
 				//IE and Android stock don't support CSS transforms on SVG elements, so we must write them to the "transform" attribute. We populate this variable in the _parseTransform() method, and only if/when we come across an SVG element
-				var force = _ieVers || (/Android/i.test(_agent) && !__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].chrome),
+				var force = _ieVers || (/Android/i.test(_agent) && !__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].chrome),
 					svg, rect, width;
 				if (_doc.createElementNS && !force) { //IE8 and earlier doesn't support SVG anyway
 					svg = _createSVG("svg", _docElement);
@@ -22087,11 +21924,11 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 					t._gsTransform = tm; //record to the object's _gsTransform which we use so that tweens can control individual properties independently (we need all the properties to accurately recompose the matrix in the setRatio() method)
 					if (tm.svg) { //if we're supposed to apply transforms to the SVG element's "transform" attribute, make sure there aren't any CSS transforms applied or they'll override the attribute ones. Also clear the transform attribute if we're using CSS, just to be clean.
 						if (_useSVGTransformAttr && t.style[_transformProp]) {
-							__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0.001, function(){ //if we apply this right away (before anything has rendered), we risk there being no transforms for a brief moment and it also interferes with adjusting the transformOrigin in a tween with immediateRender:true (it'd try reading the matrix and it wouldn't have the appropriate data in place because we just removed it).
+							__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0.001, function(){ //if we apply this right away (before anything has rendered), we risk there being no transforms for a brief moment and it also interferes with adjusting the transformOrigin in a tween with immediateRender:true (it'd try reading the matrix and it wouldn't have the appropriate data in place because we just removed it).
 								_removeProp(t.style, _transformProp);
 							});
 						} else if (!_useSVGTransformAttr && t.getAttribute("transform")) {
-							__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0.001, function(){
+							__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0.001, function(){
 								t.removeAttribute("transform");
 							});
 						}
@@ -23311,7 +23148,7 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 				}
 				pt = pt._next;
 			}
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* TweenPlugin */].prototype._kill.call(this, copy);
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["f" /* TweenPlugin */].prototype._kill.call(this, copy);
 		};
 
 
@@ -23362,12 +23199,12 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 		 * @return {Array} An array of TweenLite instances
 		 */
 		CSSPlugin.cascadeTo = function(target, duration, vars) {
-			var tween = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].to(target, duration, vars),
+			var tween = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].to(target, duration, vars),
 				results = [tween],
 				b = [],
 				e = [],
 				targets = [],
-				_reservedProps = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]._internals.reservedProps,
+				_reservedProps = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]._internals.reservedProps,
 				i, difs, p, from;
 			target = tween._targets || tween.target;
 			_getChildStyles(target, b, targets);
@@ -23389,24 +23226,24 @@ const AttrPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].
 					for (p in difs) {
 						from[p] = b[i][p];
 					}
-					results.push(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].fromTo(targets[i], duration, from, difs));
+					results.push(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].fromTo(targets[i], duration, from, difs));
 				}
 			}
 			return results;
 		};
 
-		__WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* TweenPlugin */].activate([CSSPlugin]);
+		__WEBPACK_IMPORTED_MODULE_0__TweenLite__["f" /* TweenPlugin */].activate([CSSPlugin]);
 		return CSSPlugin;
 
 	}, true);
 
-const CSSPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].CSSPlugin;
+const CSSPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].CSSPlugin;
 /* unused harmony export CSSPlugin */
 
 
 
 /***/ }),
-/* 164 */
+/* 163 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -23426,7 +23263,7 @@ const CSSPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].C
 
 
 
-const DirectionalRotationPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.plugin({
+const DirectionalRotationPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.plugin({
 		propName: "directionalRotation",
 		version: "0.3.1",
 		API: 2,
@@ -23501,7 +23338,7 @@ DirectionalRotationPlugin._autoCSS = true;
 
 
 /***/ }),
-/* 165 */
+/* 164 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -23526,21 +23363,21 @@ DirectionalRotationPlugin._autoCSS = true;
 
 
 
-__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.Back", ["easing.Ease"], function() {
+__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine("easing.Back", ["easing.Ease"], function() {
 		
-		var w = (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].GreenSockGlobals || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]),
+		var w = (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].GreenSockGlobals || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]),
 			gs = w.com.greensock,
 			_2PI = Math.PI * 2,
 			_HALF_PI = Math.PI / 2,
 			_class = gs._class,
 			_create = function(n, f) {
 				var C = _class("easing." + n, function(){}, true),
-					p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();
+					p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();
 				p.constructor = C;
 				p.getRatio = f;
 				return C;
 			},
-			_easeReg = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */].register || function(){}, //put an empty function in place just as a safety measure in case someone loads an OLD version of TweenLite.js where Ease.register doesn't exist.
+			_easeReg = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */].register || function(){}, //put an empty function in place just as a safety measure in case someone loads an OLD version of TweenLite.js where Ease.register doesn't exist.
 			_wrap = function(name, EaseOut, EaseIn, EaseInOut, aliases) {
 				var C = _class("easing."+name, {
 					easeOut:new EaseOut(),
@@ -23567,7 +23404,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 						this._p1 = (overshoot || overshoot === 0) ? overshoot : 1.70158;
 						this._p2 = this._p1 * 1.525;
 					}, true), 
-					p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();
+					p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();
 				p.constructor = C;
 				p.getRatio = f;
 				p.config = function(overshoot) {
@@ -23603,7 +23440,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 				this._p3 = this._p1 + this._p2;
 				this._calcEnd = (yoyoMode === true);
 			}, true),
-			p = SlowMo.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */](),
+			p = SlowMo.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */](),
 			SteppedEase, ExpoScaleEase, RoughEase, _createElastic;
 			
 		p.constructor = SlowMo;
@@ -23630,7 +23467,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 				this._p2 = steps + (immediateStart ? 0 : 1);
 				this._p3 = immediateStart ? 1 : 0;
 			}, true);
-		p = SteppedEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();	
+		p = SteppedEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();	
 		p.constructor = SteppedEase;
 		p.getRatio = function(p) {
 			if (p < 0) {
@@ -23652,7 +23489,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 			this._p3 = start;
 			this._ease = ease;
 		}, true);
-		p = ExpoScaleEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();
+		p = ExpoScaleEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();
 		p.constructor = ExpoScaleEase;
 		p.getRatio = function(p) {
 			if (this._ease) {
@@ -23675,7 +23512,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 				i = points,
 				randomize = (vars.randomize !== false),
 				clamp = (vars.clamp === true),
-				template = (vars.template instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]) ? vars.template : null,
+				template = (vars.template instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]) ? vars.template : null,
 				strength = (typeof(vars.strength) === "number") ? vars.strength * 0.4 : 0.4,
 				x, y, bump, invX, obj, pnt;
 			while (--i > -1) {
@@ -23724,7 +23561,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 
 			this._prev = new EasePoint(0, 0, (pnt.t !== 0) ? pnt : pnt.next);
 		}, true);
-		p = RoughEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();
+		p = RoughEase.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();
 		p.constructor = RoughEase;
 		p.getRatio = function(p) {
 			var pnt = this._prev;
@@ -23812,7 +23649,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 					this._p3 = this._p2 / _2PI * (Math.asin(1 / this._p1) || 0);
 					this._p2 = _2PI / this._p2; //precalculate to optimize
 				}, true),
-				p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]();
+				p = C.prototype = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]();
 			p.constructor = C;
 			p.getRatio = f;
 			p.config = function(amplitude, period) {
@@ -23862,7 +23699,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 
 		_class("easing.EaseLookup", {
 				find:function(s) {
-					return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */].map[s];
+					return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */].map[s];
 				}
 			}, true);
 
@@ -23875,40 +23712,40 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("easing.B
 		
 	}, true);
 
-const Back = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Back;
+const Back = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Back;
 /* harmony export (immutable) */ __webpack_exports__["a"] = Back;
 
-const Elastic = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Elastic;
+const Elastic = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Elastic;
 /* harmony export (immutable) */ __webpack_exports__["b"] = Elastic;
 
-const Bounce = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Bounce;
+const Bounce = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Bounce;
 /* harmony export (immutable) */ __webpack_exports__["c"] = Bounce;
 
-const RoughEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].RoughEase;
+const RoughEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].RoughEase;
 /* harmony export (immutable) */ __webpack_exports__["d"] = RoughEase;
 
-const SlowMo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].SlowMo;
+const SlowMo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].SlowMo;
 /* harmony export (immutable) */ __webpack_exports__["e"] = SlowMo;
 
-const SteppedEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].SteppedEase;
+const SteppedEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].SteppedEase;
 /* harmony export (immutable) */ __webpack_exports__["f"] = SteppedEase;
 
-const Circ = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Circ;
+const Circ = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Circ;
 /* harmony export (immutable) */ __webpack_exports__["g"] = Circ;
 
-const Expo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Expo;
+const Expo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Expo;
 /* harmony export (immutable) */ __webpack_exports__["h"] = Expo;
 
-const Sine = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].Sine;
+const Sine = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].Sine;
 /* harmony export (immutable) */ __webpack_exports__["i"] = Sine;
 
-const ExpoScaleEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].ExpoScaleEase;
+const ExpoScaleEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].ExpoScaleEase;
 /* harmony export (immutable) */ __webpack_exports__["j"] = ExpoScaleEase;
 
 
 
 /***/ }),
-/* 166 */
+/* 165 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -23927,7 +23764,7 @@ const ExpoScaleEase = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope *
  **/
 
 
-const RoundPropsPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.plugin({
+const RoundPropsPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.plugin({
 				propName: "roundProps",
 				version: "1.7.0",
 				priority: -1,
@@ -24023,13 +23860,13 @@ const RoundPropsPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScop
 
 
 /***/ }),
-/* 167 */
+/* 166 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return TimelineMax; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__TweenLite__ = __webpack_require__(19);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TimelineLite__ = __webpack_require__(105);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TimelineLite__ = __webpack_require__(103);
 /* unused harmony reexport TimelineLite */
 /*!
  * VERSION: 1.20.5
@@ -24046,7 +23883,7 @@ const RoundPropsPlugin = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScop
 
 
 
-__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TimelineMax", ["TimelineLite","TweenLite","easing.Ease"], function() {
+__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine("TimelineMax", ["TimelineLite","TweenLite","easing.Ease"], function() {
 		
 		var TimelineMax = function(vars) {
 				__WEBPACK_IMPORTED_MODULE_1__TimelineLite__["a" /* default */].call(this, vars);
@@ -24057,11 +23894,11 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 				this._dirty = true;
 			},
 			_tinyNum = 0.0000000001,
-			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]._internals,
+			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]._internals,
 			_lazyTweens = TweenLiteInternals.lazyTweens,
 			_lazyRender = TweenLiteInternals.lazyRender,
-			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine.globals,
-			_easeNone = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */](null, null, 1, 0),
+			_globals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine.globals,
+			_easeNone = new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */](null, null, 1, 0),
 			p = TimelineMax.prototype = new __WEBPACK_IMPORTED_MODULE_1__TimelineLite__["a" /* default */]();
 			
 		p.constructor = TimelineMax;
@@ -24077,7 +23914,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		};
 		
 		p.addCallback = function(callback, position, params, scope) {
-			return this.add( __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].delayedCall(0, callback, params, scope), position);
+			return this.add( __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].delayedCall(0, callback, params, scope), position);
 		};
 		
 		p.removeCallback = function(callback, position) {
@@ -24105,7 +23942,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		p.tweenTo = function(position, vars) {
 			vars = vars || {};
 			var copy = {ease:_easeNone, useFrames:this.usesFrames(), immediateRender:false, lazy:false},
-				Engine = (vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */],
+				Engine = (vars.repeat && _globals.TweenMax) || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */],
 				duration, p, t;
 			for (p in vars) {
 				copy[p] = vars[p];
@@ -24553,56 +24390,55 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("Timeline
 		
 	}, true);
 
-const TimelineMax = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].TimelineMax;
+const TimelineMax = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].TimelineMax;
 /* unused harmony export TimelineMax */
 
 
 
 /***/ }),
-/* 168 */
+/* 167 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__TweenLite__ = __webpack_require__(19);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TimelineLite__ = __webpack_require__(105);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__TimelineMax__ = __webpack_require__(167);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__TweenMax__ = __webpack_require__(321);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__CSSPlugin__ = __webpack_require__(163);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__AttrPlugin__ = __webpack_require__(161);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__RoundPropsPlugin__ = __webpack_require__(166);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__DirectionalRotationPlugin__ = __webpack_require__(164);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__BezierPlugin__ = __webpack_require__(162);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__EasePack__ = __webpack_require__(165);
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return __WEBPACK_IMPORTED_MODULE_3__TweenMax__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "TweenLite", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "TweenMax", function() { return __WEBPACK_IMPORTED_MODULE_3__TweenMax__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "TimelineLite", function() { return __WEBPACK_IMPORTED_MODULE_1__TimelineLite__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "TimelineMax", function() { return __WEBPACK_IMPORTED_MODULE_2__TimelineMax__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "CSSPlugin", function() { return __WEBPACK_IMPORTED_MODULE_4__CSSPlugin__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "AttrPlugin", function() { return __WEBPACK_IMPORTED_MODULE_5__AttrPlugin__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "BezierPlugin", function() { return __WEBPACK_IMPORTED_MODULE_8__BezierPlugin__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "RoundPropsPlugin", function() { return __WEBPACK_IMPORTED_MODULE_6__RoundPropsPlugin__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "DirectionalRotationPlugin", function() { return __WEBPACK_IMPORTED_MODULE_7__DirectionalRotationPlugin__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "TweenPlugin", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Ease", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Power0", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Power1", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Power2", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["f"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Power3", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["g"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Power4", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["h"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Linear", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["i"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Back", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["a"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Elastic", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["b"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Bounce", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["c"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "RoughEase", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["d"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "SlowMo", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["e"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "SteppedEase", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["f"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Circ", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["g"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Expo", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["h"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "Sine", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["i"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "ExpoScaleEase", function() { return __WEBPACK_IMPORTED_MODULE_9__EasePack__["j"]; });
-/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "_gsScope", function() { return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j"]; });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TimelineLite__ = __webpack_require__(103);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__TimelineMax__ = __webpack_require__(166);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__TweenMax__ = __webpack_require__(315);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__CSSPlugin__ = __webpack_require__(162);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__AttrPlugin__ = __webpack_require__(160);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__RoundPropsPlugin__ = __webpack_require__(165);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__DirectionalRotationPlugin__ = __webpack_require__(163);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__BezierPlugin__ = __webpack_require__(161);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__EasePack__ = __webpack_require__(164);
+/* unused harmony reexport default */
+/* unused harmony reexport TweenLite */
+/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "b", function() { return __WEBPACK_IMPORTED_MODULE_3__TweenMax__["a"]; });
+/* harmony reexport (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return __WEBPACK_IMPORTED_MODULE_1__TimelineLite__["a"]; });
+/* unused harmony reexport TimelineMax */
+/* unused harmony reexport CSSPlugin */
+/* unused harmony reexport AttrPlugin */
+/* unused harmony reexport BezierPlugin */
+/* unused harmony reexport RoundPropsPlugin */
+/* unused harmony reexport DirectionalRotationPlugin */
+/* unused harmony reexport TweenPlugin */
+/* unused harmony reexport Ease */
+/* unused harmony reexport Power0 */
+/* unused harmony reexport Power1 */
+/* unused harmony reexport Power2 */
+/* unused harmony reexport Power3 */
+/* unused harmony reexport Power4 */
+/* unused harmony reexport Linear */
+/* unused harmony reexport Back */
+/* unused harmony reexport Elastic */
+/* unused harmony reexport Bounce */
+/* unused harmony reexport RoughEase */
+/* unused harmony reexport SlowMo */
+/* unused harmony reexport SteppedEase */
+/* unused harmony reexport Circ */
+/* unused harmony reexport Expo */
+/* unused harmony reexport Sine */
+/* unused harmony reexport ExpoScaleEase */
+/* unused harmony reexport _gsScope */
 /*!
  * VERSION: 1.20.5
  * DATE: 2018-05-21
@@ -24631,10 +24467,10 @@ Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
 
 
 /***/ }),
-/* 169 */
+/* 168 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46),
+var getNative = __webpack_require__(47),
     root = __webpack_require__(12);
 
 /* Built-in method references that are verified to be native. */
@@ -24644,7 +24480,7 @@ module.exports = Set;
 
 
 /***/ }),
-/* 170 */
+/* 169 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var root = __webpack_require__(12);
@@ -24656,10 +24492,10 @@ module.exports = Uint8Array;
 
 
 /***/ }),
-/* 171 */
+/* 170 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46),
+var getNative = __webpack_require__(47),
     root = __webpack_require__(12);
 
 /* Built-in method references that are verified to be native. */
@@ -24669,7 +24505,7 @@ module.exports = WeakMap;
 
 
 /***/ }),
-/* 172 */
+/* 171 */
 /***/ (function(module, exports) {
 
 /**
@@ -24698,15 +24534,15 @@ module.exports = arrayEvery;
 
 
 /***/ }),
-/* 173 */
+/* 172 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseTimes = __webpack_require__(123),
-    isArguments = __webpack_require__(90),
-    isArray = __webpack_require__(3),
+var baseTimes = __webpack_require__(121),
+    isArguments = __webpack_require__(91),
+    isArray = __webpack_require__(2),
     isBuffer = __webpack_require__(62),
     isIndex = __webpack_require__(40),
-    isTypedArray = __webpack_require__(91);
+    isTypedArray = __webpack_require__(92);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -24753,10 +24589,10 @@ module.exports = arrayLikeKeys;
 
 
 /***/ }),
-/* 174 */
+/* 173 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseRandom = __webpack_require__(121);
+var baseRandom = __webpack_require__(119);
 
 /**
  * A specialized version of `_.sample` for arrays.
@@ -24774,7 +24610,7 @@ module.exports = arraySample;
 
 
 /***/ }),
-/* 175 */
+/* 174 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
@@ -24800,7 +24636,7 @@ module.exports = assignMergeValue;
 
 
 /***/ }),
-/* 176 */
+/* 175 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
@@ -24823,10 +24659,10 @@ module.exports = baseAssign;
 
 
 /***/ }),
-/* 177 */
+/* 176 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var get = __webpack_require__(137);
+var get = __webpack_require__(135);
 
 /**
  * The base implementation of `_.at` without support for individual paths.
@@ -24852,7 +24688,7 @@ module.exports = baseAt;
 
 
 /***/ }),
-/* 178 */
+/* 177 */
 /***/ (function(module, exports) {
 
 /** Error message constants. */
@@ -24879,11 +24715,11 @@ module.exports = baseDelay;
 
 
 /***/ }),
-/* 179 */
+/* 178 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseForOwnRight = __webpack_require__(114),
-    createBaseEach = __webpack_require__(205);
+var baseForOwnRight = __webpack_require__(112),
+    createBaseEach = __webpack_require__(204);
 
 /**
  * The base implementation of `_.forEachRight` without support for iteratee shorthands.
@@ -24899,7 +24735,7 @@ module.exports = baseEachRight;
 
 
 /***/ }),
-/* 180 */
+/* 179 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseEach = __webpack_require__(36);
@@ -24926,7 +24762,7 @@ module.exports = baseFilter;
 
 
 /***/ }),
-/* 181 */
+/* 180 */
 /***/ (function(module, exports) {
 
 /**
@@ -24955,10 +24791,10 @@ module.exports = baseFindKey;
 
 
 /***/ }),
-/* 182 */
+/* 181 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createBaseFor = __webpack_require__(206);
+var createBaseFor = __webpack_require__(205);
 
 /**
  * This function is like `baseFor` except that it iterates over properties
@@ -24976,11 +24812,11 @@ module.exports = baseForRight;
 
 
 /***/ }),
-/* 183 */
+/* 182 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayPush = __webpack_require__(51),
-    isArray = __webpack_require__(3);
+var arrayPush = __webpack_require__(52),
+    isArray = __webpack_require__(2);
 
 /**
  * The base implementation of `getAllKeys` and `getAllKeysIn` which uses
@@ -25002,10 +24838,10 @@ module.exports = baseGetAllKeys;
 
 
 /***/ }),
-/* 184 */
+/* 183 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsEqualDeep = __webpack_require__(348),
+var baseIsEqualDeep = __webpack_require__(342),
     isObjectLike = __webpack_require__(17);
 
 /**
@@ -25036,7 +24872,7 @@ module.exports = baseIsEqual;
 
 
 /***/ }),
-/* 185 */
+/* 184 */
 /***/ (function(module, exports) {
 
 /**
@@ -25054,11 +24890,11 @@ module.exports = baseIsNaN;
 
 
 /***/ }),
-/* 186 */
+/* 185 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isPrototype = __webpack_require__(87),
-    nativeKeys = __webpack_require__(413);
+var isPrototype = __webpack_require__(88),
+    nativeKeys = __webpack_require__(408);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -25090,7 +24926,7 @@ module.exports = baseKeys;
 
 
 /***/ }),
-/* 187 */
+/* 186 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseEach = __webpack_require__(36),
@@ -25118,12 +24954,12 @@ module.exports = baseMap;
 
 
 /***/ }),
-/* 188 */
+/* 187 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsMatch = __webpack_require__(350),
-    getMatchData = __webpack_require__(385),
-    matchesStrictComparable = __webpack_require__(225);
+var baseIsMatch = __webpack_require__(344),
+    getMatchData = __webpack_require__(380),
+    matchesStrictComparable = __webpack_require__(224);
 
 /**
  * The base implementation of `_.matches` which doesn't clone `source`.
@@ -25146,15 +24982,15 @@ module.exports = baseMatches;
 
 
 /***/ }),
-/* 189 */
+/* 188 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsEqual = __webpack_require__(184),
-    get = __webpack_require__(137),
-    hasIn = __webpack_require__(138),
-    isKey = __webpack_require__(132),
-    isStrictComparable = __webpack_require__(223),
-    matchesStrictComparable = __webpack_require__(225),
+var baseIsEqual = __webpack_require__(183),
+    get = __webpack_require__(135),
+    hasIn = __webpack_require__(136),
+    isKey = __webpack_require__(130),
+    isStrictComparable = __webpack_require__(222),
+    matchesStrictComparable = __webpack_require__(224),
     toKey = __webpack_require__(27);
 
 /** Used to compose bitmasks for value comparisons. */
@@ -25185,7 +25021,7 @@ module.exports = baseMatchesProperty;
 
 
 /***/ }),
-/* 190 */
+/* 189 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isIndex = __webpack_require__(40);
@@ -25211,16 +25047,18 @@ module.exports = baseNth;
 
 
 /***/ }),
-/* 191 */
+/* 190 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
+    baseGet = __webpack_require__(45),
     baseIteratee = __webpack_require__(0),
-    baseMap = __webpack_require__(187),
-    baseSortBy = __webpack_require__(364),
+    baseMap = __webpack_require__(186),
+    baseSortBy = __webpack_require__(358),
     baseUnary = __webpack_require__(30),
-    compareMultiple = __webpack_require__(372),
-    identity = __webpack_require__(33);
+    compareMultiple = __webpack_require__(367),
+    identity = __webpack_require__(33),
+    isArray = __webpack_require__(2);
 
 /**
  * The base implementation of `_.orderBy` without param guards.
@@ -25232,8 +25070,21 @@ var arrayMap = __webpack_require__(7),
  * @returns {Array} Returns the new sorted array.
  */
 function baseOrderBy(collection, iteratees, orders) {
+  if (iteratees.length) {
+    iteratees = arrayMap(iteratees, function(iteratee) {
+      if (isArray(iteratee)) {
+        return function(value) {
+          return baseGet(value, iteratee.length === 1 ? iteratee[0] : iteratee);
+        }
+      }
+      return iteratee;
+    });
+  } else {
+    iteratees = [identity];
+  }
+
   var index = -1;
-  iteratees = arrayMap(iteratees.length ? iteratees : [identity], baseUnary(baseIteratee));
+  iteratees = arrayMap(iteratees, baseUnary(baseIteratee));
 
   var result = baseMap(collection, function(value, key, collection) {
     var criteria = arrayMap(iteratees, function(iteratee) {
@@ -25251,10 +25102,10 @@ module.exports = baseOrderBy;
 
 
 /***/ }),
-/* 192 */
+/* 191 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53),
+var baseGet = __webpack_require__(45),
     baseSet = __webpack_require__(61),
     castPath = __webpack_require__(38);
 
@@ -25287,10 +25138,10 @@ module.exports = basePickBy;
 
 
 /***/ }),
-/* 193 */
+/* 192 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUnset = __webpack_require__(124),
+var baseUnset = __webpack_require__(122),
     isIndex = __webpack_require__(40);
 
 /** Used for built-in method references. */
@@ -25330,7 +25181,7 @@ module.exports = basePullAt;
 
 
 /***/ }),
-/* 194 */
+/* 193 */
 /***/ (function(module, exports) {
 
 /**
@@ -25359,11 +25210,11 @@ module.exports = baseReduce;
 
 
 /***/ }),
-/* 195 */
+/* 194 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var identity = __webpack_require__(33),
-    metaMap = __webpack_require__(226);
+    metaMap = __webpack_require__(225);
 
 /**
  * The base implementation of `setData` without support for hot loop shorting.
@@ -25382,7 +25233,7 @@ module.exports = baseSetData;
 
 
 /***/ }),
-/* 196 */
+/* 195 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var eq = __webpack_require__(32);
@@ -25418,10 +25269,10 @@ module.exports = baseSortedUniq;
 
 
 /***/ }),
-/* 197 */
+/* 196 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53),
+var baseGet = __webpack_require__(45),
     baseSet = __webpack_require__(61);
 
 /**
@@ -25442,7 +25293,7 @@ module.exports = baseUpdate;
 
 
 /***/ }),
-/* 198 */
+/* 197 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7);
@@ -25467,7 +25318,7 @@ module.exports = baseValues;
 
 
 /***/ }),
-/* 199 */
+/* 198 */
 /***/ (function(module, exports) {
 
 /**
@@ -25496,7 +25347,7 @@ module.exports = baseZipObject;
 
 
 /***/ }),
-/* 200 */
+/* 199 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(module) {var root = __webpack_require__(12);
@@ -25538,10 +25389,10 @@ module.exports = cloneBuffer;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(100)(module)))
 
 /***/ }),
-/* 201 */
+/* 200 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var cloneArrayBuffer = __webpack_require__(127);
+var cloneArrayBuffer = __webpack_require__(125);
 
 /**
  * Creates a clone of `typedArray`.
@@ -25560,7 +25411,7 @@ module.exports = cloneTypedArray;
 
 
 /***/ }),
-/* 202 */
+/* 201 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isSymbol = __webpack_require__(41);
@@ -25607,7 +25458,7 @@ module.exports = compareAscending;
 
 
 /***/ }),
-/* 203 */
+/* 202 */
 /***/ (function(module, exports) {
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -25652,7 +25503,7 @@ module.exports = composeArgs;
 
 
 /***/ }),
-/* 204 */
+/* 203 */
 /***/ (function(module, exports) {
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -25699,7 +25550,7 @@ module.exports = composeArgsRight;
 
 
 /***/ }),
-/* 205 */
+/* 204 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isArrayLike = __webpack_require__(22);
@@ -25737,7 +25588,7 @@ module.exports = createBaseEach;
 
 
 /***/ }),
-/* 206 */
+/* 205 */
 /***/ (function(module, exports) {
 
 /**
@@ -25768,7 +25619,7 @@ module.exports = createBaseFor;
 
 
 /***/ }),
-/* 207 */
+/* 206 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
@@ -25799,15 +25650,15 @@ module.exports = createFind;
 
 
 /***/ }),
-/* 208 */
+/* 207 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var LodashWrapper = __webpack_require__(108),
+var LodashWrapper = __webpack_require__(106),
     flatRest = __webpack_require__(39),
-    getData = __webpack_require__(130),
-    getFuncName = __webpack_require__(218),
-    isArray = __webpack_require__(3),
-    isLaziable = __webpack_require__(222);
+    getData = __webpack_require__(128),
+    getFuncName = __webpack_require__(217),
+    isArray = __webpack_require__(2),
+    isLaziable = __webpack_require__(221);
 
 /** Error message constants. */
 var FUNC_ERROR_TEXT = 'Expected a function';
@@ -25883,17 +25734,17 @@ module.exports = createFlow;
 
 
 /***/ }),
-/* 209 */
+/* 208 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var composeArgs = __webpack_require__(203),
-    composeArgsRight = __webpack_require__(204),
-    countHolders = __webpack_require__(376),
-    createCtor = __webpack_require__(84),
-    createRecurry = __webpack_require__(212),
+var composeArgs = __webpack_require__(202),
+    composeArgsRight = __webpack_require__(203),
+    countHolders = __webpack_require__(371),
+    createCtor = __webpack_require__(85),
+    createRecurry = __webpack_require__(211),
     getHolder = __webpack_require__(55),
-    reorder = __webpack_require__(417),
-    replaceHolders = __webpack_require__(47),
+    reorder = __webpack_require__(412),
+    replaceHolders = __webpack_require__(48),
     root = __webpack_require__(12);
 
 /** Used to compose bitmasks for function metadata. */
@@ -25981,10 +25832,10 @@ module.exports = createHybrid;
 
 
 /***/ }),
-/* 210 */
+/* 209 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseInverter = __webpack_require__(346);
+var baseInverter = __webpack_require__(340);
 
 /**
  * Creates a function like `_.invertBy`.
@@ -26004,12 +25855,12 @@ module.exports = createInverter;
 
 
 /***/ }),
-/* 211 */
+/* 210 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseRange = __webpack_require__(358),
+var baseRange = __webpack_require__(352),
     isIterateeCall = __webpack_require__(21),
-    toFinite = __webpack_require__(93);
+    toFinite = __webpack_require__(94);
 
 /**
  * Creates a `_.range` or `_.rangeRight` function.
@@ -26040,12 +25891,12 @@ module.exports = createRange;
 
 
 /***/ }),
-/* 212 */
+/* 211 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isLaziable = __webpack_require__(222),
-    setData = __webpack_require__(231),
-    setWrapToString = __webpack_require__(232);
+var isLaziable = __webpack_require__(221),
+    setData = __webpack_require__(230),
+    setWrapToString = __webpack_require__(231);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_BIND_FLAG = 1,
@@ -26102,13 +25953,13 @@ module.exports = createRecurry;
 
 
 /***/ }),
-/* 213 */
+/* 212 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseToPairs = __webpack_require__(365),
+var baseToPairs = __webpack_require__(359),
     getTag = __webpack_require__(56),
-    mapToArray = __webpack_require__(224),
-    setToPairs = __webpack_require__(420);
+    mapToArray = __webpack_require__(223),
+    setToPairs = __webpack_require__(415);
 
 /** `Object#toString` result references. */
 var mapTag = '[object Map]',
@@ -26138,10 +25989,10 @@ module.exports = createToPairs;
 
 
 /***/ }),
-/* 214 */
+/* 213 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46);
+var getNative = __webpack_require__(47);
 
 var defineProperty = (function() {
   try {
@@ -26155,12 +26006,12 @@ module.exports = defineProperty;
 
 
 /***/ }),
-/* 215 */
+/* 214 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var SetCache = __webpack_require__(72),
-    arraySome = __webpack_require__(112),
-    cacheHas = __webpack_require__(82);
+var SetCache = __webpack_require__(73),
+    arraySome = __webpack_require__(110),
+    cacheHas = __webpack_require__(83);
 
 /** Used to compose bitmasks for value comparisons. */
 var COMPARE_PARTIAL_FLAG = 1,
@@ -26187,10 +26038,11 @@ function equalArrays(array, other, bitmask, customizer, equalFunc, stack) {
   if (arrLength != othLength && !(isPartial && othLength > arrLength)) {
     return false;
   }
-  // Assume cyclic values are equal.
-  var stacked = stack.get(array);
-  if (stacked && stack.get(other)) {
-    return stacked == other;
+  // Check that cyclic values are equal.
+  var arrStacked = stack.get(array);
+  var othStacked = stack.get(other);
+  if (arrStacked && othStacked) {
+    return arrStacked == other && othStacked == array;
   }
   var index = -1,
       result = true,
@@ -26244,7 +26096,7 @@ module.exports = equalArrays;
 
 
 /***/ }),
-/* 216 */
+/* 215 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global) {/** Detect free variable `global` from Node.js. */
@@ -26255,11 +26107,11 @@ module.exports = freeGlobal;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
 
 /***/ }),
-/* 217 */
+/* 216 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGetAllKeys = __webpack_require__(183),
-    getSymbols = __webpack_require__(131),
+var baseGetAllKeys = __webpack_require__(182),
+    getSymbols = __webpack_require__(129),
     keys = __webpack_require__(13);
 
 /**
@@ -26277,10 +26129,10 @@ module.exports = getAllKeys;
 
 
 /***/ }),
-/* 218 */
+/* 217 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var realNames = __webpack_require__(416);
+var realNames = __webpack_require__(411);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -26314,13 +26166,13 @@ module.exports = getFuncName;
 
 
 /***/ }),
-/* 219 */
+/* 218 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayPush = __webpack_require__(51),
-    getPrototype = __webpack_require__(86),
-    getSymbols = __webpack_require__(131),
-    stubArray = __webpack_require__(144);
+var arrayPush = __webpack_require__(52),
+    getPrototype = __webpack_require__(87),
+    getSymbols = __webpack_require__(129),
+    stubArray = __webpack_require__(142);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
 var nativeGetSymbols = Object.getOwnPropertySymbols;
@@ -26345,14 +26197,14 @@ module.exports = getSymbolsIn;
 
 
 /***/ }),
-/* 220 */
+/* 219 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var castPath = __webpack_require__(38),
-    isArguments = __webpack_require__(90),
-    isArray = __webpack_require__(3),
+    isArguments = __webpack_require__(91),
+    isArray = __webpack_require__(2),
     isIndex = __webpack_require__(40),
-    isLength = __webpack_require__(139),
+    isLength = __webpack_require__(137),
     toKey = __webpack_require__(27);
 
 /**
@@ -26390,12 +26242,12 @@ module.exports = hasPath;
 
 
 /***/ }),
-/* 221 */
+/* 220 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseCreate = __webpack_require__(52),
-    getPrototype = __webpack_require__(86),
-    isPrototype = __webpack_require__(87);
+var baseCreate = __webpack_require__(53),
+    getPrototype = __webpack_require__(87),
+    isPrototype = __webpack_require__(88);
 
 /**
  * Initializes an object clone.
@@ -26414,13 +26266,13 @@ module.exports = initCloneObject;
 
 
 /***/ }),
-/* 222 */
+/* 221 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var LazyWrapper = __webpack_require__(107),
-    getData = __webpack_require__(130),
-    getFuncName = __webpack_require__(218),
-    lodash = __webpack_require__(596);
+var LazyWrapper = __webpack_require__(105),
+    getData = __webpack_require__(128),
+    getFuncName = __webpack_require__(217),
+    lodash = __webpack_require__(592);
 
 /**
  * Checks if `func` has a lazy counterpart.
@@ -26448,7 +26300,7 @@ module.exports = isLaziable;
 
 
 /***/ }),
-/* 223 */
+/* 222 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(9);
@@ -26469,7 +26321,7 @@ module.exports = isStrictComparable;
 
 
 /***/ }),
-/* 224 */
+/* 223 */
 /***/ (function(module, exports) {
 
 /**
@@ -26493,7 +26345,7 @@ module.exports = mapToArray;
 
 
 /***/ }),
-/* 225 */
+/* 224 */
 /***/ (function(module, exports) {
 
 /**
@@ -26519,10 +26371,10 @@ module.exports = matchesStrictComparable;
 
 
 /***/ }),
-/* 226 */
+/* 225 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var WeakMap = __webpack_require__(171);
+var WeakMap = __webpack_require__(170);
 
 /** Used to store function metadata. */
 var metaMap = WeakMap && new WeakMap;
@@ -26531,7 +26383,7 @@ module.exports = metaMap;
 
 
 /***/ }),
-/* 227 */
+/* 226 */
 /***/ (function(module, exports) {
 
 /**
@@ -26552,7 +26404,7 @@ module.exports = overArg;
 
 
 /***/ }),
-/* 228 */
+/* 227 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16);
@@ -26594,10 +26446,10 @@ module.exports = overRest;
 
 
 /***/ }),
-/* 229 */
+/* 228 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53),
+var baseGet = __webpack_require__(45),
     baseSlice = __webpack_require__(20);
 
 /**
@@ -26616,7 +26468,7 @@ module.exports = parent;
 
 
 /***/ }),
-/* 230 */
+/* 229 */
 /***/ (function(module, exports) {
 
 /**
@@ -26643,11 +26495,11 @@ module.exports = safeGet;
 
 
 /***/ }),
-/* 231 */
+/* 230 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSetData = __webpack_require__(195),
-    shortOut = __webpack_require__(233);
+var baseSetData = __webpack_require__(194),
+    shortOut = __webpack_require__(232);
 
 /**
  * Sets metadata for `func`.
@@ -26669,13 +26521,13 @@ module.exports = setData;
 
 
 /***/ }),
-/* 232 */
+/* 231 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getWrapDetails = __webpack_require__(388),
-    insertWrapDetails = __webpack_require__(397),
-    setToString = __webpack_require__(135),
-    updateWrapDetails = __webpack_require__(430);
+var getWrapDetails = __webpack_require__(383),
+    insertWrapDetails = __webpack_require__(392),
+    setToString = __webpack_require__(133),
+    updateWrapDetails = __webpack_require__(426);
 
 /**
  * Sets the `toString` method of `wrapper` to mimic the source of `reference`
@@ -26696,7 +26548,7 @@ module.exports = setWrapToString;
 
 
 /***/ }),
-/* 233 */
+/* 232 */
 /***/ (function(module, exports) {
 
 /** Used to detect hot functions by number of calls within a span of milliseconds. */
@@ -26739,10 +26591,10 @@ module.exports = shortOut;
 
 
 /***/ }),
-/* 234 */
+/* 233 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var memoizeCapped = __webpack_require__(411);
+var memoizeCapped = __webpack_require__(406);
 
 /** Used to match property names within property paths. */
 var rePropName = /[^.[\]]+|\[(?:(-?\d+(?:\.\d+)?)|(["'])((?:(?!\2)[^\\]|\\.)*?)\2)\]|(?=(?:\.|\[\])(?:\.|\[\]|$))/g;
@@ -26772,7 +26624,7 @@ module.exports = stringToPath;
 
 
 /***/ }),
-/* 235 */
+/* 234 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -26804,7 +26656,7 @@ module.exports = toSource;
 
 
 /***/ }),
-/* 236 */
+/* 235 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var createWrap = __webpack_require__(31);
@@ -26839,12 +26691,12 @@ module.exports = ary;
 
 
 /***/ }),
-/* 237 */
+/* 236 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
     createAssigner = __webpack_require__(54),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * This method is like `_.assign` except that it iterates over own and
@@ -26885,12 +26737,12 @@ module.exports = assignIn;
 
 
 /***/ }),
-/* 238 */
+/* 237 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
     createAssigner = __webpack_require__(54),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * This method is like `_.assignIn` except that it accepts `customizer`
@@ -26929,7 +26781,7 @@ module.exports = assignInWith;
 
 
 /***/ }),
-/* 239 */
+/* 238 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toInteger = __webpack_require__(6);
@@ -26975,13 +26827,13 @@ module.exports = before;
 
 
 /***/ }),
-/* 240 */
+/* 239 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
     createWrap = __webpack_require__(31),
     getHolder = __webpack_require__(55),
-    replaceHolders = __webpack_require__(47);
+    replaceHolders = __webpack_require__(48);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_BIND_FLAG = 1,
@@ -27038,47 +26890,47 @@ module.exports = bind;
 
 
 /***/ }),
-/* 241 */
+/* 240 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'countBy': __webpack_require__(446),
-  'each': __webpack_require__(462),
-  'eachRight': __webpack_require__(463),
-  'every': __webpack_require__(466),
-  'filter': __webpack_require__(470),
-  'find': __webpack_require__(471),
-  'findLast': __webpack_require__(473),
-  'flatMap': __webpack_require__(476),
-  'flatMapDeep': __webpack_require__(477),
-  'flatMapDepth': __webpack_require__(478),
-  'forEach': __webpack_require__(246),
-  'forEachRight': __webpack_require__(247),
-  'groupBy': __webpack_require__(492),
-  'includes': __webpack_require__(495),
-  'invokeMap': __webpack_require__(504),
-  'keyBy': __webpack_require__(510),
-  'map': __webpack_require__(92),
-  'orderBy': __webpack_require__(526),
-  'partition': __webpack_require__(532),
-  'reduce': __webpack_require__(543),
-  'reduceRight': __webpack_require__(544),
-  'reject': __webpack_require__(545),
-  'sample': __webpack_require__(550),
-  'sampleSize': __webpack_require__(551),
-  'shuffle': __webpack_require__(554),
-  'size': __webpack_require__(555),
-  'some': __webpack_require__(557),
-  'sortBy': __webpack_require__(558)
+  'countBy': __webpack_require__(442),
+  'each': __webpack_require__(458),
+  'eachRight': __webpack_require__(459),
+  'every': __webpack_require__(462),
+  'filter': __webpack_require__(466),
+  'find': __webpack_require__(467),
+  'findLast': __webpack_require__(469),
+  'flatMap': __webpack_require__(472),
+  'flatMapDeep': __webpack_require__(473),
+  'flatMapDepth': __webpack_require__(474),
+  'forEach': __webpack_require__(245),
+  'forEachRight': __webpack_require__(246),
+  'groupBy': __webpack_require__(488),
+  'includes': __webpack_require__(491),
+  'invokeMap': __webpack_require__(500),
+  'keyBy': __webpack_require__(506),
+  'map': __webpack_require__(93),
+  'orderBy': __webpack_require__(522),
+  'partition': __webpack_require__(528),
+  'reduce': __webpack_require__(539),
+  'reduceRight': __webpack_require__(540),
+  'reject': __webpack_require__(541),
+  'sample': __webpack_require__(546),
+  'sampleSize': __webpack_require__(547),
+  'shuffle': __webpack_require__(550),
+  'size': __webpack_require__(551),
+  'some': __webpack_require__(553),
+  'sortBy': __webpack_require__(554)
 };
 
 
 /***/ }),
-/* 242 */
+/* 241 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(9),
-    now = __webpack_require__(520),
+    now = __webpack_require__(516),
     toNumber = __webpack_require__(63);
 
 /** Error message constants. */
@@ -27271,10 +27123,10 @@ module.exports = debounce;
 
 
 /***/ }),
-/* 243 */
+/* 242 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindIndex = __webpack_require__(77),
+var baseFindIndex = __webpack_require__(78),
     baseIteratee = __webpack_require__(0),
     toInteger = __webpack_require__(6);
 
@@ -27332,10 +27184,10 @@ module.exports = findIndex;
 
 
 /***/ }),
-/* 244 */
+/* 243 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindIndex = __webpack_require__(77),
+var baseFindIndex = __webpack_require__(78),
     baseIteratee = __webpack_require__(0),
     toInteger = __webpack_require__(6);
 
@@ -27397,7 +27249,7 @@ module.exports = findLastIndex;
 
 
 /***/ }),
-/* 245 */
+/* 244 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11);
@@ -27425,13 +27277,13 @@ module.exports = flatten;
 
 
 /***/ }),
-/* 246 */
+/* 245 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEach = __webpack_require__(50),
+var arrayEach = __webpack_require__(51),
     baseEach = __webpack_require__(36),
     castFunction = __webpack_require__(24),
-    isArray = __webpack_require__(3);
+    isArray = __webpack_require__(2);
 
 /**
  * Iterates over elements of `collection` and invokes `iteratee` for each element.
@@ -27472,13 +27324,13 @@ module.exports = forEach;
 
 
 /***/ }),
-/* 247 */
+/* 246 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEachRight = __webpack_require__(330),
-    baseEachRight = __webpack_require__(179),
+var arrayEachRight = __webpack_require__(324),
+    baseEachRight = __webpack_require__(178),
     castFunction = __webpack_require__(24),
-    isArray = __webpack_require__(3);
+    isArray = __webpack_require__(2);
 
 /**
  * This method is like `_.forEach` except that it iterates over elements of
@@ -27509,7 +27361,7 @@ module.exports = forEachRight;
 
 
 /***/ }),
-/* 248 */
+/* 247 */
 /***/ (function(module, exports) {
 
 /**
@@ -27538,11 +27390,11 @@ module.exports = head;
 
 
 /***/ }),
-/* 249 */
+/* 248 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
-    isArray = __webpack_require__(3),
+    isArray = __webpack_require__(2),
     isObjectLike = __webpack_require__(17);
 
 /** `Object#toString` result references. */
@@ -27574,10 +27426,10 @@ module.exports = isString;
 
 
 /***/ }),
-/* 250 */
+/* 249 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var MapCache = __webpack_require__(110);
+var MapCache = __webpack_require__(108);
 
 /** Error message constants. */
 var FUNC_ERROR_TEXT = 'Expected a function';
@@ -27653,10 +27505,10 @@ module.exports = memoize;
 
 
 /***/ }),
-/* 251 */
+/* 250 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseMerge = __webpack_require__(118),
+var baseMerge = __webpack_require__(116),
     createAssigner = __webpack_require__(54);
 
 /**
@@ -27698,24 +27550,24 @@ module.exports = mergeWith;
 
 
 /***/ }),
-/* 252 */
+/* 251 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'clamp': __webpack_require__(441),
-  'inRange': __webpack_require__(494),
-  'random': __webpack_require__(539)
+  'clamp': __webpack_require__(437),
+  'inRange': __webpack_require__(490),
+  'random': __webpack_require__(535)
 };
 
 
 /***/ }),
-/* 253 */
+/* 252 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
     createWrap = __webpack_require__(31),
     getHolder = __webpack_require__(55),
-    replaceHolders = __webpack_require__(47);
+    replaceHolders = __webpack_require__(48);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_PARTIAL_FLAG = 32;
@@ -27765,13 +27617,13 @@ module.exports = partial;
 
 
 /***/ }),
-/* 254 */
+/* 253 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
     baseIteratee = __webpack_require__(0),
-    basePickBy = __webpack_require__(192),
-    getAllKeysIn = __webpack_require__(129);
+    basePickBy = __webpack_require__(191),
+    getAllKeysIn = __webpack_require__(127);
 
 /**
  * Creates an object composed of the `object` properties `predicate` returns
@@ -27808,12 +27660,12 @@ module.exports = pickBy;
 
 
 /***/ }),
-/* 255 */
+/* 254 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseProperty = __webpack_require__(119),
-    basePropertyDeep = __webpack_require__(357),
-    isKey = __webpack_require__(132),
+var baseProperty = __webpack_require__(117),
+    basePropertyDeep = __webpack_require__(351),
+    isKey = __webpack_require__(130),
     toKey = __webpack_require__(27);
 
 /**
@@ -27846,10 +27698,10 @@ module.exports = property;
 
 
 /***/ }),
-/* 256 */
+/* 255 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var basePullAll = __webpack_require__(120);
+var basePullAll = __webpack_require__(118);
 
 /**
  * This method is like `_.pull` except that it accepts an array of values to remove.
@@ -27881,7 +27733,7 @@ module.exports = pullAll;
 
 
 /***/ }),
-/* 257 */
+/* 256 */
 /***/ (function(module, exports) {
 
 /**
@@ -27905,10 +27757,10 @@ module.exports = stubFalse;
 
 
 /***/ }),
-/* 258 */
+/* 257 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createToPairs = __webpack_require__(213),
+var createToPairs = __webpack_require__(212),
     keys = __webpack_require__(13);
 
 /**
@@ -27941,11 +27793,11 @@ module.exports = toPairs;
 
 
 /***/ }),
-/* 259 */
+/* 258 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createToPairs = __webpack_require__(213),
-    keysIn = __webpack_require__(15);
+var createToPairs = __webpack_require__(212),
+    keysIn = __webpack_require__(14);
 
 /**
  * Creates an array of own and inherited enumerable string keyed-value pairs
@@ -27977,12 +27829,12 @@ module.exports = toPairsIn;
 
 
 /***/ }),
-/* 260 */
+/* 259 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
     arrayMap = __webpack_require__(7),
-    unzip = __webpack_require__(146);
+    unzip = __webpack_require__(144);
 
 /**
  * This method is like `_.unzip` except that it accepts `iteratee` to specify
@@ -28022,47 +27874,47 @@ module.exports = unzipWith;
 
 
 /***/ }),
-/* 261 */
+/* 260 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'attempt': __webpack_require__(437),
-  'bindAll': __webpack_require__(438),
-  'cond': __webpack_require__(444),
-  'conforms': __webpack_require__(445),
-  'constant': __webpack_require__(136),
-  'defaultTo': __webpack_require__(450),
-  'flow': __webpack_require__(482),
-  'flowRight': __webpack_require__(483),
+  'attempt': __webpack_require__(433),
+  'bindAll': __webpack_require__(434),
+  'cond': __webpack_require__(440),
+  'conforms': __webpack_require__(441),
+  'constant': __webpack_require__(134),
+  'defaultTo': __webpack_require__(446),
+  'flow': __webpack_require__(478),
+  'flowRight': __webpack_require__(479),
   'identity': __webpack_require__(33),
-  'iteratee': __webpack_require__(508),
-  'matches': __webpack_require__(514),
-  'matchesProperty': __webpack_require__(515),
-  'method': __webpack_require__(517),
-  'methodOf': __webpack_require__(518),
-  'mixin': __webpack_require__(519),
-  'noop': __webpack_require__(142),
-  'nthArg': __webpack_require__(522),
-  'over': __webpack_require__(527),
-  'overEvery': __webpack_require__(529),
-  'overSome': __webpack_require__(530),
-  'property': __webpack_require__(255),
-  'propertyOf': __webpack_require__(534),
-  'range': __webpack_require__(540),
-  'rangeRight': __webpack_require__(541),
-  'stubArray': __webpack_require__(144),
-  'stubFalse': __webpack_require__(257),
-  'stubObject': __webpack_require__(568),
-  'stubString': __webpack_require__(569),
-  'stubTrue': __webpack_require__(570),
-  'times': __webpack_require__(577),
-  'toPath': __webpack_require__(579),
-  'uniqueId': __webpack_require__(589)
+  'iteratee': __webpack_require__(504),
+  'matches': __webpack_require__(510),
+  'matchesProperty': __webpack_require__(511),
+  'method': __webpack_require__(513),
+  'methodOf': __webpack_require__(514),
+  'mixin': __webpack_require__(515),
+  'noop': __webpack_require__(140),
+  'nthArg': __webpack_require__(518),
+  'over': __webpack_require__(523),
+  'overEvery': __webpack_require__(525),
+  'overSome': __webpack_require__(526),
+  'property': __webpack_require__(254),
+  'propertyOf': __webpack_require__(530),
+  'range': __webpack_require__(536),
+  'rangeRight': __webpack_require__(537),
+  'stubArray': __webpack_require__(142),
+  'stubFalse': __webpack_require__(256),
+  'stubObject': __webpack_require__(564),
+  'stubString': __webpack_require__(565),
+  'stubTrue': __webpack_require__(566),
+  'times': __webpack_require__(573),
+  'toPath': __webpack_require__(575),
+  'uniqueId': __webpack_require__(585)
 };
 
 
 /***/ }),
-/* 262 */
+/* 261 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28234,7 +28086,7 @@ module.exports = exports['default'];
 
 
 /***/ }),
-/* 263 */
+/* 262 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28271,7 +28123,7 @@ module.exports = function parseURI (str, opts) {
 
 
 /***/ }),
-/* 264 */
+/* 263 */
 /***/ (function(module, exports) {
 
 
@@ -28610,7 +28462,7 @@ module.exports = Texture;
 
 
 /***/ }),
-/* 265 */
+/* 264 */
 /***/ (function(module, exports) {
 
 // var GL_MAP = {};
@@ -28671,7 +28523,7 @@ module.exports = setVertexAttribArrays;
 
 
 /***/ }),
-/* 266 */
+/* 265 */
 /***/ (function(module, exports) {
 
 
@@ -28757,7 +28609,7 @@ module.exports = compileProgram;
 
 
 /***/ }),
-/* 267 */
+/* 266 */
 /***/ (function(module, exports) {
 
 /**
@@ -28841,12 +28693,12 @@ module.exports = defaultValue;
 
 
 /***/ }),
-/* 268 */
+/* 267 */
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var mapType = __webpack_require__(147);
-var mapSize = __webpack_require__(271);
+var mapType = __webpack_require__(145);
+var mapSize = __webpack_require__(270);
 
 /**
  * Extracts the attributes
@@ -28888,11 +28740,11 @@ module.exports = extractAttributes;
 
 
 /***/ }),
-/* 269 */
+/* 268 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var mapType = __webpack_require__(147);
-var defaultValue = __webpack_require__(267);
+var mapType = __webpack_require__(145);
+var defaultValue = __webpack_require__(266);
 
 /**
  * Extracts the uniforms
@@ -28929,7 +28781,7 @@ module.exports = extractUniforms;
 
 
 /***/ }),
-/* 270 */
+/* 269 */
 /***/ (function(module, exports) {
 
 /**
@@ -29056,7 +28908,7 @@ module.exports = generateUniformAccessObject;
 
 
 /***/ }),
-/* 271 */
+/* 270 */
 /***/ (function(module, exports) {
 
 /**
@@ -29098,7 +28950,7 @@ module.exports = mapSize;
 
 
 /***/ }),
-/* 272 */
+/* 271 */
 /***/ (function(module, exports) {
 
 /**
@@ -29122,7 +28974,7 @@ module.exports = setPrecision;
 
 
 /***/ }),
-/* 273 */
+/* 272 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -29185,7 +29037,7 @@ exports.default = {
 //# sourceMappingURL=accessibleTarget.js.map
 
 /***/ }),
-/* 274 */
+/* 273 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -29195,19 +29047,19 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _autoDetectRenderer = __webpack_require__(275);
+var _autoDetectRenderer = __webpack_require__(274);
 
 var _Container = __webpack_require__(66);
 
 var _Container2 = _interopRequireDefault(_Container);
 
-var _ticker = __webpack_require__(155);
+var _ticker = __webpack_require__(153);
 
 var _settings = __webpack_require__(8);
 
 var _settings2 = _interopRequireDefault(_settings);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -29422,7 +29274,7 @@ exports.default = Application;
 //# sourceMappingURL=Application.js.map
 
 /***/ }),
-/* 275 */
+/* 274 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -29439,7 +29291,7 @@ var _CanvasRenderer = __webpack_require__(67);
 
 var _CanvasRenderer2 = _interopRequireDefault(_CanvasRenderer);
 
-var _WebGLRenderer = __webpack_require__(95);
+var _WebGLRenderer = __webpack_require__(96);
 
 var _WebGLRenderer2 = _interopRequireDefault(_WebGLRenderer);
 
@@ -29496,7 +29348,7 @@ function autoDetectRenderer(options, arg1, arg2, arg3) {
 //# sourceMappingURL=autoDetectRenderer.js.map
 
 /***/ }),
-/* 276 */
+/* 275 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -29510,21 +29362,21 @@ var _eventemitter = __webpack_require__(43);
 
 var _eventemitter2 = _interopRequireDefault(_eventemitter);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
 var _settings2 = _interopRequireDefault(_settings);
 
-var _TransformStatic = __webpack_require__(278);
+var _TransformStatic = __webpack_require__(277);
 
 var _TransformStatic2 = _interopRequireDefault(_TransformStatic);
 
-var _Transform = __webpack_require__(277);
+var _Transform = __webpack_require__(276);
 
 var _Transform2 = _interopRequireDefault(_Transform);
 
-var _Bounds = __webpack_require__(148);
+var _Bounds = __webpack_require__(146);
 
 var _Bounds2 = _interopRequireDefault(_Bounds);
 
@@ -30195,7 +30047,7 @@ DisplayObject.prototype.displayObjectUpdateTransform = DisplayObject.prototype.u
 //# sourceMappingURL=DisplayObject.js.map
 
 /***/ }),
-/* 277 */
+/* 276 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30207,7 +30059,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 var _math = __webpack_require__(10);
 
-var _TransformBase2 = __webpack_require__(149);
+var _TransformBase2 = __webpack_require__(147);
 
 var _TransformBase3 = _interopRequireDefault(_TransformBase2);
 
@@ -30381,7 +30233,7 @@ exports.default = Transform;
 //# sourceMappingURL=Transform.js.map
 
 /***/ }),
-/* 278 */
+/* 277 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30393,7 +30245,7 @@ var _createClass = function () { function defineProperties(target, props) { for 
 
 var _math = __webpack_require__(10);
 
-var _TransformBase2 = __webpack_require__(149);
+var _TransformBase2 = __webpack_require__(147);
 
 var _TransformBase3 = _interopRequireDefault(_TransformBase2);
 
@@ -30598,7 +30450,7 @@ exports.default = TransformStatic;
 //# sourceMappingURL=TransformStatic.js.map
 
 /***/ }),
-/* 279 */
+/* 278 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30748,7 +30600,7 @@ exports.default = GraphicsData;
 //# sourceMappingURL=GraphicsData.js.map
 
 /***/ }),
-/* 280 */
+/* 279 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30756,7 +30608,7 @@ exports.default = GraphicsData;
 
 exports.__esModule = true;
 
-var _Matrix = __webpack_require__(150);
+var _Matrix = __webpack_require__(148);
 
 var _Matrix2 = _interopRequireDefault(_Matrix);
 
@@ -30946,7 +30798,7 @@ exports.default = GroupD8;
 //# sourceMappingURL=GroupD8.js.map
 
 /***/ }),
-/* 281 */
+/* 280 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31102,7 +30954,7 @@ exports.default = ObservablePoint;
 //# sourceMappingURL=ObservablePoint.js.map
 
 /***/ }),
-/* 282 */
+/* 281 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31116,7 +30968,7 @@ var _utils = __webpack_require__(5);
 
 var _math = __webpack_require__(10);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -31126,7 +30978,7 @@ var _Container = __webpack_require__(66);
 
 var _Container2 = _interopRequireDefault(_Container);
 
-var _RenderTexture = __webpack_require__(154);
+var _RenderTexture = __webpack_require__(152);
 
 var _RenderTexture2 = _interopRequireDefault(_RenderTexture);
 
@@ -31472,7 +31324,7 @@ exports.default = SystemRenderer;
 //# sourceMappingURL=SystemRenderer.js.map
 
 /***/ }),
-/* 283 */
+/* 282 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31601,7 +31453,7 @@ exports.default = CanvasRenderTarget;
 //# sourceMappingURL=CanvasRenderTarget.js.map
 
 /***/ }),
-/* 284 */
+/* 283 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31667,7 +31519,7 @@ function canUseNewCanvasBlendModes() {
 //# sourceMappingURL=canUseNewCanvasBlendModes.js.map
 
 /***/ }),
-/* 285 */
+/* 284 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31677,13 +31529,13 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _extractUniformsFromSrc = __webpack_require__(632);
+var _extractUniformsFromSrc = __webpack_require__(628);
 
 var _extractUniformsFromSrc2 = _interopRequireDefault(_extractUniformsFromSrc);
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -31868,7 +31720,7 @@ exports.default = Filter;
 //# sourceMappingURL=Filter.js.map
 
 /***/ }),
-/* 286 */
+/* 285 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31876,7 +31728,7 @@ exports.default = Filter;
 
 exports.__esModule = true;
 
-var _Filter2 = __webpack_require__(285);
+var _Filter2 = __webpack_require__(284);
 
 var _Filter3 = _interopRequireDefault(_Filter2);
 
@@ -31884,7 +31736,7 @@ var _math = __webpack_require__(10);
 
 var _path = __webpack_require__(28);
 
-var _TextureMatrix = __webpack_require__(291);
+var _TextureMatrix = __webpack_require__(290);
 
 var _TextureMatrix2 = _interopRequireDefault(_TextureMatrix);
 
@@ -31962,7 +31814,7 @@ exports.default = SpriteMaskFilter;
 //# sourceMappingURL=SpriteMaskFilter.js.map
 
 /***/ }),
-/* 287 */
+/* 286 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31974,7 +31826,7 @@ var _pixiGlCore = __webpack_require__(18);
 
 var _pixiGlCore2 = _interopRequireDefault(_pixiGlCore);
 
-var _createIndicesForQuads = __webpack_require__(156);
+var _createIndicesForQuads = __webpack_require__(154);
 
 var _createIndicesForQuads2 = _interopRequireDefault(_createIndicesForQuads);
 
@@ -32148,7 +32000,7 @@ exports.default = Quad;
 //# sourceMappingURL=Quad.js.map
 
 /***/ }),
-/* 288 */
+/* 287 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32853,7 +32705,7 @@ TextMetrics._breakingSpaces = [0x0009, // character tabulation
 //# sourceMappingURL=TextMetrics.js.map
 
 /***/ }),
-/* 289 */
+/* 288 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32864,7 +32716,7 @@ exports.__esModule = true;
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }(); // disabling eslint for now, going to rewrite this in v5
 /* eslint-disable */
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _utils = __webpack_require__(5);
 
@@ -33692,7 +33544,7 @@ function deepCopyProperties(target, source, propertyObj) {
 //# sourceMappingURL=TextStyle.js.map
 
 /***/ }),
-/* 290 */
+/* 289 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -33860,7 +33712,7 @@ exports.default = BaseRenderTexture;
 //# sourceMappingURL=BaseRenderTexture.js.map
 
 /***/ }),
-/* 291 */
+/* 290 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -33870,7 +33722,7 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _Matrix = __webpack_require__(150);
+var _Matrix = __webpack_require__(148);
 
 var _Matrix2 = _interopRequireDefault(_Matrix);
 
@@ -34029,7 +33881,7 @@ exports.default = TextureMatrix;
 //# sourceMappingURL=TextureMatrix.js.map
 
 /***/ }),
-/* 292 */
+/* 291 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34037,7 +33889,7 @@ exports.default = TextureMatrix;
 
 exports.__esModule = true;
 
-var _GroupD = __webpack_require__(280);
+var _GroupD = __webpack_require__(279);
 
 var _GroupD2 = _interopRequireDefault(_GroupD);
 
@@ -34139,7 +33991,7 @@ exports.default = TextureUvs;
 //# sourceMappingURL=TextureUvs.js.map
 
 /***/ }),
-/* 293 */
+/* 292 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34155,11 +34007,11 @@ var _BaseTexture3 = _interopRequireDefault(_BaseTexture2);
 
 var _utils = __webpack_require__(5);
 
-var _ticker = __webpack_require__(155);
+var _ticker = __webpack_require__(153);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _determineCrossOrigin = __webpack_require__(294);
+var _determineCrossOrigin = __webpack_require__(293);
 
 var _determineCrossOrigin2 = _interopRequireDefault(_determineCrossOrigin);
 
@@ -34493,7 +34345,7 @@ function createSource(path, type) {
 //# sourceMappingURL=VideoBaseTexture.js.map
 
 /***/ }),
-/* 294 */
+/* 293 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34554,7 +34406,7 @@ function determineCrossOrigin(url) {
 //# sourceMappingURL=determineCrossOrigin.js.map
 
 /***/ }),
-/* 295 */
+/* 294 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34563,7 +34415,7 @@ function determineCrossOrigin(url) {
 exports.__esModule = true;
 exports.BitmapText = exports.TilingSpriteRenderer = exports.TilingSprite = exports.AnimatedSprite = undefined;
 
-var _AnimatedSprite = __webpack_require__(659);
+var _AnimatedSprite = __webpack_require__(655);
 
 Object.defineProperty(exports, 'AnimatedSprite', {
   enumerable: true,
@@ -34572,7 +34424,7 @@ Object.defineProperty(exports, 'AnimatedSprite', {
   }
 });
 
-var _TilingSprite = __webpack_require__(661);
+var _TilingSprite = __webpack_require__(657);
 
 Object.defineProperty(exports, 'TilingSprite', {
   enumerable: true,
@@ -34581,7 +34433,7 @@ Object.defineProperty(exports, 'TilingSprite', {
   }
 });
 
-var _TilingSpriteRenderer = __webpack_require__(665);
+var _TilingSpriteRenderer = __webpack_require__(661);
 
 Object.defineProperty(exports, 'TilingSpriteRenderer', {
   enumerable: true,
@@ -34590,7 +34442,7 @@ Object.defineProperty(exports, 'TilingSpriteRenderer', {
   }
 });
 
-var _BitmapText = __webpack_require__(660);
+var _BitmapText = __webpack_require__(656);
 
 Object.defineProperty(exports, 'BitmapText', {
   enumerable: true,
@@ -34599,11 +34451,11 @@ Object.defineProperty(exports, 'BitmapText', {
   }
 });
 
-__webpack_require__(662);
+__webpack_require__(658);
 
-__webpack_require__(663);
+__webpack_require__(659);
 
-__webpack_require__(664);
+__webpack_require__(660);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -34611,7 +34463,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 296 */
+/* 295 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34625,15 +34477,15 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _generateBlurVertSource = __webpack_require__(299);
+var _generateBlurVertSource = __webpack_require__(298);
 
 var _generateBlurVertSource2 = _interopRequireDefault(_generateBlurVertSource);
 
-var _generateBlurFragSource = __webpack_require__(298);
+var _generateBlurFragSource = __webpack_require__(297);
 
 var _generateBlurFragSource2 = _interopRequireDefault(_generateBlurFragSource);
 
-var _getMaxBlurKernelSize = __webpack_require__(300);
+var _getMaxBlurKernelSize = __webpack_require__(299);
 
 var _getMaxBlurKernelSize2 = _interopRequireDefault(_getMaxBlurKernelSize);
 
@@ -34782,7 +34634,7 @@ exports.default = BlurXFilter;
 //# sourceMappingURL=BlurXFilter.js.map
 
 /***/ }),
-/* 297 */
+/* 296 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -34796,15 +34648,15 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _generateBlurVertSource = __webpack_require__(299);
+var _generateBlurVertSource = __webpack_require__(298);
 
 var _generateBlurVertSource2 = _interopRequireDefault(_generateBlurVertSource);
 
-var _generateBlurFragSource = __webpack_require__(298);
+var _generateBlurFragSource = __webpack_require__(297);
 
 var _generateBlurFragSource2 = _interopRequireDefault(_generateBlurFragSource);
 
-var _getMaxBlurKernelSize = __webpack_require__(300);
+var _getMaxBlurKernelSize = __webpack_require__(299);
 
 var _getMaxBlurKernelSize2 = _interopRequireDefault(_getMaxBlurKernelSize);
 
@@ -34952,7 +34804,7 @@ exports.default = BlurYFilter;
 //# sourceMappingURL=BlurYFilter.js.map
 
 /***/ }),
-/* 298 */
+/* 297 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35004,7 +34856,7 @@ function generateFragBlurSource(kernelSize) {
 //# sourceMappingURL=generateBlurFragSource.js.map
 
 /***/ }),
-/* 299 */
+/* 298 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35053,7 +34905,7 @@ function generateVertBlurSource(kernelSize, x) {
 //# sourceMappingURL=generateBlurVertSource.js.map
 
 /***/ }),
-/* 300 */
+/* 299 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35074,7 +34926,7 @@ function getMaxKernelSize(gl) {
 //# sourceMappingURL=getMaxBlurKernelSize.js.map
 
 /***/ }),
-/* 301 */
+/* 300 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35302,7 +35154,7 @@ exports.default = InteractionData;
 //# sourceMappingURL=InteractionData.js.map
 
 /***/ }),
-/* 302 */
+/* 301 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35390,7 +35242,7 @@ exports.default = InteractionEvent;
 //# sourceMappingURL=InteractionEvent.js.map
 
 /***/ }),
-/* 303 */
+/* 302 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35571,7 +35423,7 @@ InteractionTrackingData.FLAGS = Object.freeze({
 //# sourceMappingURL=InteractionTrackingData.js.map
 
 /***/ }),
-/* 304 */
+/* 303 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35693,7 +35545,7 @@ exports.default = {
 //# sourceMappingURL=interactiveTarget.js.map
 
 /***/ }),
-/* 305 */
+/* 304 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35798,9 +35650,9 @@ var _path = __webpack_require__(28);
 
 var path = _interopRequireWildcard(_path);
 
-var _resourceLoader = __webpack_require__(70);
+var _resourceLoader = __webpack_require__(71);
 
-var _extras = __webpack_require__(295);
+var _extras = __webpack_require__(294);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
@@ -35818,7 +35670,7 @@ function parse(resource, textures) {
 //# sourceMappingURL=bitmapFontParser.js.map
 
 /***/ }),
-/* 306 */
+/* 305 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35866,7 +35718,7 @@ exports.default = function () {
 
 exports.getResourcePath = getResourcePath;
 
-var _resourceLoader = __webpack_require__(70);
+var _resourceLoader = __webpack_require__(71);
 
 var _url = __webpack_require__(312);
 
@@ -35887,7 +35739,7 @@ function getResourcePath(resource, baseUrl) {
 //# sourceMappingURL=spritesheetParser.js.map
 
 /***/ }),
-/* 307 */
+/* 306 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35905,7 +35757,7 @@ exports.default = function () {
     };
 };
 
-var _resourceLoader = __webpack_require__(70);
+var _resourceLoader = __webpack_require__(71);
 
 var _Texture = __webpack_require__(42);
 
@@ -35915,7 +35767,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=textureParser.js.map
 
 /***/ }),
-/* 308 */
+/* 307 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -35923,7 +35775,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 
 exports.__esModule = true;
 
-var _Mesh2 = __webpack_require__(69);
+var _Mesh2 = __webpack_require__(70);
 
 var _Mesh3 = _interopRequireDefault(_Mesh2);
 
@@ -36061,7 +35913,7 @@ exports.default = Plane;
 //# sourceMappingURL=Plane.js.map
 
 /***/ }),
-/* 309 */
+/* 308 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36124,7 +35976,7 @@ exports.default = CountLimiter;
 //# sourceMappingURL=CountLimiter.js.map
 
 /***/ }),
-/* 310 */
+/* 309 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36351,7 +36203,7 @@ function queue(worker, concurrency) {
 //# sourceMappingURL=async.js.map
 
 /***/ }),
-/* 311 */
+/* 310 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36435,6 +36287,130 @@ if (true) {
 //# sourceMappingURL=b64.js.map
 
 /***/ }),
+/* 311 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js__ = __webpack_require__(69);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_pixi_js__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_gsap__ = __webpack_require__(167);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_collection__ = __webpack_require__(240);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_collection___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__);
+
+
+
+class Character extends __WEBPACK_IMPORTED_MODULE_0_pixi_js__["extras"].AnimatedSprite {
+    /**
+     * Character Constructor
+     * @param spriteId The leading id of this Character's resources in the spritesheet
+     * @param spritesheet The object property to ask PIXI's resource loader for
+     * @param states The states that can be found in the spritesheet for the given sprite id
+     */
+    constructor(spriteId, spritesheet, states) {
+        const gameTextures = __WEBPACK_IMPORTED_MODULE_0_pixi_js__["loader"].resources[spritesheet].textures;
+        for (const textureKey in gameTextures) {
+            if (!Object.prototype.hasOwnProperty.call(gameTextures, textureKey) ||
+                textureKey.indexOf(spriteId) === -1) {
+                continue;
+            }
+            const parts = textureKey.split("/");
+            parts.length -= 1; // truncate to remove media file
+            const state = parts.join("/").replace(spriteId + "/", "");
+            // Only add textures if the state is supported by the class
+            const stateObj = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__["find"])(states, { name: state });
+            if (!stateObj) {
+                continue;
+            }
+            if (Object.prototype.hasOwnProperty.call(stateObj, "textures")) {
+                stateObj.textures.push(gameTextures[textureKey]);
+            }
+            else {
+                Object.defineProperty(stateObj, "textures", {
+                    value: [gameTextures[textureKey]],
+                    writable: true,
+                    enumerable: true,
+                    configurable: true,
+                });
+            }
+        }
+        super(states[0].textures);
+        this.stateVal = "";
+        this.states = states;
+        this.animationSpeed = this.states[0].animationSpeed;
+        this.timeline = new __WEBPACK_IMPORTED_MODULE_1_gsap__["a" /* TimelineLite */]({
+            autoRemoveChildren: true,
+        });
+    }
+    /**
+     * stopAndClearTimeline
+     * Helper method that stops any existing animation where it is, and removes all other animations
+     * that are scheduled to run in the Character's timeline.
+     */
+    stopAndClearTimeline() {
+        this.timeline.pause();
+        const timelineItem = this.timeline.getChildren();
+        for (let i = 0; i < timelineItem.length; i++) {
+            timelineItem[i].kill();
+        }
+        this.timeline.play();
+        return this;
+    }
+    /**
+     * isActive
+     * Helper method that determines whether the Character's timeline is active
+     */
+    isActive() {
+        return this.timeline.isActive();
+    }
+    /**
+     * addToTimeline
+     * Adds any valid item to the timeline, typically this will be a function or a tween
+     * @param item Function or tween to add to the timeline
+     */
+    addToTimeline(item) {
+        this.timeline.add(item);
+        return this;
+    }
+    /**
+     * state - setter
+     * Helper method that sets the state on the character and adjusts the object's texture if possible
+     * @param value Name of the state to set on the character which should match a texture
+     *   specified in the spritesheet
+     * @throws {Error} In order for a state to be set, a texture must be specified in the spritesheet
+     */
+    set state(value) {
+        const stateObj = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__["find"])(this.states, { name: value });
+        if (!stateObj) {
+            throw new Error("The requested state (" +
+                value +
+                ") is not available for this Character.");
+        }
+        this.stateVal = value;
+        // animation is jacked when there's only one texture in latest pixi
+        // this hack is gross, prolly better to render two identical frames
+        // or fix general jank
+        if (stateObj.textures.length === 1) {
+            stateObj.textures = stateObj.textures.concat(stateObj.textures);
+        }
+        this.textures = stateObj.textures;
+        this.animationSpeed = stateObj.animationSpeed;
+        this.loop = Object.prototype.hasOwnProperty.call(stateObj, "loop")
+            ? stateObj.loop
+            : true;
+        this.play();
+    }
+    /**
+     * state - getter
+     * Helper method that returns the existing state
+     */
+    get state() {
+        return this.stateVal ? this.stateVal : "";
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Character);
+
+
+/***/ }),
 /* 312 */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -36462,8 +36438,8 @@ if (true) {
 
 
 
-var punycode = __webpack_require__(696);
-var util = __webpack_require__(705);
+var punycode = __webpack_require__(692);
+var util = __webpack_require__(707);
 
 exports.parse = urlParse;
 exports.resolve = urlResolve;
@@ -36538,7 +36514,7 @@ var protocolPattern = /^([a-z0-9.+-]+:)/i,
       'gopher:': true,
       'file:': true
     },
-    querystring = __webpack_require__(699);
+    querystring = __webpack_require__(695);
 
 function urlParse(url, parseQueryString, slashesDenoteHost) {
   if (url && util.isObject(url) && url instanceof Url) return url;
@@ -37175,2004 +37151,514 @@ Url.prototype.parseHost = function() {
 
 /***/ }),
 /* 313 */
-/***/ (function(module, exports, __webpack_require__) {
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js__ = __webpack_require__(69);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_pixi_js__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_array__ = __webpack_require__(429);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_array___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash_array__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__data_levels_json__ = __webpack_require__(319);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__data_levels_json___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2__data_levels_json__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Stage__ = __webpack_require__(706);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Sound__ = __webpack_require__(159);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__libs_levelCreator__ = __webpack_require__(702);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__libs_utils__ = __webpack_require__(158);
 
 
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
 
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _pixi = __webpack_require__(99);
 
-var _array = __webpack_require__(433);
 
-var _levels = __webpack_require__(325);
 
-var _levels2 = _interopRequireDefault(_levels);
-
-var _Stage = __webpack_require__(319);
-
-var _Stage2 = _interopRequireDefault(_Stage);
-
-var _Sound = __webpack_require__(102);
-
-var _Sound2 = _interopRequireDefault(_Sound);
-
-var _levelCreator = __webpack_require__(315);
-
-var _levelCreator2 = _interopRequireDefault(_levelCreator);
-
-var _utils = __webpack_require__(101);
-
-var _utils2 = _interopRequireDefault(_utils);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-var BLUE_SKY_COLOR = 0x64b0ff;
-var PINK_SKY_COLOR = 0xfbb4d4;
-var SUCCESS_RATIO = 0.6;
-var BOTTOM_LINK_STYLE = {
-  fontFamily: 'Arial',
-  fontSize: '15px',
-  align: 'left',
-  fill: 'white'
+const BLUE_SKY_COLOR = 0x64b0ff;
+const PINK_SKY_COLOR = 0xfbb4d4;
+const SUCCESS_RATIO = 0.6;
+const BOTTOM_LINK_STYLE = {
+    fontFamily: "Arial",
+    fontSize: "15px",
+    align: "left",
+    fill: "white",
 };
-
-var Game = function () {
-  /**
-   * Game Constructor
-   * @param opts
-   * @param {String} opts.spritesheet Path to the spritesheet file that PIXI's loader should load
-   * @returns {Game}
-   */
-  function Game(opts) {
-    _classCallCheck(this, Game);
-
-    this.spritesheet = opts.spritesheet;
-    this.loader = _pixi.loader;
-    this.renderer = (0, _pixi.autoDetectRenderer)(window.innerWidth, window.innerHeight, {
-      backgroundColor: BLUE_SKY_COLOR
-    });
-    this.levelIndex = 0;
-    this.maxScore = 0;
-    this.timePaused = 0;
-    this.muted = false;
-    this.paused = false;
-    this.activeSounds = [];
-
-    this.waveEnding = false;
-    this.quackingSoundId = null;
-    this.levels = _levels2.default.normal;
-    return this;
-  }
-
-  _createClass(Game, [{
-    key: 'load',
-    value: function load() {
-      this.loader.add(this.spritesheet).load(this.onLoad.bind(this));
+class Game {
+    /**
+     * Game Constructor
+     * @param opts Game options
+     */
+    constructor(opts) {
+        // Backing properties for getters/setters
+        this.ducksMissedVal = 0;
+        this.ducksShotVal = 0;
+        this.bulletVal = 0;
+        this.scoreVal = 0;
+        this.waveVal = 0;
+        this.gameStatusVal = "";
+        this.spritesheet = opts.spritesheet;
+        this.loader = __WEBPACK_IMPORTED_MODULE_0_pixi_js__["loader"];
+        this.renderer = __WEBPACK_IMPORTED_MODULE_0_pixi_js__["autoDetectRenderer"](window.innerWidth, window.innerHeight, {
+            backgroundColor: BLUE_SKY_COLOR,
+        });
+        this.levelIndex = 0;
+        this.maxScore = 0;
+        this.timePaused = 0;
+        this.muted = false;
+        this.paused = false;
+        this.activeSounds = [];
+        this.waveEnding = false;
+        this.quackingSoundId = null;
+        this.levels = __WEBPACK_IMPORTED_MODULE_2__data_levels_json___default.a.normal;
     }
-  }, {
-    key: 'onLoad',
-    value: function onLoad() {
-      document.body.appendChild(this.renderer.view);
-
-      this.stage = new _Stage2.default({
-        spritesheet: this.spritesheet
-      });
-
-      this.scaleToWindow();
-      this.addLinkToLevelCreator();
-      this.addPauseLink();
-      this.addMuteLink();
-      this.addFullscreenLink();
-      this.bindEvents();
-      this.startLevel();
-      this.animate();
+    get ducksMissed() {
+        return this.ducksMissedVal ? this.ducksMissedVal : 0;
     }
-  }, {
-    key: 'addFullscreenLink',
-    value: function addFullscreenLink() {
-      this.stage.hud.createTextBox('fullscreenLink', {
-        style: BOTTOM_LINK_STYLE,
-        location: _Stage2.default.fullscreenLinkBoxLocation(),
-        anchor: {
-          x: 1,
-          y: 1
+    set ducksMissed(val) {
+        this.ducksMissedVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "ducksMissed")) {
+                this.stage.hud.createTextureBasedCounter("ducksMissed", {
+                    texture: "hud/score-live/0.png",
+                    spritesheet: this.spritesheet,
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].missedDuckStatusBoxLocation(),
+                    rowMax: 20,
+                    max: 20,
+                });
+            }
+            this.stage.hud.ducksMissed = val;
         }
-      });
-      this.stage.hud.fullscreenLink = 'fullscreen (f)';
     }
-  }, {
-    key: 'addMuteLink',
-    value: function addMuteLink() {
-      this.stage.hud.createTextBox('muteLink', {
-        style: BOTTOM_LINK_STYLE,
-        location: _Stage2.default.muteLinkBoxLocation(),
-        anchor: {
-          x: 1,
-          y: 1
+    get ducksShot() {
+        return this.ducksShotVal ? this.ducksShotVal : 0;
+    }
+    set ducksShot(val) {
+        this.ducksShotVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "ducksShot")) {
+                this.stage.hud.createTextureBasedCounter("ducksShot", {
+                    texture: "hud/score-dead/0.png",
+                    spritesheet: this.spritesheet,
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].deadDuckStatusBoxLocation(),
+                    rowMax: 20,
+                    max: 20,
+                });
+            }
+            this.stage.hud.ducksShot = val;
         }
-      });
-      this.stage.hud.muteLink = 'mute (m)';
     }
-  }, {
-    key: 'addPauseLink',
-    value: function addPauseLink() {
-      this.stage.hud.createTextBox('pauseLink', {
-        style: BOTTOM_LINK_STYLE,
-        location: _Stage2.default.pauseLinkBoxLocation(),
-        anchor: {
-          x: 1,
-          y: 1
+    get bullets() {
+        return this.bulletVal ? this.bulletVal : 0;
+    }
+    set bullets(val) {
+        this.bulletVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "bullets")) {
+                this.stage.hud.createTextureBasedCounter("bullets", {
+                    texture: "hud/bullet/0.png",
+                    spritesheet: this.spritesheet,
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].bulletStatusBoxLocation(),
+                    max: 80,
+                    rowMax: 20,
+                });
+            }
+            this.stage.hud.bullets = val;
         }
-      });
-      this.stage.hud.pauseLink = 'pause (p)';
     }
-  }, {
-    key: 'addLinkToLevelCreator',
-    value: function addLinkToLevelCreator() {
-      this.stage.hud.createTextBox('levelCreatorLink', {
-        style: BOTTOM_LINK_STYLE,
-        location: _Stage2.default.levelCreatorLinkBoxLocation(),
-        anchor: {
-          x: 1,
-          y: 1
+    get score() {
+        return this.scoreVal ? this.scoreVal : 0;
+    }
+    set score(val) {
+        this.scoreVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "score")) {
+                this.stage.hud.createTextBox("score", {
+                    style: {
+                        fontFamily: "Arial",
+                        fontSize: "18px",
+                        align: "left",
+                        fill: "white",
+                    },
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].scoreBoxLocation(),
+                    anchor: {
+                        x: 1,
+                        y: 0,
+                    },
+                });
+            }
+            this.stage.hud.score = val;
         }
-      });
-      this.stage.hud.levelCreatorLink = 'level creator (c)';
     }
-  }, {
-    key: 'bindEvents',
-    value: function bindEvents() {
-      var _this = this;
-
-      window.addEventListener('resize', this.scaleToWindow.bind(this));
-
-      this.stage.mousedown = this.stage.touchstart = this.handleClick.bind(this);
-
-      document.addEventListener('keypress', function (event) {
-        event.stopImmediatePropagation();
-
-        if (event.key === 'p') {
-          _this.pause();
+    get wave() {
+        return this.waveVal ? this.waveVal : 0;
+    }
+    set wave(val) {
+        this.waveVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "waveStatus")) {
+                this.stage.hud.createTextBox("waveStatus", {
+                    style: {
+                        fontFamily: "Arial",
+                        fontSize: "14px",
+                        align: "center",
+                        fill: "white",
+                    },
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].waveStatusBoxLocation(),
+                    anchor: {
+                        x: 1,
+                        y: 1,
+                    },
+                });
+            }
+            if (!isNaN(val) && val > 0) {
+                this.stage.hud.waveStatus = "wave " + val + " of " + this.level.waves;
+            }
+            else {
+                this.stage.hud.waveStatus = "";
+            }
         }
-
-        if (event.key === 'm') {
-          _this.mute();
+    }
+    get gameStatus() {
+        return this.gameStatusVal ? this.gameStatusVal : "";
+    }
+    set gameStatus(val) {
+        this.gameStatusVal = val;
+        if (this.stage && this.stage.hud) {
+            if (!Object.prototype.hasOwnProperty.call(this.stage.hud, "gameStatus")) {
+                this.stage.hud.createTextBox("gameStatus", {
+                    style: {
+                        fontFamily: "Arial",
+                        fontSize: "40px",
+                        align: "left",
+                        fill: "white",
+                    },
+                    location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].gameStatusBoxLocation(),
+                });
+            }
+            this.stage.hud.gameStatus = val;
         }
-
-        if (event.key === 'c') {
-          _this.openLevelCreator();
-        }
-
-        if (event.key === 'f') {
-          _this.fullscreen();
-        }
-      });
-
-      document.addEventListener('fullscreenchange', function () {
-        if (document.fullscreenElement) {
-          _this.stage.hud.fullscreenLink = 'unfullscreen (f)';
-        } else {
-          _this.stage.hud.fullscreenLink = 'fullscreen (f)';
-        }
-      });
-
-      _Sound2.default.on('play', function (soundId) {
-        if (_this.activeSounds.indexOf(soundId) === -1) {
-          _this.activeSounds.push(soundId);
-        }
-      });
-      _Sound2.default.on('stop', this.removeActiveSound.bind(this));
-      _Sound2.default.on('end', this.removeActiveSound.bind(this));
     }
-  }, {
-    key: 'fullscreen',
-    value: function fullscreen() {
-      this.isFullscreen = !this.isFullscreen;
-      _utils2.default.toggleFullscreen();
+    load() {
+        this.loader.add(this.spritesheet).load(this.onLoad.bind(this));
     }
-  }, {
-    key: 'pause',
-    value: function pause() {
-      var _this2 = this;
-
-      this.stage.hud.pauseLink = this.paused ? 'pause (p)' : 'unpause (p)';
-      // SetTimeout, woof. Thing is here we need to leave enough animation frames for the HUD status to be updated
-      // before pausing all rendering, otherwise the text update we need above won't be shown to the user.
-      setTimeout(function () {
-        _this2.paused = !_this2.paused;
-        if (_this2.paused) {
-          _this2.pauseStartTime = Date.now();
-          _this2.stage.pause();
-          _this2.activeSounds.forEach(function (soundId) {
-            _Sound2.default.pause(soundId);
-          });
-        } else {
-          _this2.timePaused += (Date.now() - _this2.pauseStartTime) / 1000;
-          _this2.stage.resume();
-          _this2.activeSounds.forEach(function (soundId) {
-            _Sound2.default.play(soundId);
-          });
-        }
-      }, 40);
-    }
-  }, {
-    key: 'removeActiveSound',
-    value: function removeActiveSound(soundId) {
-      (0, _array.remove)(this.activeSounds, function (item) {
-        return item === soundId;
-      });
-    }
-  }, {
-    key: 'mute',
-    value: function mute() {
-      this.stage.hud.muteLink = this.muted ? 'mute (m)' : 'unmute (m)';
-      this.muted = !this.muted;
-      _Sound2.default.mute(this.muted);
-    }
-  }, {
-    key: 'scaleToWindow',
-    value: function scaleToWindow() {
-      this.renderer.resize(window.innerWidth, window.innerHeight);
-      this.stage.scaleToWindow();
-    }
-  }, {
-    key: 'startLevel',
-    value: function startLevel() {
-      var _this3 = this;
-
-      if (_levelCreator2.default.urlContainsLevelData()) {
-        this.level = _levelCreator2.default.parseLevelQueryString();
-        this.levelIndex = this.levels.length - 1;
-      } else {
-        this.level = this.levels[this.levelIndex];
-      }
-
-      this.maxScore += this.level.waves * this.level.ducks * this.level.pointsPerDuck;
-      this.ducksShot = 0;
-      this.ducksMissed = 0;
-      this.wave = 0;
-
-      this.gameStatus = this.level.title;
-      this.stage.preLevelAnimation().then(function () {
-        _this3.gameStatus = '';
-        _this3.startWave();
-      });
-    }
-  }, {
-    key: 'startWave',
-    value: function startWave() {
-      this.quackingSoundId = _Sound2.default.play('quacking');
-      this.wave += 1;
-      this.waveStartTime = Date.now();
-      this.bullets = this.level.bullets;
-      this.ducksShotThisWave = 0;
-      this.waveEnding = false;
-
-      this.stage.addDucks(this.level.ducks, this.level.speed);
-    }
-  }, {
-    key: 'endWave',
-    value: function endWave() {
-      this.waveEnding = true;
-      this.bullets = 0;
-      _Sound2.default.stop(this.quackingSoundId);
-      if (this.stage.ducksAlive()) {
-        this.ducksMissed += this.level.ducks - this.ducksShotThisWave;
-        this.renderer.backgroundColor = PINK_SKY_COLOR;
-        this.stage.flyAway().then(this.goToNextWave.bind(this));
-      } else {
-        this.stage.cleanUpDucks();
-        this.goToNextWave();
-      }
-    }
-  }, {
-    key: 'goToNextWave',
-    value: function goToNextWave() {
-      this.renderer.backgroundColor = BLUE_SKY_COLOR;
-      if (this.level.waves === this.wave) {
-        this.endLevel();
-      } else {
-        this.startWave();
-      }
-    }
-  }, {
-    key: 'shouldWaveEnd',
-    value: function shouldWaveEnd() {
-      // evaluate pre-requisites for a wave to end
-      if (this.wave === 0 || this.waveEnding || this.stage.dogActive()) {
-        return false;
-      }
-
-      return this.isWaveTimeUp() || this.outOfAmmo() && this.stage.ducksAlive() || !this.stage.ducksActive();
-    }
-  }, {
-    key: 'isWaveTimeUp',
-    value: function isWaveTimeUp() {
-      return this.level ? this.waveElapsedTime() >= this.level.time : false;
-    }
-  }, {
-    key: 'waveElapsedTime',
-    value: function waveElapsedTime() {
-      return (Date.now() - this.waveStartTime) / 1000 - this.timePaused;
-    }
-  }, {
-    key: 'outOfAmmo',
-    value: function outOfAmmo() {
-      return this.level && this.bullets === 0;
-    }
-  }, {
-    key: 'endLevel',
-    value: function endLevel() {
-      this.wave = 0;
-      this.goToNextLevel();
-    }
-  }, {
-    key: 'goToNextLevel',
-    value: function goToNextLevel() {
-      this.levelIndex++;
-      if (!this.levelWon()) {
-        this.loss();
-      } else if (this.levelIndex < this.levels.length) {
+    onLoad() {
+        document.body.appendChild(this.renderer.view);
+        this.stage = new __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */]({
+            spritesheet: this.spritesheet,
+        });
+        this.scaleToWindow();
+        this.addLinkToLevelCreator();
+        this.addPauseLink();
+        this.addMuteLink();
+        this.addFullscreenLink();
+        this.bindEvents();
         this.startLevel();
-      } else {
-        this.win();
-      }
+        this.animate();
     }
-  }, {
-    key: 'levelWon',
-    value: function levelWon() {
-      return this.ducksShot > SUCCESS_RATIO * this.level.ducks * this.level.waves;
-    }
-  }, {
-    key: 'win',
-    value: function win() {
-      _Sound2.default.play('champ');
-      this.gameStatus = 'You Win!';
-      this.showReplay(this.getScoreMessage());
-    }
-  }, {
-    key: 'loss',
-    value: function loss() {
-      _Sound2.default.play('loserSound');
-      this.gameStatus = 'You Lose!';
-      this.showReplay(this.getScoreMessage());
-    }
-  }, {
-    key: 'getScoreMessage',
-    value: function getScoreMessage() {
-      var scoreMessage = void 0;
-
-      var percentage = this.score / this.maxScore * 100;
-
-      if (percentage === 100) {
-        scoreMessage = 'Flawless victory.';
-      }
-
-      if (percentage < 100) {
-        scoreMessage = 'Close to perfection.';
-      }
-
-      if (percentage <= 95) {
-        scoreMessage = 'Truly impressive score.';
-      }
-
-      if (percentage <= 85) {
-        scoreMessage = 'Solid score.';
-      }
-
-      if (percentage <= 75) {
-        scoreMessage = 'Participation award.';
-      }
-
-      if (percentage <= 63) {
-        scoreMessage = 'Yikes.';
-      }
-
-      return scoreMessage;
-    }
-  }, {
-    key: 'showReplay',
-    value: function showReplay(replayText) {
-      this.stage.hud.createTextBox('replayButton', {
-        location: _Stage2.default.replayButtonLocation()
-      });
-      this.stage.hud.replayButton = replayText + ' Play Again?';
-    }
-  }, {
-    key: 'openLevelCreator',
-    value: function openLevelCreator() {
-      // If they didn't pause the game, pause it for them
-      if (!this.paused) {
-        this.pause();
-      }
-      window.open('/creator.html', '_blank');
-    }
-  }, {
-    key: 'handleClick',
-    value: function handleClick(event) {
-      var clickPoint = {
-        x: event.data.global.x,
-        y: event.data.global.y
-      };
-
-      if (this.stage.clickedPauseLink(clickPoint)) {
-        this.pause();
-        return;
-      }
-
-      if (this.stage.clickedMuteLink(clickPoint)) {
-        this.mute();
-        return;
-      }
-
-      if (this.stage.clickedFullscreenLink(clickPoint)) {
-        this.fullscreen();
-        return;
-      }
-
-      if (this.stage.clickedLevelCreatorLink(clickPoint)) {
-        this.openLevelCreator();
-        return;
-      }
-
-      if (!this.stage.hud.replayButton && !this.outOfAmmo() && !this.shouldWaveEnd() && !this.paused) {
-        _Sound2.default.play('gunSound');
-        this.bullets -= 1;
-        this.updateScore(this.stage.shotsFired(clickPoint, this.level.radius));
-        return;
-      }
-
-      if (this.stage.hud.replayButton && this.stage.clickedReplay(clickPoint)) {
-        window.location = window.location.pathname;
-      }
-    }
-  }, {
-    key: 'updateScore',
-    value: function updateScore(ducksShot) {
-      this.ducksShot += ducksShot;
-      this.ducksShotThisWave += ducksShot;
-      this.score += ducksShot * this.level.pointsPerDuck;
-    }
-  }, {
-    key: 'animate',
-    value: function animate() {
-      if (!this.paused) {
-        this.renderer.render(this.stage);
-
-        if (this.shouldWaveEnd()) {
-          this.endWave();
-        }
-      }
-
-      requestAnimationFrame(this.animate.bind(this));
-    }
-  }, {
-    key: 'ducksMissed',
-    get: function get() {
-      return this.ducksMissedVal ? this.ducksMissedVal : 0;
-    },
-    set: function set(val) {
-      this.ducksMissedVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'ducksMissed')) {
-          this.stage.hud.createTextureBasedCounter('ducksMissed', {
-            texture: 'hud/score-live/0.png',
-            spritesheet: this.spritesheet,
-            location: _Stage2.default.missedDuckStatusBoxLocation(),
-            rowMax: 20,
-            max: 20
-          });
-        }
-
-        this.stage.hud.ducksMissed = val;
-      }
-    }
-  }, {
-    key: 'ducksShot',
-    get: function get() {
-      return this.ducksShotVal ? this.ducksShotVal : 0;
-    },
-    set: function set(val) {
-      this.ducksShotVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'ducksShot')) {
-          this.stage.hud.createTextureBasedCounter('ducksShot', {
-            texture: 'hud/score-dead/0.png',
-            spritesheet: this.spritesheet,
-            location: _Stage2.default.deadDuckStatusBoxLocation(),
-            rowMax: 20,
-            max: 20
-          });
-        }
-
-        this.stage.hud.ducksShot = val;
-      }
-    }
-    /**
-     * bullets - getter
-     * @returns {Number}
-     */
-
-  }, {
-    key: 'bullets',
-    get: function get() {
-      return this.bulletVal ? this.bulletVal : 0;
-    }
-
-    /**
-     * bullets - setter
-     * Setter for the bullets property of the game. Also in charge of updating the HUD. In the event
-     * the HUD doesn't know about displaying bullets, the property and a corresponding texture container
-     * will be created in HUD.
-     * @param {Number} val Number of bullets
-     */
-    ,
-    set: function set(val) {
-      this.bulletVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'bullets')) {
-          this.stage.hud.createTextureBasedCounter('bullets', {
-            texture: 'hud/bullet/0.png',
-            spritesheet: this.spritesheet,
-            location: _Stage2.default.bulletStatusBoxLocation(),
-            max: 80,
-            rowMax: 20
-          });
-        }
-
-        this.stage.hud.bullets = val;
-      }
-    }
-
-    /**
-     * score - getter
-     * @returns {Number}
-     */
-
-  }, {
-    key: 'score',
-    get: function get() {
-      return this.scoreVal ? this.scoreVal : 0;
-    }
-
-    /**
-     * score - setter
-     * Setter for the score property of the game. Also in charge of updating the HUD. In the event
-     * the HUD doesn't know about displaying the score, the property and a corresponding text box
-     * will be created in HUD.
-     * @param {Number} val Score value to set
-     */
-    ,
-    set: function set(val) {
-      this.scoreVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'score')) {
-          this.stage.hud.createTextBox('score', {
-            style: {
-              fontFamily: 'Arial',
-              fontSize: '18px',
-              align: 'left',
-              fill: 'white'
-            },
-            location: _Stage2.default.scoreBoxLocation(),
+    addFullscreenLink() {
+        this.stage.hud.createTextBox("fullscreenLink", {
+            style: BOTTOM_LINK_STYLE,
+            location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].fullscreenLinkBoxLocation(),
             anchor: {
-              x: 1,
-              y: 0
-            }
-          });
-        }
-
-        this.stage.hud.score = val;
-      }
-    }
-
-    /**
-     * wave - get
-     * @returns {Number}
-     */
-
-  }, {
-    key: 'wave',
-    get: function get() {
-      return this.waveVal ? this.waveVal : 0;
-    }
-
-    /**
-     * wave - set
-     * Setter for the wave property of the game. Also in charge of updating the HUD. In the event
-     * the HUD doesn't know about displaying the wave, the property and a corresponding text box
-     * will be created in the HUD.
-     * @param {Number} val
-     */
-    ,
-    set: function set(val) {
-      this.waveVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'waveStatus')) {
-          this.stage.hud.createTextBox('waveStatus', {
-            style: {
-              fontFamily: 'Arial',
-              fontSize: '14px',
-              align: 'center',
-              fill: 'white'
+                x: 1,
+                y: 1,
             },
-            location: _Stage2.default.waveStatusBoxLocation(),
+        });
+        this.stage.hud.fullscreenLink = "fullscreen (f)";
+    }
+    addMuteLink() {
+        this.stage.hud.createTextBox("muteLink", {
+            style: BOTTOM_LINK_STYLE,
+            location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].muteLinkBoxLocation(),
             anchor: {
-              x: 1,
-              y: 1
-            }
-          });
-        }
-
-        if (!isNaN(val) && val > 0) {
-          this.stage.hud.waveStatus = 'wave ' + val + ' of ' + this.level.waves;
-        } else {
-          this.stage.hud.waveStatus = '';
-        }
-      }
-    }
-
-    /**
-     * gameStatus - get
-     * @returns {String}
-     */
-
-  }, {
-    key: 'gameStatus',
-    get: function get() {
-      return this.gameStatusVal ? this.gameStatusVal : '';
-    }
-
-    /**
-     * gameStatus - set
-     * @param {String} val
-     */
-    ,
-    set: function set(val) {
-      this.gameStatusVal = val;
-
-      if (this.stage && this.stage.hud) {
-
-        if (!Object.prototype.hasOwnProperty.call(this.stage.hud, 'gameStatus')) {
-          this.stage.hud.createTextBox('gameStatus', {
-            style: {
-              fontFamily: 'Arial',
-              fontSize: '40px',
-              align: 'left',
-              fill: 'white'
+                x: 1,
+                y: 1,
             },
-            location: _Stage2.default.gameStatusBoxLocation()
-          });
-        }
-
-        this.stage.hud.gameStatus = val;
-      }
+        });
+        this.stage.hud.muteLink = "mute (m)";
     }
-  }]);
+    addPauseLink() {
+        this.stage.hud.createTextBox("pauseLink", {
+            style: BOTTOM_LINK_STYLE,
+            location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].pauseLinkBoxLocation(),
+            anchor: {
+                x: 1,
+                y: 1,
+            },
+        });
+        this.stage.hud.pauseLink = "pause (p)";
+    }
+    addLinkToLevelCreator() {
+        this.stage.hud.createTextBox("levelCreatorLink", {
+            style: BOTTOM_LINK_STYLE,
+            location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].levelCreatorLinkBoxLocation(),
+            anchor: {
+                x: 1,
+                y: 1,
+            },
+        });
+        this.stage.hud.levelCreatorLink = "level creator (c)";
+    }
+    bindEvents() {
+        window.addEventListener("resize", this.scaleToWindow.bind(this));
+        this.stage.mousedown = this.stage.touchstart =
+            this.handleClick.bind(this);
+        document.addEventListener("keypress", (event) => {
+            event.stopImmediatePropagation();
+            if (event.key === "p") {
+                this.pause();
+            }
+            if (event.key === "m") {
+                this.mute();
+            }
+            if (event.key === "c") {
+                this.openLevelCreator();
+            }
+            if (event.key === "f") {
+                this.fullscreen();
+            }
+        });
+        document.addEventListener("fullscreenchange", () => {
+            if (document.fullscreenElement) {
+                this.stage.hud.fullscreenLink = "unfullscreen (f)";
+            }
+            else {
+                this.stage.hud.fullscreenLink = "fullscreen (f)";
+            }
+        });
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].on("play", (soundId) => {
+            if (this.activeSounds.indexOf(soundId) === -1) {
+                this.activeSounds.push(soundId);
+            }
+        });
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].on("stop", this.removeActiveSound.bind(this));
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].on("end", this.removeActiveSound.bind(this));
+    }
+    fullscreen() {
+        this.isFullscreen = !this.isFullscreen;
+        __WEBPACK_IMPORTED_MODULE_6__libs_utils__["a" /* toggleFullscreen */]();
+    }
+    pause() {
+        this.stage.hud.pauseLink = this.paused ? "pause (p)" : "unpause (p)";
+        setTimeout(() => {
+            this.paused = !this.paused;
+            if (this.paused) {
+                this.pauseStartTime = Date.now();
+                this.stage.pause();
+                this.activeSounds.forEach((soundId) => {
+                    __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].pause(soundId);
+                });
+            }
+            else {
+                this.timePaused += (Date.now() - this.pauseStartTime) / 1000;
+                this.stage.resume();
+                this.activeSounds.forEach((soundId) => {
+                    __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].play(soundId);
+                });
+            }
+        }, 40);
+    }
+    removeActiveSound(soundId) {
+        __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_1_lodash_array__["remove"])(this.activeSounds, (item) => {
+            return item === soundId;
+        });
+    }
+    mute() {
+        this.stage.hud.muteLink = this.muted ? "mute (m)" : "unmute (m)";
+        this.muted = !this.muted;
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].mute(this.muted);
+    }
+    scaleToWindow() {
+        this.renderer.resize(window.innerWidth, window.innerHeight);
+        this.stage.scaleToWindow();
+    }
+    startLevel() {
+        if (__WEBPACK_IMPORTED_MODULE_5__libs_levelCreator__["a" /* urlContainsLevelData */]()) {
+            this.level = __WEBPACK_IMPORTED_MODULE_5__libs_levelCreator__["b" /* parseLevelQueryString */]();
+            this.levelIndex = this.levels.length - 1;
+        }
+        else {
+            this.level = this.levels[this.levelIndex];
+        }
+        this.maxScore +=
+            this.level.waves * this.level.ducks * this.level.pointsPerDuck;
+        this.ducksShot = 0;
+        this.ducksMissed = 0;
+        this.wave = 0;
+        this.gameStatus = this.level.title;
+        this.stage.preLevelAnimation().then(() => {
+            this.gameStatus = "";
+            this.startWave();
+        });
+    }
+    startWave() {
+        this.quackingSoundId = __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].play("quacking");
+        this.wave += 1;
+        this.waveStartTime = Date.now();
+        this.bullets = this.level.bullets;
+        this.ducksShotThisWave = 0;
+        this.waveEnding = false;
+        this.stage.addDucks(this.level.ducks, this.level.speed);
+    }
+    endWave() {
+        this.waveEnding = true;
+        this.bullets = 0;
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].stop(this.quackingSoundId);
+        if (this.stage.ducksAlive()) {
+            this.ducksMissed += this.level.ducks - this.ducksShotThisWave;
+            this.renderer.backgroundColor = PINK_SKY_COLOR;
+            this.stage.flyAway().then(this.goToNextWave.bind(this));
+        }
+        else {
+            this.stage.cleanUpDucks();
+            this.goToNextWave();
+        }
+    }
+    goToNextWave() {
+        this.renderer.backgroundColor = BLUE_SKY_COLOR;
+        if (this.level.waves === this.wave) {
+            this.endLevel();
+        }
+        else {
+            this.startWave();
+        }
+    }
+    shouldWaveEnd() {
+        if (this.wave === 0 || this.waveEnding || this.stage.dogActive()) {
+            return false;
+        }
+        return (this.isWaveTimeUp() ||
+            (this.outOfAmmo() && this.stage.ducksAlive()) ||
+            !this.stage.ducksActive());
+    }
+    isWaveTimeUp() {
+        return this.level ? this.waveElapsedTime() >= this.level.time : false;
+    }
+    waveElapsedTime() {
+        return (Date.now() - this.waveStartTime) / 1000 - this.timePaused;
+    }
+    outOfAmmo() {
+        return this.level && this.bullets === 0;
+    }
+    endLevel() {
+        this.wave = 0;
+        this.goToNextLevel();
+    }
+    goToNextLevel() {
+        this.levelIndex++;
+        if (!this.levelWon()) {
+            this.loss();
+        }
+        else if (this.levelIndex < this.levels.length) {
+            this.startLevel();
+        }
+        else {
+            this.win();
+        }
+    }
+    levelWon() {
+        return this.ducksShot > SUCCESS_RATIO * this.level.ducks * this.level.waves;
+    }
+    win() {
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].play("champ");
+        this.gameStatus = "You Win!";
+        this.showReplay(this.getScoreMessage());
+    }
+    loss() {
+        __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].play("loserSound");
+        this.gameStatus = "You Lose!";
+        this.showReplay(this.getScoreMessage());
+    }
+    getScoreMessage() {
+        let scoreMessage;
+        const percentage = (this.score / this.maxScore) * 100;
+        if (percentage === 100) {
+            scoreMessage = "Flawless victory.";
+        }
+        else if (percentage < 100) {
+            scoreMessage = "Close to perfection.";
+        }
+        else if (percentage <= 95) {
+            scoreMessage = "Truly impressive score.";
+        }
+        else if (percentage <= 85) {
+            scoreMessage = "Solid score.";
+        }
+        else if (percentage <= 75) {
+            scoreMessage = "Participation award.";
+        }
+        else if (percentage <= 63) {
+            scoreMessage = "Yikes.";
+        }
+        else {
+            scoreMessage = "Keep trying!";
+        }
+        return scoreMessage;
+    }
+    showReplay(replayText) {
+        this.stage.hud.createTextBox("replayButton", {
+            location: __WEBPACK_IMPORTED_MODULE_3__Stage__["a" /* default */].replayButtonLocation(),
+        });
+        this.stage.hud.replayButton = replayText + " Play Again?";
+    }
+    openLevelCreator() {
+        if (!this.paused) {
+            this.pause();
+        }
+        window.open("/creator.html", "_blank");
+    }
+    handleClick(event) {
+        const clickPoint = {
+            x: event.data.global.x,
+            y: event.data.global.y,
+        };
+        if (this.stage.clickedPauseLink(clickPoint)) {
+            this.pause();
+            return;
+        }
+        if (this.stage.clickedMuteLink(clickPoint)) {
+            this.mute();
+            return;
+        }
+        if (this.stage.clickedFullscreenLink(clickPoint)) {
+            this.fullscreen();
+            return;
+        }
+        if (this.stage.clickedLevelCreatorLink(clickPoint)) {
+            this.openLevelCreator();
+            return;
+        }
+        if (!this.stage.hud["replayButton"] &&
+            !this.outOfAmmo() &&
+            !this.shouldWaveEnd() &&
+            !this.paused) {
+            __WEBPACK_IMPORTED_MODULE_4__Sound__["a" /* default */].play("gunSound");
+            this.bullets -= 1;
+            this.updateScore(this.stage.shotsFired(clickPoint, this.level.radius));
+            return;
+        }
+        if (this.stage.hud["replayButton"] &&
+            this.stage.clickedReplay(clickPoint)) {
+            window.location.href = window.location.pathname;
+        }
+    }
+    updateScore(ducksShot) {
+        this.ducksShot += ducksShot;
+        this.ducksShotThisWave += ducksShot;
+        this.score += ducksShot * this.level.pointsPerDuck;
+    }
+    animate() {
+        if (!this.paused) {
+            this.renderer.render(this.stage);
+            if (this.shouldWaveEnd()) {
+                this.endWave();
+            }
+        }
+        requestAnimationFrame(this.animate.bind(this));
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Game);
 
-  return Game;
-}();
-
-exports.default = Game;
 
 /***/ }),
 /* 314 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-var _Game = __webpack_require__(313);
-
-var _Game2 = _interopRequireDefault(_Game);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-document.addEventListener('DOMContentLoaded', function () {
-
-  var game = new _Game2.default({
-    spritesheet: 'sprites.json'
-  }).load();
-}, false);
-
-/***/ }),
-/* 315 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-var urlQueryString = new URLSearchParams(window.location.search);
-
-function parseQueryParamAsInt(param) {
-  return parseInt(urlQueryString.get(param), 10);
-}
-
-module.exports.parseLevelQueryString = function () {
-  return {
-    id: -1,
-    title: urlQueryString.get('title') || 'Generated Level',
-    waves: parseQueryParamAsInt('waves') || 1,
-    ducks: parseQueryParamAsInt('ducks') || 1,
-    pointsPerDuck: parseQueryParamAsInt('points') || 100,
-    speed: parseQueryParamAsInt('speed') || 8,
-    bullets: parseQueryParamAsInt('bullets') || 100,
-    radius: parseQueryParamAsInt('radius') || 60,
-    time: parseQueryParamAsInt('time') || 30
-  };
-};
-
-module.exports.urlContainsLevelData = function () {
-  return window.location.href.indexOf('?') !== -1;
-};
-
-/***/ }),
-/* 316 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _get = function get(object, property, receiver) { if (object === null) object = Function.prototype; var desc = Object.getOwnPropertyDescriptor(object, property); if (desc === undefined) { var parent = Object.getPrototypeOf(object); if (parent === null) { return undefined; } else { return get(parent, property, receiver); } } else if ("value" in desc) { return desc.value; } else { var getter = desc.get; if (getter === undefined) { return undefined; } return getter.call(receiver); } };
-
-var _gsap = __webpack_require__(168);
-
-var _util = __webpack_require__(261);
-
-var _object = __webpack_require__(143);
-
-var _Sound = __webpack_require__(102);
-
-var _Sound2 = _interopRequireDefault(_Sound);
-
-var _Character2 = __webpack_require__(160);
-
-var _Character3 = _interopRequireDefault(_Character2);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var Dog = function (_Character) {
-  _inherits(Dog, _Character);
-
-  /**
-   * Dog Constructor
-   * @param options
-   * @param {String} options.spritesheet The object property to ask PIXI's resource loader for
-   * @param {PIXI.Point} options.downPoint The point where the dog should sit at during active play
-   * @param {PIXI.Point} options.upPoint The point the dog should rise to when retrieving ducks
-   */
-  function Dog(options) {
-    _classCallCheck(this, Dog);
-
-    var states = [{
-      name: 'double',
-      animationSpeed: 0.1
-    }, {
-      name: 'single',
-      animationSpeed: 0.1
-    }, {
-      name: 'find',
-      animationSpeed: 0.1
-    }, {
-      name: 'jump',
-      animationSpeed: 0.1,
-      loop: false
-    }, {
-      name: 'laugh',
-      animationSpeed: 0.1
-    }, {
-      name: 'sniff',
-      animationSpeed: 0.1
-    }];
-
-    var _this = _possibleConstructorReturn(this, (Dog.__proto__ || Object.getPrototypeOf(Dog)).call(this, 'dog', options.spritesheet, states));
-
-    _this.toRetrieve = 0;
-    _this.maxRetrieve = 3;
-    _this.anchor.set(0.5, 0);
-    _this.options = options;
-    _this.sniffSoundId = null;
-    return _this;
-  }
-
-  /**
-   * sniff
-   * @param opts
-   * @param {PIXI.Point} [opts.startPoint=this.position] Point the dog should start sniffing from
-   * @param {PIXI.Point} [opts.endPoint=this.position] Point the dog should sniff to
-   * @param {Function} [opts.onStart=_noop] Function to call at the start of the dog sniffing
-   * @param {Function} [opts.onComplete=_noop] Function to call once the dog has finished sniffing
-   * @returns {Dog}
-   */
-
-
-  _createClass(Dog, [{
-    key: 'sniff',
-    value: function sniff(opts) {
-      var _this2 = this;
-
-      var options = (0, _object.assign)({
-        startPoint: this.position,
-        endPoint: this.position,
-        onStart: _util.noop,
-        onComplete: _util.noop
-      }, opts);
-
-      this.sit({
-        point: options.startPoint,
-        pre: function pre() {
-          _this2.visible = false;
-        }
-      });
-
-      this.timeline.to(this.position, 2, {
-        x: options.endPoint.x,
-        y: options.endPoint.y,
-        ease: 'Linear.easeNone',
-        onStart: function onStart() {
-          _this2.visible = true;
-          _this2.parent.setChildIndex(_this2, _this2.parent.children.length - 1);
-          _this2.state = 'sniff';
-          _this2.sniffSoundId = _Sound2.default.play('sniff');
-          options.onStart();
-        },
-        onComplete: function onComplete() {
-          _Sound2.default.stop(_this2.sniffSoundId);
-          options.onComplete();
-        }
-      });
-
-      return this;
-    }
-
-    /**
-     * upDownTween
-     * @param opts
-     * @param {PIXI.Point} [opts.startPoint] Lowest point the dog should go to, and where the animation starts
-     * @param {PIXI.Point} [opts.endPoint] Highest point the dog should go to
-     * @param {Function} [opts.onStart] Function to call at the start of the up/down animation
-     * @param {Function} [opts.onComplete] Function to call once the dog has completed an up/down cycle
-     * return {Dog}
-     */
-
-  }, {
-    key: 'upDownTween',
-    value: function upDownTween(opts) {
-      var _this3 = this;
-
-      var options = (0, _object.assign)({
-        startPoint: this.options.downPoint || this.position,
-        endPoint: this.options.upPoint || this.position,
-        onStart: _util.noop,
-        onComplete: _util.noop
-      }, opts);
-
-      this.sit({
-        point: options.startPoint
-      });
-
-      this.timeline.add(_gsap.TweenMax.to(this.position, 0.4, {
-        y: options.endPoint.y,
-        yoyo: true,
-        repeat: 1,
-        repeatDelay: 0.5,
-        ease: 'Linear.easeNone',
-        onStart: function onStart() {
-          _this3.visible = true;
-          options.onStart.call(_this3);
-        },
-        onComplete: options.onComplete
-      }));
-      return this;
-    }
-
-    /**
-     * find
-     * @param opts
-     * @param {Function} [opts.onStart] Function called at the start of the animation
-     * @param {Function} [opts.onComplete] Function called when the animation has completed
-     * @returns {Dog}
-     */
-
-  }, {
-    key: 'find',
-    value: function find(opts) {
-      var _this4 = this;
-
-      var options = (0, _object.assign)({
-        onStart: _util.noop,
-        onComplete: _util.noop
-      }, opts);
-
-      this.timeline.add(function () {
-        _Sound2.default.play('barkDucks');
-        _this4.state = 'find';
-        options.onStart();
-      });
-
-      this.timeline.add(_gsap.TweenMax.to(this.position, 0.2, {
-        y: '-=100',
-        ease: 'Strong.easeOut',
-        delay: 0.4,
-        onStart: function onStart() {
-          _this4.state = 'jump';
-        },
-        onComplete: function onComplete() {
-          _this4.visible = false;
-          options.onComplete();
-        }
-      }));
-
-      return this;
-    }
-
-    /**
-     * sit
-     * @param opts
-     * @param {PIXI.Point} [opts.point] Point the dog will go to without animation
-     * @param {Function} [opts.onStart] Function called before moving the dog
-     * @param {Function} [opts.onComplete] Function called after the dog has moved
-     * @returns {Dog}
-     */
-
-  }, {
-    key: 'sit',
-    value: function sit(opts) {
-      var _this5 = this;
-
-      var options = (0, _object.assign)({
-        point: this.position,
-        onStart: _util.noop,
-        onComplete: _util.noop
-      }, opts);
-
-      this.timeline.add(function () {
-        options.onStart();
-        _this5.position.set(options.point.x, options.point.y);
-        options.onComplete();
-      });
-      return this;
-    }
-
-    /**
-     * retrieve
-     * @retuns {Dog}
-     */
-
-  }, {
-    key: 'retrieve',
-    value: function retrieve() {
-      var _this6 = this;
-
-      // To avoid ridiculous chains of animations that last forever we can limit this a bit
-      if (this.toRetrieve + 1 >= this.maxRetrieve) {
-        return this;
-      }
-      this.toRetrieve++;
-      this.upDownTween({
-        onStart: function onStart() {
-          if (_this6.toRetrieve >= 2) {
-            _this6.state = 'double';
-            _this6.toRetrieve -= 2;
-          } else if (_this6.toRetrieve === 1) {
-            _this6.state = 'single';
-            _this6.toRetrieve -= 1;
-          }
-        }
-      });
-      return this;
-    }
-
-    /**
-     * laugh
-     * @returns {Dog}
-     */
-
-  }, {
-    key: 'laugh',
-    value: function laugh() {
-      var _this7 = this;
-
-      this.toRetrieve = 0;
-      this.upDownTween({
-        state: 'laugh',
-        onStart: function onStart() {
-          _this7.state = 'laugh';
-          _Sound2.default.play('laugh');
-        }
-      });
-
-      return this;
-    }
-
-    /**
-     * isActive
-     * @returns {boolean}
-     */
-
-  }, {
-    key: 'isActive',
-    value: function isActive() {
-      return _get(Dog.prototype.__proto__ || Object.getPrototypeOf(Dog.prototype), 'isActive', this).call(this) && this.toRetrieve > 0;
-    }
-  }]);
-
-  return Dog;
-}(_Character3.default);
-
-exports.default = Dog;
-
-/***/ }),
-/* 317 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _get = function get(object, property, receiver) { if (object === null) object = Function.prototype; var desc = Object.getOwnPropertyDescriptor(object, property); if (desc === undefined) { var parent = Object.getPrototypeOf(object); if (parent === null) { return undefined; } else { return get(parent, property, receiver); } } else if ("value" in desc) { return desc.value; } else { var getter = desc.get; if (getter === undefined) { return undefined; } return getter.call(receiver); } };
-
-var _number = __webpack_require__(252);
-
-var _object = __webpack_require__(143);
-
-var _util = __webpack_require__(261);
-
-var _utils = __webpack_require__(101);
-
-var _utils2 = _interopRequireDefault(_utils);
-
-var _Character2 = __webpack_require__(160);
-
-var _Character3 = _interopRequireDefault(_Character2);
-
-var _Sound = __webpack_require__(102);
-
-var _Sound2 = _interopRequireDefault(_Sound);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var DEATH_ANIMATION_SECONDS = 0.6;
-var RANDOM_FLIGHT_DELTA = 300;
-
-var Duck = function (_Character) {
-  _inherits(Duck, _Character);
-
-  /**
-   * Duck constructor
-   * Method to instantiate a new Duck character
-   * @param {Object} options with various duck configuration values
-   * @param {String} options.colorProfile String that is concatinated with `duck/` to generate the sprite ID
-   * @param {String} options.spritesheet The object property to ask PIXI's resource loader for
-   * @param {Number} [options.maxX] When randomly flying, imposes an upper bound on the X coordinate
-   * @param {Number} [options.maxY] When randomly flying, imposes an upper bound on the Y coordinate
-   * @param {Number} [options.randomFlightDelta] The minimum distance the duck must travel when randomly flying
-   */
-  function Duck(options) {
-    _classCallCheck(this, Duck);
-
-    var spriteId = 'duck/' + options.colorProfile;
-    var states = [{
-      name: 'left',
-      animationSpeed: 0.18
-
-    }, {
-      name: 'right',
-      animationSpeed: 0.18
-
-    }, {
-      name: 'top-left',
-      animationSpeed: 0.18
-
-    }, {
-      name: 'top-right',
-      animationSpeed: 0.18
-
-    }, {
-      name: 'dead',
-      animationSpeed: 0.18
-
-    }, {
-      name: 'shot',
-      animationSpeed: 0.18
-
-    }];
-
-    var _this = _possibleConstructorReturn(this, (Duck.__proto__ || Object.getPrototypeOf(Duck)).call(this, spriteId, options.spritesheet, states));
-
-    _this.alive = true;
-    _this.visible = true;
-    _this.options = options;
-    _this.anchor.set(0.5, 0.5);
-    return _this;
-  }
-
-  /**
-   * randomFlight
-   * Method that causes the duck the randomly fly around a specific region of its parent
-   * @param {Object} opts options for the flight tween
-   * @param {Number} [opts.minX=0] Lowest x value allowed
-   * @param {Number} [opts.maxX=Infinity] Highest x value allowed
-   * @param {Number} [opts.minY=0] Lowest Y value allowed
-   * @param {Number} [opts.maxY=Infinity] Highest Y value allowed
-   * @param {Number} [opts.randomFlightDelta=300] Minimum distance to the next destination
-   * @param {Number} [opts.speed=1] Speed of travel on a scale of 0 (slow) to 10 (fast)
-   */
-
-
-  _createClass(Duck, [{
-    key: 'randomFlight',
-    value: function randomFlight(opts) {
-      var options = (0, _object.assign)({
-        minX: 0,
-        maxX: this.options.maxX || Infinity,
-        minY: 0,
-        maxY: this.options.maxY || Infinity,
-        randomFlightDelta: this.options.randomFilghtDelta || RANDOM_FLIGHT_DELTA,
-        speed: 1
-      }, opts);
-
-      var distance = void 0,
-          destination = void 0;
-      do {
-        destination = {
-          x: (0, _number.random)(options.minX, options.maxX),
-          y: (0, _number.random)(options.minY, options.maxY)
-        };
-        distance = _utils2.default.pointDistance(this.position, destination);
-      } while (distance < options.randomFlightDelta);
-
-      this.flyTo({
-        point: destination,
-        speed: options.speed,
-        onComplete: this.randomFlight.bind(this, options)
-      });
-    }
-
-    /**
-     * flyTo
-     * Method that adds an animation to the ducks timeline for flying to a specified point.
-     * @param opts
-     * @param {PIXI.Point} [opts.point] Location the duck should go to
-     * @param {Number} [opts.speed] Integer from 0 to 10 which determines how fast the duck flys
-     * @param {Function} [opts.onStart=_noop] Method to call when the duck begins flying to the destination
-     * @param {Function} [opts.onComplete_noop] Method to call when the duck has arrived at the destination
-     * @returns {Duck}
-     */
-
-  }, {
-    key: 'flyTo',
-    value: function flyTo(opts) {
-      var _this2 = this;
-
-      var options = (0, _object.assign)({
-        point: this.position,
-        speed: this.speed,
-        onStart: _util.noop,
-        onComplete: _util.noop
-      }, opts);
-
-      this.speed = options.speed;
-
-      var direction = _utils2.default.directionOfTravel(this.position, options.point);
-      var tweenSeconds = (this.flightAnimationMs + (0, _number.random)(0, 300)) / 1000;
-
-      this.timeline.to(this.position, tweenSeconds, {
-        x: options.point.x,
-        y: options.point.y,
-        ease: 'Linear.easeNone',
-        onStart: function onStart() {
-          if (!_this2.alive) {
-            _this2.stopAndClearTimeline();
-          }
-          _this2.play();
-          _this2.state = direction.replace('bottom', 'top');
-          options.onStart();
-        },
-        onComplete: options.onComplete
-      });
-
-      return this;
-    }
-
-    /**
-     * shot
-     * Method that animates the duck when the player shoots it
-     */
-
-  }, {
-    key: 'shot',
-    value: function shot() {
-      var _this3 = this;
-
-      if (!this.alive) {
-        return;
-      }
-      this.alive = false;
-
-      this.stopAndClearTimeline();
-      this.timeline.add(function () {
-        _this3.state = 'shot';
-        _Sound2.default.play('quak', _util.noop);
-      });
-
-      this.timeline.to(this.position, DEATH_ANIMATION_SECONDS, {
-        y: this.options.maxY,
-        ease: 'Linear.easeNone',
-        delay: 0.3,
-        onStart: function onStart() {
-          _this3.state = 'dead';
-        },
-        onComplete: function onComplete() {
-          _Sound2.default.play('thud', _util.noop);
-          _this3.visible = false;
-        }
-      });
-    }
-
-    /**
-     * isActive
-     * Helper that tells whether the duck is currently or is able to be animated.
-     * Because ducks have a complex death sequence, this method checks if a duck is visible
-     * in addition to the standard timeline animation check. This avoids potential race conditions
-     * since in Duckhunt, if you can see the duck, it's beind animated in some way even if it's
-     * technically "dead"
-     * @returns {*|boolean}
-     */
-
-  }, {
-    key: 'isActive',
-    value: function isActive() {
-      return this.visible || _get(Duck.prototype.__proto__ || Object.getPrototypeOf(Duck.prototype), 'isActive', this).call(this);
-    }
-
-    /**
-     * speed - getter
-     * This method returns the
-     * @returns {Number} Returns the speed level, a number from 0 to 10
-     */
-
-  }, {
-    key: 'speed',
-    get: function get() {
-      return this.speedVal;
-    }
-
-    /**
-     * speed - setter
-     * Method that determines how fast the duck should fly. Uses a 0-10 scale for ease and since
-     * it technically "goes to 11"
-     * @see https://www.youtube.com/watch?v=KOO5S4vxi0o.
-     * @param {Number} val A number from 0 (slow) to 10 (fast) that sets the length of the flight tween
-     */
-    ,
-    set: function set(val) {
-      var flightAnimationMs = void 0;
-      switch (val) {
-        case 0:
-          flightAnimationMs = 3000;
-          break;
-        case 1:
-          flightAnimationMs = 2800;
-          break;
-        case 2:
-          flightAnimationMs = 2500;
-          break;
-        case 3:
-          flightAnimationMs = 2000;
-          break;
-        case 4:
-          flightAnimationMs = 1800;
-          break;
-        case 5:
-          flightAnimationMs = 1500;
-          break;
-        case 6:
-          flightAnimationMs = 1300;
-          break;
-        case 7:
-          flightAnimationMs = 1200;
-          break;
-        case 8:
-          flightAnimationMs = 800;
-          break;
-        case 9:
-          flightAnimationMs = 600;
-          break;
-        case 10:
-          flightAnimationMs = 500;
-          break;
-      }
-      this.speedVal = val;
-      this.flightAnimationMs = flightAnimationMs;
-    }
-  }]);
-
-  return Duck;
-}(_Character3.default);
-
-exports.default = Duck;
-
-/***/ }),
-/* 318 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _pixi = __webpack_require__(99);
-
-var _object = __webpack_require__(143);
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-/**
- * Hud
- * The heads up display class, or Hud is an abstraction that aids in the creation
- * and visual updating of text boxes that display useful information to the
- * user as they play the game.
- *
- * The instantiator of this class is responsible for displaying it at the proper
- * depth in it's parent container.
- */
-var Hud = function (_Container) {
-  _inherits(Hud, _Container);
-
-  function Hud() {
-    _classCallCheck(this, Hud);
-
-    return _possibleConstructorReturn(this, (Hud.__proto__ || Object.getPrototypeOf(Hud)).call(this));
-  }
-
-  /**
-   * createTextBox
-   * This method defines a property key on the Hud object that when modified
-   * ensures the text box is visually updated. This is accomplished using ES6 getters
-   * and setters.
-   * @param name string - This name becomes a property key on the Hud object,
-   *   modifying it will update the textBox automatically.
-   * @param opts object - Object to convey style, location, anchor point, etc of the text box
-   */
-
-
-  _createClass(Hud, [{
-    key: 'createTextBox',
-    value: function createTextBox(name, opts) {
-      // set defaults, and allow them to be overwritten
-      var options = (0, _object.assign)({
-        style: {
-          fontFamily: 'Arial',
-          fontSize: '18px',
-          align: 'left',
-          fill: 'white'
-        },
-        location: new _pixi.Point(0, 0),
-        anchor: {
-          x: 0.5,
-          y: 0.5
-        }
-      }, opts);
-
-      this[name + 'TextBox'] = new _pixi.Text('', options.style);
-      var textBox = this[name + 'TextBox'];
-      textBox.position.set(options.location.x, options.location.y);
-      textBox.anchor.set(options.anchor.x, options.anchor.y);
-      this.addChild(textBox);
-
-      Object.defineProperty(this, name, {
-        set: function set(val) {
-          textBox.text = val;
-        },
-        get: function get() {
-          return textBox.text;
-        }
-      });
-    }
-  }, {
-    key: 'createTextureBasedCounter',
-    value: function createTextureBasedCounter(name, opts) {
-      var options = (0, _object.assign)({
-        texture: '',
-        spritesheet: '',
-        location: new _pixi.Point(0, 0)
-      }, opts);
-
-      this[name + 'Container'] = new _pixi.Container();
-      var container = this[name + 'Container'];
-      container.position.set(options.location.x, options.location.y);
-      this.addChild(container);
-
-      Object.defineProperty(this, name, {
-        set: function set(val) {
-          var gameTextures = _pixi.loader.resources[options.spritesheet].textures;
-          var texture = gameTextures[options.texture];
-          var childCount = container.children.length;
-          if (options.max && val > options.max) {
-            val = options.max;
-          }
-          if (childCount < val) {
-            for (var i = childCount; i < val; i++) {
-              var item = new _pixi.extras.AnimatedSprite([texture]);
-              var yPos = 0;
-              var xPosDelta = i;
-              if (options.rowMax && options.rowMax < val) {
-                yPos = item.height * Math.floor(i / options.rowMax);
-                xPosDelta = i % options.rowMax;
-              }
-              item.position.set(item.width * xPosDelta, yPos);
-              container.addChild(item);
-            }
-          } else if (val != childCount) {
-            container.removeChildren(val, childCount);
-          }
-        }
-      });
-    }
-  }]);
-
-  return Hud;
-}(_pixi.Container);
-
-exports.default = Hud;
-
-/***/ }),
-/* 319 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-
-var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
-
-var _pixi = __webpack_require__(99);
-
-var _bluebird = __webpack_require__(320);
-
-var _bluebird2 = _interopRequireDefault(_bluebird);
-
-var _collection = __webpack_require__(241);
-
-var _function = __webpack_require__(489);
-
-var _number = __webpack_require__(252);
-
-var _utils = __webpack_require__(101);
-
-var _utils2 = _interopRequireDefault(_utils);
-
-var _Duck = __webpack_require__(317);
-
-var _Duck2 = _interopRequireDefault(_Duck);
-
-var _Dog = __webpack_require__(316);
-
-var _Dog2 = _interopRequireDefault(_Dog);
-
-var _Hud = __webpack_require__(318);
-
-var _Hud2 = _interopRequireDefault(_Hud);
-
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
-
-function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
-
-function _possibleConstructorReturn(self, call) { if (!self) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return call && (typeof call === "object" || typeof call === "function") ? call : self; }
-
-function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function, not " + typeof superClass); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, enumerable: false, writable: true, configurable: true } }); if (superClass) Object.setPrototypeOf ? Object.setPrototypeOf(subClass, superClass) : subClass.__proto__ = superClass; }
-
-var MAX_X = 800;
-var MAX_Y = 600;
-
-var DUCK_POINTS = {
-  ORIGIN: new _pixi.Point(MAX_X / 2, MAX_Y)
-};
-var DOG_POINTS = {
-  DOWN: new _pixi.Point(MAX_X / 2, MAX_Y),
-  UP: new _pixi.Point(MAX_X / 2, MAX_Y - 230),
-  SNIFF_START: new _pixi.Point(0, MAX_Y - 130),
-  SNIFF_END: new _pixi.Point(MAX_X / 2, MAX_Y - 130)
-};
-var HUD_LOCATIONS = {
-  SCORE: new _pixi.Point(MAX_X - 10, 10),
-  WAVE_STATUS: new _pixi.Point(MAX_X - 11, MAX_Y - 30),
-  LEVEL_CREATOR_LINK: new _pixi.Point(MAX_X - 11, MAX_Y - 10),
-  FULL_SCREEN_LINK: new _pixi.Point(MAX_X - 130, MAX_Y - 10),
-  PAUSE_LINK: new _pixi.Point(MAX_X - 318, MAX_Y - 10),
-  MUTE_LINK: new _pixi.Point(MAX_X - 236, MAX_Y - 10),
-  GAME_STATUS: new _pixi.Point(MAX_X / 2, MAX_Y * 0.45),
-  REPLAY_BUTTON: new _pixi.Point(MAX_X / 2, MAX_Y * 0.56),
-  BULLET_STATUS: new _pixi.Point(10, 10),
-  DEAD_DUCK_STATUS: new _pixi.Point(10, MAX_Y * 0.91),
-  MISSED_DUCK_STATUS: new _pixi.Point(10, MAX_Y * 0.95)
-};
-
-var FLASH_MS = 60;
-var FLASH_SCREEN = new _pixi.Graphics();
-FLASH_SCREEN.beginFill(0xFFFFFF);
-FLASH_SCREEN.drawRect(0, 0, MAX_X, MAX_Y);
-FLASH_SCREEN.endFill();
-FLASH_SCREEN.position.x = 0;
-FLASH_SCREEN.position.y = 0;
-
-var Stage = function (_Container) {
-  _inherits(Stage, _Container);
-
-  /**
-   * Stage Constructor
-   * Container for the game
-   * @param opts
-   * @param opts.spritesheet - String representing the path to the spritesheet file
-   */
-  function Stage(opts) {
-    _classCallCheck(this, Stage);
-
-    var _this = _possibleConstructorReturn(this, (Stage.__proto__ || Object.getPrototypeOf(Stage)).call(this));
-
-    _this.locked = false;
-    _this.spritesheet = opts.spritesheet;
-    _this.interactive = true;
-    _this.ducks = [];
-    _this.dog = new _Dog2.default({
-      spritesheet: opts.spritesheet,
-      downPoint: DOG_POINTS.DOWN,
-      upPoint: DOG_POINTS.UP
-    });
-    _this.dog.visible = false;
-    _this.flashScreen = FLASH_SCREEN;
-    _this.flashScreen.visible = false;
-    _this.hud = new _Hud2.default();
-
-    _this._setStage();
-    _this.scaleToWindow();
-    return _this;
-  }
-
-  _createClass(Stage, [{
-    key: 'pause',
-    value: function pause() {
-      this.dog.timeline.pause();
-      this.ducks.forEach(function (duck) {
-        duck.timeline.pause();
-      });
-    }
-  }, {
-    key: 'resume',
-    value: function resume() {
-      this.dog.timeline.play();
-      this.ducks.forEach(function (duck) {
-        duck.timeline.play();
-      });
-    }
-
-    /**
-     * scaleToWindow
-     * Helper method that scales the stage container to the window size
-     */
-
-  }, {
-    key: 'scaleToWindow',
-    value: function scaleToWindow() {
-      this.scale.set(window.innerWidth / MAX_X, window.innerHeight / MAX_Y);
-    }
-
-    /**
-     * _setStage
-     * Private method that adds all of the main pieces to the scene
-     * @returns {Stage}
-     * @private
-     */
-
-  }, {
-    key: '_setStage',
-    value: function _setStage() {
-      var background = new _pixi.extras.AnimatedSprite([_pixi.loader.resources[this.spritesheet].textures['scene/back/0.png']]);
-      background.position.set(0, 0);
-
-      var tree = new _pixi.extras.AnimatedSprite([_pixi.loader.resources[this.spritesheet].textures['scene/tree/0.png']]);
-      tree.position.set(100, 237);
-
-      this.addChild(tree);
-      this.addChild(background);
-      this.addChild(this.dog);
-      this.addChild(this.flashScreen);
-      this.addChild(this.hud);
-
-      return this;
-    }
-
-    /**
-     * preLevelAnimation
-     * Helper method that runs the level intro animation with the dog and returns a promise that resolves
-     * when it's complete.
-     * @returns {Promise}
-     */
-
-  }, {
-    key: 'preLevelAnimation',
-    value: function preLevelAnimation() {
-      var _this2 = this;
-
-      return new _bluebird2.default(function (resolve) {
-        _this2.cleanUpDucks();
-
-        var sniffOpts = {
-          startPoint: DOG_POINTS.SNIFF_START,
-          endPoint: DOG_POINTS.SNIFF_END
-        };
-
-        var findOpts = {
-          onComplete: function onComplete() {
-            _this2.setChildIndex(_this2.dog, 0);
-            resolve();
-          }
-        };
-
-        _this2.dog.sniff(sniffOpts).find(findOpts);
-      });
-    }
-
-    /**
-     * addDucks
-     * Helper method that adds ducks to the container and causes them to fly around randomly.
-     * @param {Number} numDucks - How many ducks to add to the stage
-     * @param {Number} speed - Value from 0 (slow) to 10 (fast) that determines how fast the ducks will fly
-     */
-
-  }, {
-    key: 'addDucks',
-    value: function addDucks(numDucks, speed) {
-      for (var i = 0; i < numDucks; i++) {
-        var duckColor = i % 2 === 0 ? 'red' : 'black';
-
-        // Al was here.
-        var newDuck = new _Duck2.default({
-          spritesheet: this.spritesheet,
-          colorProfile: duckColor,
-          maxX: MAX_X,
-          maxY: MAX_Y
-        });
-        newDuck.position.set(DUCK_POINTS.ORIGIN.x, DUCK_POINTS.ORIGIN.y);
-        this.addChildAt(newDuck, 0);
-        newDuck.randomFlight({
-          speed: speed
-        });
-
-        this.ducks.push(newDuck);
-      }
-    }
-
-    /**
-     * shotsFired
-     * Click handler for the stage, scale's the location of the click to ensure coordinate system
-     * alignment and then calculates if any of the ducks were hit and should be shot.
-     * @param {{x:Number, y:Number}} clickPoint - Point where the container was clicked in real coordinates
-     * @param {Number} radius - The "blast radius" of the player's weapon
-     * @returns {Number} - The number of ducks hit with the shot
-     */
-
-  }, {
-    key: 'shotsFired',
-    value: function shotsFired(clickPoint, radius) {
-      var _this3 = this;
-
-      // flash the screen
-      this.flashScreen.visible = true;
-      (0, _function.delay)(function () {
-        _this3.flashScreen.visible = false;
-      }, FLASH_MS);
-
-      var ducksShot = 0;
-      for (var i = 0; i < this.ducks.length; i++) {
-        var duck = this.ducks[i];
-        if (duck.alive && _utils2.default.pointDistance(duck.position, this.getScaledClickLocation(clickPoint)) < radius) {
-          ducksShot++;
-          duck.shot();
-          duck.timeline.add(function () {
-            if (!_this3.isLocked()) {
-              _this3.dog.retrieve();
-            }
-          });
-        }
-      }
-      return ducksShot;
-    }
-  }, {
-    key: 'clickedReplay',
-    value: function clickedReplay(clickPoint) {
-      // this link is in the middle of the page, general radius search is sufficient here
-      return _utils2.default.pointDistance(this.getScaledClickLocation(clickPoint), HUD_LOCATIONS.REPLAY_BUTTON) < 200;
-    }
-  }, {
-    key: 'clickedLevelCreatorLink',
-    value: function clickedLevelCreatorLink(clickPoint) {
-      var scaledClickPoint = this.getScaledClickLocation(clickPoint);
-
-      // with this link we have a very narrow hit box, radius search is not appropriate
-      return (0, _number.inRange)(scaledClickPoint.x, HUD_LOCATIONS.LEVEL_CREATOR_LINK.x - 110, HUD_LOCATIONS.LEVEL_CREATOR_LINK.x) && (0, _number.inRange)(scaledClickPoint.y, HUD_LOCATIONS.LEVEL_CREATOR_LINK.y - 30, HUD_LOCATIONS.LEVEL_CREATOR_LINK.y + 10);
-    }
-  }, {
-    key: 'clickedPauseLink',
-    value: function clickedPauseLink(clickPoint) {
-      var scaledClickPoint = this.getScaledClickLocation(clickPoint);
-      return (0, _number.inRange)(scaledClickPoint.x, HUD_LOCATIONS.PAUSE_LINK.x - 110, HUD_LOCATIONS.PAUSE_LINK.x) && (0, _number.inRange)(scaledClickPoint.y, HUD_LOCATIONS.PAUSE_LINK.y - 30, HUD_LOCATIONS.PAUSE_LINK.y + 10);
-    }
-  }, {
-    key: 'clickedFullscreenLink',
-    value: function clickedFullscreenLink(clickPoint) {
-      var scaledClickPoint = this.getScaledClickLocation(clickPoint);
-      return (0, _number.inRange)(scaledClickPoint.x, HUD_LOCATIONS.FULL_SCREEN_LINK.x - 110, HUD_LOCATIONS.FULL_SCREEN_LINK.x) && (0, _number.inRange)(scaledClickPoint.y, HUD_LOCATIONS.FULL_SCREEN_LINK.y - 30, HUD_LOCATIONS.FULL_SCREEN_LINK.y + 10);
-    }
-  }, {
-    key: 'clickedMuteLink',
-    value: function clickedMuteLink(clickPoint) {
-      var scaledClickPoint = this.getScaledClickLocation(clickPoint);
-      return (0, _number.inRange)(scaledClickPoint.x, HUD_LOCATIONS.MUTE_LINK.x - 110, HUD_LOCATIONS.MUTE_LINK.x) && (0, _number.inRange)(scaledClickPoint.y, HUD_LOCATIONS.MUTE_LINK.y - 30, HUD_LOCATIONS.MUTE_LINK.y + 10);
-    }
-  }, {
-    key: 'getScaledClickLocation',
-    value: function getScaledClickLocation(clickPoint) {
-      return {
-        x: clickPoint.x / this.scale.x,
-        y: clickPoint.y / this.scale.y
-      };
-    }
-    /**
-     * flyAway
-     * Helper method that causes the sky to change color and the ducks to fly away
-     * @returns {Promise} - This promise is resolved when all the ducks have flown away
-     */
-
-  }, {
-    key: 'flyAway',
-    value: function flyAway() {
-      var _this4 = this;
-
-      this.dog.stopAndClearTimeline();
-      this.dog.laugh();
-      this.lock();
-      var duckPromises = [];
-
-      var _loop = function _loop(i) {
-        var duck = _this4.ducks[i];
-        if (duck.alive) {
-          duckPromises.push(new _bluebird2.default(function (resolve) {
-            duck.stopAndClearTimeline();
-            duck.flyTo({
-              point: new _pixi.Point(MAX_X / 2, -500),
-              onComplete: resolve
-            });
-          }));
-        }
-      };
-
-      for (var i = 0; i < this.ducks.length; i++) {
-        _loop(i);
-      }
-
-      return _bluebird2.default.all(duckPromises).then(this.cleanUpDucks.bind(this)).then(this.unlock.bind(this));
-    }
-
-    /**
-     * cleanUpDucks
-     * Helper that removes all ducks from the container and object
-     */
-
-  }, {
-    key: 'cleanUpDucks',
-    value: function cleanUpDucks() {
-      for (var i = 0; i < this.ducks.length; i++) {
-        this.removeChild(this.ducks[i]);
-      }
-      this.ducks = [];
-    }
-
-    /**
-     * ducksAlive
-     * Helper that returns a boolean value depending on whether or not ducks are alive. The distinction
-     * is that even dead ducks may be animating and still "active"
-     * @returns {Boolean}
-     */
-
-  }, {
-    key: 'ducksAlive',
-    value: function ducksAlive() {
-      return (0, _collection.some)(this.ducks, function (duck) {
-        return duck.alive;
-      });
-    }
-
-    /**
-     * ducksActive
-     * Helper that returns a boolean value depending on whether or not ducks are animating. Both live
-     * and dead ducks may be animating.
-     * @returns {Boolean}
-     */
-
-  }, {
-    key: 'ducksActive',
-    value: function ducksActive() {
-      return (0, _collection.some)(this.ducks, function (duck) {
-        return duck.isActive();
-      });
-    }
-
-    /**
-     * dogActive
-     * Helper proxy method that returns a boolean depending on whether the dog is animating
-     * @returns {boolean}
-     */
-
-  }, {
-    key: 'dogActive',
-    value: function dogActive() {
-      return this.dog.isActive();
-    }
-
-    /**
-     * isActive
-     * High level helper to determine if things are animating on the stage
-     * @returns {boolean|Boolean}
-     */
-
-  }, {
-    key: 'isActive',
-    value: function isActive() {
-      return this.dogActive() || this.ducksAlive() || this.ducksActive();
-    }
-
-    /**
-     * lock
-     * Lock the stage to prevent new animations from being added to timelines, specifically useful for managing race and
-     * edge conditions around dogs and ducks.
-     */
-
-  }, {
-    key: 'lock',
-    value: function lock() {
-      this.locked = true;
-    }
-
-    /**
-     * unlock
-     * Unlock the stage so that new animations can be added to timelines.
-     */
-
-  }, {
-    key: 'unlock',
-    value: function unlock() {
-      this.locked = false;
-    }
-
-    /**
-     * isLocked
-     * Helper to tell if the stage is locked to new animations or not
-     * @returns {Boolean}
-     */
-
-  }, {
-    key: 'isLocked',
-    value: function isLocked() {
-      return this.locked;
-    }
-  }], [{
-    key: 'scoreBoxLocation',
-    value: function scoreBoxLocation() {
-      return HUD_LOCATIONS.SCORE;
-    }
-  }, {
-    key: 'waveStatusBoxLocation',
-    value: function waveStatusBoxLocation() {
-      return HUD_LOCATIONS.WAVE_STATUS;
-    }
-  }, {
-    key: 'gameStatusBoxLocation',
-    value: function gameStatusBoxLocation() {
-      return HUD_LOCATIONS.GAME_STATUS;
-    }
-  }, {
-    key: 'pauseLinkBoxLocation',
-    value: function pauseLinkBoxLocation() {
-      return HUD_LOCATIONS.PAUSE_LINK;
-    }
-  }, {
-    key: 'muteLinkBoxLocation',
-    value: function muteLinkBoxLocation() {
-      return HUD_LOCATIONS.MUTE_LINK;
-    }
-  }, {
-    key: 'fullscreenLinkBoxLocation',
-    value: function fullscreenLinkBoxLocation() {
-      return HUD_LOCATIONS.FULL_SCREEN_LINK;
-    }
-  }, {
-    key: 'levelCreatorLinkBoxLocation',
-    value: function levelCreatorLinkBoxLocation() {
-      return HUD_LOCATIONS.LEVEL_CREATOR_LINK;
-    }
-  }, {
-    key: 'replayButtonLocation',
-    value: function replayButtonLocation() {
-      return HUD_LOCATIONS.REPLAY_BUTTON;
-    }
-  }, {
-    key: 'bulletStatusBoxLocation',
-    value: function bulletStatusBoxLocation() {
-      return HUD_LOCATIONS.BULLET_STATUS;
-    }
-  }, {
-    key: 'deadDuckStatusBoxLocation',
-    value: function deadDuckStatusBoxLocation() {
-      return HUD_LOCATIONS.DEAD_DUCK_STATUS;
-    }
-  }, {
-    key: 'missedDuckStatusBoxLocation',
-    value: function missedDuckStatusBoxLocation() {
-      return HUD_LOCATIONS.MISSED_DUCK_STATUS;
-    }
-  }]);
-
-  return Stage;
-}(_pixi.Container);
-
-exports.default = Stage;
-
-/***/ }),
-/* 320 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(process, global, setImmediate) {/* @preserve
@@ -44953,24 +43439,24 @@ module.exports = ret;
 
 },{"./es5":13,"async_hooks":undefined}]},{},[4])(4)
 });                    ;if (typeof window !== 'undefined' && window !== null) {                               window.P = window.Promise;                                                     } else if (typeof self !== 'undefined' && self !== null) {                             self.P = self.Promise;                                                         }
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(158), __webpack_require__(34), __webpack_require__(704).setImmediate))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(156), __webpack_require__(34), __webpack_require__(700).setImmediate))
 
 /***/ }),
-/* 321 */
+/* 315 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return TweenMax; });
 /* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__TweenLite__ = __webpack_require__(19);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TweenMaxBase__ = __webpack_require__(322);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__CSSPlugin__ = __webpack_require__(163);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__AttrPlugin__ = __webpack_require__(161);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__RoundPropsPlugin__ = __webpack_require__(166);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__DirectionalRotationPlugin__ = __webpack_require__(164);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__TimelineLite__ = __webpack_require__(105);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__TimelineMax__ = __webpack_require__(167);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__BezierPlugin__ = __webpack_require__(162);
-/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__EasePack__ = __webpack_require__(165);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1__TweenMaxBase__ = __webpack_require__(316);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2__CSSPlugin__ = __webpack_require__(162);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__AttrPlugin__ = __webpack_require__(160);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__RoundPropsPlugin__ = __webpack_require__(165);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__DirectionalRotationPlugin__ = __webpack_require__(163);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__TimelineLite__ = __webpack_require__(103);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__TimelineMax__ = __webpack_require__(166);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__BezierPlugin__ = __webpack_require__(161);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_9__EasePack__ = __webpack_require__(164);
 /* unused harmony reexport TweenLite */
 /* unused harmony reexport TimelineLite */
 /* unused harmony reexport TimelineMax */
@@ -45031,7 +43517,7 @@ TweenMax._autoActivated = [__WEBPACK_IMPORTED_MODULE_6__TimelineLite__["a" /* de
 
 
 /***/ }),
-/* 322 */
+/* 316 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -45060,7 +43546,7 @@ TweenMax._autoActivated = [__WEBPACK_IMPORTED_MODULE_6__TimelineLite__["a" /* de
 
 
 
-__WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax", ["core.Animation","core.SimpleTimeline","TweenLite"], function() {
+__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */]._gsDefine("TweenMax", ["core.Animation","core.SimpleTimeline","TweenLite"], function() {
 
 		var _slice = function(a) { //don't use [].slice because that doesn't work in IE8 with a NodeList that's returned by querySelectorAll()
 				var b = [],
@@ -45079,7 +43565,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				delete vars.cycle;
 			},
 			TweenMax = function(target, duration, vars) {
-				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].call(this, target, duration, vars);
+				__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].call(this, target, duration, vars);
 				this._cycle = 0;
 				this._yoyo = (this.vars.yoyo === true || !!this.vars.yoyoEase);
 				this._repeat = this.vars.repeat || 0;
@@ -45090,20 +43576,20 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				this.render = TweenMax.prototype.render; //speed optimization (avoid prototype lookup on this "hot" method)
 			},
 			_tinyNum = 0.0000000001,
-			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]._internals,
+			TweenLiteInternals = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]._internals,
 			_isSelector = TweenLiteInternals.isSelector,
 			_isArray = TweenLiteInternals.isArray,
-			p = TweenMax.prototype = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].to({}, 0.1, {}),
+			p = TweenMax.prototype = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].to({}, 0.1, {}),
 			_blankArray = [];
 
 		TweenMax.version = "1.20.5";
 		p.constructor = TweenMax;
 		p.kill()._gc = false;
-		TweenMax.killTweensOf = TweenMax.killDelayedCallsTo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].killTweensOf;
-		TweenMax.getTweensOf = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].getTweensOf;
-		TweenMax.lagSmoothing = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].lagSmoothing;
-		TweenMax.ticker = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].ticker;
-		TweenMax.render = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].render;
+		TweenMax.killTweensOf = TweenMax.killDelayedCallsTo = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].killTweensOf;
+		TweenMax.getTweensOf = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].getTweensOf;
+		TweenMax.lagSmoothing = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].lagSmoothing;
+		TweenMax.ticker = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].ticker;
+		TweenMax.render = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].render;
 
 		p.invalidate = function() {
 			this._yoyo = (this.vars.yoyo === true || !!this.vars.yoyoEase);
@@ -45111,7 +43597,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 			this._repeatDelay = this.vars.repeatDelay || 0;
 			this._yoyoEase = null;
 			this._uncache(true);
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].prototype.invalidate.call(this);
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].prototype.invalidate.call(this);
 		};
 
 		p.updateTo = function(vars, resetDuration) {
@@ -45141,7 +43627,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 						this._enabled(true, false);
 					}
 					if (this._notifyPluginsOfEnabled && this._firstPT) {
-						__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]._onPluginEvent("_onDisable", this); //in case a plugin like MotionBlur must perform some cleanup tasks
+						__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]._onPluginEvent("_onDisable", this); //in case a plugin like MotionBlur must perform some cleanup tasks
 					}
 					if (this._time / this._duration > 0.998) { //if the tween has finished (or come extremely close to finishing), we just need to rewind it to 0 and then render it again at the end which forces it to re-initialize (parsing the new vars). We allow tweens that are close to finishing (but haven't quite finished) to work this way too because otherwise, the values are so small when determining where to project the starting values that binary math issues creep in and can make the tween appear to render incorrectly when run backwards.
 						var prevTime = this._totalTime;
@@ -45241,9 +43727,9 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 							if (!this._yoyoEase) {
 								if (yoyoEase === true && !this._initted) { //if it's not initted and yoyoEase is true, this._ease won't have been populated yet so we must discern it here.
 									yoyoEase = this.vars.ease;
-									this._yoyoEase = yoyoEase = !yoyoEase ? __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].defaultEase : (yoyoEase instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]) ? yoyoEase : (typeof(yoyoEase) === "function") ? new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */](yoyoEase, this.vars.easeParams) : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */].map[yoyoEase] || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].defaultEase;
+									this._yoyoEase = yoyoEase = !yoyoEase ? __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].defaultEase : (yoyoEase instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]) ? yoyoEase : (typeof(yoyoEase) === "function") ? new __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */](yoyoEase, this.vars.easeParams) : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */].map[yoyoEase] || __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].defaultEase;
 								} else {
-									this._yoyoEase = yoyoEase = (yoyoEase === true) ? this._ease : (yoyoEase instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */]) ? yoyoEase : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* Ease */].map[yoyoEase];
+									this._yoyoEase = yoyoEase = (yoyoEase === true) ? this._ease : (yoyoEase instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */]) ? yoyoEase : __WEBPACK_IMPORTED_MODULE_0__TweenLite__["e" /* Ease */].map[yoyoEase];
 								}
 							}
 							this.ratio = yoyoEase ? 1 - yoyoEase.getRatio((duration - this._time) / duration) : 0;
@@ -45413,7 +43899,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				l, copy, i, p;
 			if (!_isArray(targets)) {
 				if (typeof(targets) === "string") {
-					targets = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].selector(targets) || targets;
+					targets = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].selector(targets) || targets;
 				}
 				if (_isSelector(targets)) {
 					targets = _slice(targets);
@@ -45476,7 +43962,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 		};
 
 		TweenMax.isTweening = function(target) {
-			return (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].getTweensOf(target, true).length > 0);
+			return (__WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].getTweensOf(target, true).length > 0);
 		};
 
 		var _getChildrenOf = function(timeline, includeTimelines) {
@@ -45484,7 +43970,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 					cnt = 0,
 					tween = timeline._first;
 				while (tween) {
-					if (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */]) {
+					if (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */]) {
 						a[cnt++] = tween;
 					} else {
 						if (includeTimelines) {
@@ -45498,7 +43984,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				return a;
 			},
 			getAllTweens = TweenMax.getAllTweens = function(includeTimelines) {
-				return _getChildrenOf(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootTimeline, includeTimelines).concat( _getChildrenOf(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootFramesTimeline, includeTimelines) );
+				return _getChildrenOf(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootTimeline, includeTimelines).concat( _getChildrenOf(__WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootFramesTimeline, includeTimelines) );
 			};
 
 		TweenMax.killAll = function(complete, tweens, delayedCalls, timelines) {
@@ -45514,7 +44000,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				isDC, tween, i;
 			for (i = 0; i < l; i++) {
 				tween = a[i];
-				if (allTrue || (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */]) || ((isDC = (tween.target === tween.vars.onComplete)) && delayedCalls) || (tweens && !isDC)) {
+				if (allTrue || (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */]) || ((isDC = (tween.target === tween.vars.onComplete)) && delayedCalls) || (tweens && !isDC)) {
 					if (complete) {
 						tween.totalTime(tween._reversed ? 0 : tween.totalDuration());
 					} else {
@@ -45531,7 +44017,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 			var tl = TweenLiteInternals.tweenLookup,
 				a, curParent, p, i, l;
 			if (typeof(parent) === "string") {
-				parent = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].selector(parent) || parent;
+				parent = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].selector(parent) || parent;
 			}
 			if (_isSelector(parent)) {
 				parent = _slice(parent);
@@ -45572,7 +44058,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 				isDC, tween;
 			while (--i > -1) {
 				tween = a[i];
-				if (allTrue || (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["k" /* SimpleTimeline */]) || ((isDC = (tween.target === tween.vars.onComplete)) && delayedCalls) || (tweens && !isDC)) {
+				if (allTrue || (tween instanceof __WEBPACK_IMPORTED_MODULE_0__TweenLite__["b" /* SimpleTimeline */]) || ((isDC = (tween.target === tween.vars.onComplete)) && delayedCalls) || (tweens && !isDC)) {
 					tween.paused(pause);
 				}
 			}
@@ -45587,17 +44073,17 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 		};
 
 		TweenMax.globalTimeScale = function(value) {
-			var tl = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootTimeline,
-				t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].ticker.time;
+			var tl = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootTimeline,
+				t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].ticker.time;
 			if (!arguments.length) {
 				return tl._timeScale;
 			}
 			value = value || _tinyNum; //can't allow zero because it'll throw the math off
 			tl._startTime = t - ((t - tl._startTime) * tl._timeScale / value);
-			tl = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootFramesTimeline;
-			t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* default */].ticker.frame;
+			tl = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootFramesTimeline;
+			t = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["c" /* default */].ticker.frame;
 			tl._startTime = t - ((t - tl._startTime) * tl._timeScale / value);
-			tl._timeScale = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */]._rootTimeline._timeScale = value;
+			tl._timeScale = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */]._rootTimeline._timeScale = value;
 			return value;
 		};
 
@@ -45634,7 +44120,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 			if (!arguments.length) {
 				return this._duration; //don't set _dirty = false because there could be repeats that haven't been factored into the _totalDuration yet. Otherwise, if you create a repeated TweenMax and then immediately check its duration(), it would cache the value and the totalDuration would not be correct, thus repeats wouldn't take effect.
 			}
-			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["l" /* Animation */].prototype.duration.call(this, value);
+			return __WEBPACK_IMPORTED_MODULE_0__TweenLite__["d" /* Animation */].prototype.duration.call(this, value);
 		};
 
 		p.totalDuration = function(value) {
@@ -45678,7 +44164,7 @@ __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */]._gsDefine("TweenMax
 
 	}, true);
 
-const TweenMax = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["j" /* _gsScope */].TweenMax;
+const TweenMax = __WEBPACK_IMPORTED_MODULE_0__TweenLite__["a" /* _gsScope */].TweenMax;
 /* unused harmony export TweenMax */
 
 const TweenMaxBase = TweenMax;
@@ -45689,7 +44175,7 @@ const TweenMaxBase = TweenMax;
 
 
 /***/ }),
-/* 323 */
+/* 317 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global) {var __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/*!
@@ -48853,22 +47339,22 @@ const TweenMaxBase = TweenMax;
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
 
 /***/ }),
-/* 324 */
+/* 318 */
 /***/ (function(module, exports) {
 
 module.exports = {"src":["audio.ogg","audio.mp3"],"sprite":{"barkDucks":[0,2403.265306122449],"champ":[4000,9639.183673469388],"gunSound":[15000,504.01360544217687],"laugh":[17000,1368.0045351473923],"loserSound":[20000,3631.0204081632664],"ohYeah":[25000,1071.020408163264],"quacking":[28000,6817.959183673466,true],"quak":[36000,783.6734693877575],"sniff":[38000,1985.306122448982,true],"thud":[41000,548.571428571428]}}
 
 /***/ }),
-/* 325 */
+/* 319 */
 /***/ (function(module, exports) {
 
 module.exports = {"normal":[{"id":1,"title":"Level 1","waves":3,"ducks":2,"pointsPerDuck":100,"speed":5,"bullets":3,"radius":60,"time":13},{"id":2,"title":"Level 2","waves":5,"ducks":3,"pointsPerDuck":100,"speed":6,"bullets":4,"radius":60,"time":10},{"id":3,"title":"Level 3","waves":6,"ducks":3,"pointsPerDuck":100,"speed":7,"bullets":4,"radius":60,"time":10},{"id":4,"title":"Level 4","waves":3,"ducks":10,"pointsPerDuck":100,"speed":7,"bullets":11,"radius":60,"time":18},{"id":5,"title":"Level 5","waves":5,"ducks":2,"pointsPerDuck":100,"speed":8,"bullets":3,"radius":60,"time":13},{"id":6,"title":"Level 6","waves":1,"ducks":15,"pointsPerDuck":100,"speed":8,"bullets":15,"radius":60,"time":25}]}
 
 /***/ }),
-/* 326 */
+/* 320 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46),
+var getNative = __webpack_require__(47),
     root = __webpack_require__(12);
 
 /* Built-in method references that are verified to be native. */
@@ -48878,14 +47364,14 @@ module.exports = DataView;
 
 
 /***/ }),
-/* 327 */
+/* 321 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var hashClear = __webpack_require__(390),
-    hashDelete = __webpack_require__(391),
-    hashGet = __webpack_require__(392),
-    hashHas = __webpack_require__(393),
-    hashSet = __webpack_require__(394);
+var hashClear = __webpack_require__(385),
+    hashDelete = __webpack_require__(386),
+    hashGet = __webpack_require__(387),
+    hashHas = __webpack_require__(388),
+    hashSet = __webpack_require__(389);
 
 /**
  * Creates a hash object.
@@ -48916,10 +47402,10 @@ module.exports = Hash;
 
 
 /***/ }),
-/* 328 */
+/* 322 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getNative = __webpack_require__(46),
+var getNative = __webpack_require__(47),
     root = __webpack_require__(12);
 
 /* Built-in method references that are verified to be native. */
@@ -48929,7 +47415,7 @@ module.exports = Promise;
 
 
 /***/ }),
-/* 329 */
+/* 323 */
 /***/ (function(module, exports) {
 
 /**
@@ -48957,7 +47443,7 @@ module.exports = arrayAggregator;
 
 
 /***/ }),
-/* 330 */
+/* 324 */
 /***/ (function(module, exports) {
 
 /**
@@ -48984,7 +47470,7 @@ module.exports = arrayEachRight;
 
 
 /***/ }),
-/* 331 */
+/* 325 */
 /***/ (function(module, exports) {
 
 /**
@@ -49016,7 +47502,7 @@ module.exports = arrayReduce;
 
 
 /***/ }),
-/* 332 */
+/* 326 */
 /***/ (function(module, exports) {
 
 /**
@@ -49046,12 +47532,12 @@ module.exports = arrayReduceRight;
 
 
 /***/ }),
-/* 333 */
+/* 327 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseClamp = __webpack_require__(76),
+var baseClamp = __webpack_require__(77),
     copyArray = __webpack_require__(25),
-    shuffleSelf = __webpack_require__(89);
+    shuffleSelf = __webpack_require__(90);
 
 /**
  * A specialized version of `_.sampleSize` for arrays.
@@ -49069,11 +47555,11 @@ module.exports = arraySampleSize;
 
 
 /***/ }),
-/* 334 */
+/* 328 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyArray = __webpack_require__(25),
-    shuffleSelf = __webpack_require__(89);
+    shuffleSelf = __webpack_require__(90);
 
 /**
  * A specialized version of `_.shuffle` for arrays.
@@ -49090,10 +47576,10 @@ module.exports = arrayShuffle;
 
 
 /***/ }),
-/* 335 */
+/* 329 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseProperty = __webpack_require__(119);
+var baseProperty = __webpack_require__(117);
 
 /**
  * Gets the size of an ASCII `string`.
@@ -49108,7 +47594,7 @@ module.exports = asciiSize;
 
 
 /***/ }),
-/* 336 */
+/* 330 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseEach = __webpack_require__(36);
@@ -49135,11 +47621,11 @@ module.exports = baseAggregator;
 
 
 /***/ }),
-/* 337 */
+/* 331 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * The base implementation of `_.assignIn` without support for multiple sources
@@ -49158,10 +47644,10 @@ module.exports = baseAssignIn;
 
 
 /***/ }),
-/* 338 */
+/* 332 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseConformsTo = __webpack_require__(339),
+var baseConformsTo = __webpack_require__(333),
     keys = __webpack_require__(13);
 
 /**
@@ -49182,7 +47668,7 @@ module.exports = baseConforms;
 
 
 /***/ }),
-/* 339 */
+/* 333 */
 /***/ (function(module, exports) {
 
 /**
@@ -49215,7 +47701,7 @@ module.exports = baseConformsTo;
 
 
 /***/ }),
-/* 340 */
+/* 334 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseEach = __webpack_require__(36);
@@ -49242,11 +47728,11 @@ module.exports = baseEvery;
 
 
 /***/ }),
-/* 341 */
+/* 335 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toInteger = __webpack_require__(6),
-    toLength = __webpack_require__(578);
+    toLength = __webpack_require__(574);
 
 /**
  * The base implementation of `_.fill` without an iteratee call guard.
@@ -49280,7 +47766,7 @@ module.exports = baseFill;
 
 
 /***/ }),
-/* 342 */
+/* 336 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -49305,7 +47791,7 @@ module.exports = baseHas;
 
 
 /***/ }),
-/* 343 */
+/* 337 */
 /***/ (function(module, exports) {
 
 /**
@@ -49324,7 +47810,7 @@ module.exports = baseHasIn;
 
 
 /***/ }),
-/* 344 */
+/* 338 */
 /***/ (function(module, exports) {
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -49348,7 +47834,7 @@ module.exports = baseInRange;
 
 
 /***/ }),
-/* 345 */
+/* 339 */
 /***/ (function(module, exports) {
 
 /**
@@ -49377,7 +47863,7 @@ module.exports = baseIndexOfWith;
 
 
 /***/ }),
-/* 346 */
+/* 340 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseForOwn = __webpack_require__(44);
@@ -49404,7 +47890,7 @@ module.exports = baseInverter;
 
 
 /***/ }),
-/* 347 */
+/* 341 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
@@ -49428,17 +47914,17 @@ module.exports = baseIsArguments;
 
 
 /***/ }),
-/* 348 */
+/* 342 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Stack = __webpack_require__(73),
-    equalArrays = __webpack_require__(215),
-    equalByTag = __webpack_require__(383),
-    equalObjects = __webpack_require__(384),
+var Stack = __webpack_require__(74),
+    equalArrays = __webpack_require__(214),
+    equalByTag = __webpack_require__(378),
+    equalObjects = __webpack_require__(379),
     getTag = __webpack_require__(56),
-    isArray = __webpack_require__(3),
+    isArray = __webpack_require__(2),
     isBuffer = __webpack_require__(62),
-    isTypedArray = __webpack_require__(91);
+    isTypedArray = __webpack_require__(92);
 
 /** Used to compose bitmasks for value comparisons. */
 var COMPARE_PARTIAL_FLAG = 1;
@@ -49517,7 +48003,7 @@ module.exports = baseIsEqualDeep;
 
 
 /***/ }),
-/* 349 */
+/* 343 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var getTag = __webpack_require__(56),
@@ -49541,11 +48027,11 @@ module.exports = baseIsMap;
 
 
 /***/ }),
-/* 350 */
+/* 344 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Stack = __webpack_require__(73),
-    baseIsEqual = __webpack_require__(184);
+var Stack = __webpack_require__(74),
+    baseIsEqual = __webpack_require__(183);
 
 /** Used to compose bitmasks for value comparisons. */
 var COMPARE_PARTIAL_FLAG = 1,
@@ -49609,13 +48095,13 @@ module.exports = baseIsMatch;
 
 
 /***/ }),
-/* 351 */
+/* 345 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isFunction = __webpack_require__(48),
-    isMasked = __webpack_require__(400),
+var isFunction = __webpack_require__(49),
+    isMasked = __webpack_require__(395),
     isObject = __webpack_require__(9),
-    toSource = __webpack_require__(235);
+    toSource = __webpack_require__(234);
 
 /**
  * Used to match `RegExp`
@@ -49662,7 +48148,7 @@ module.exports = baseIsNative;
 
 
 /***/ }),
-/* 352 */
+/* 346 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var getTag = __webpack_require__(56),
@@ -49686,11 +48172,11 @@ module.exports = baseIsSet;
 
 
 /***/ }),
-/* 353 */
+/* 347 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
-    isLength = __webpack_require__(139),
+    isLength = __webpack_require__(137),
     isObjectLike = __webpack_require__(17);
 
 /** `Object#toString` result references. */
@@ -49752,12 +48238,12 @@ module.exports = baseIsTypedArray;
 
 
 /***/ }),
-/* 354 */
+/* 348 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var isObject = __webpack_require__(9),
-    isPrototype = __webpack_require__(87),
-    nativeKeysIn = __webpack_require__(414);
+    isPrototype = __webpack_require__(88),
+    nativeKeysIn = __webpack_require__(409);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -49791,24 +48277,24 @@ module.exports = baseKeysIn;
 
 
 /***/ }),
-/* 355 */
+/* 349 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var assignMergeValue = __webpack_require__(175),
-    cloneBuffer = __webpack_require__(200),
-    cloneTypedArray = __webpack_require__(201),
+var assignMergeValue = __webpack_require__(174),
+    cloneBuffer = __webpack_require__(199),
+    cloneTypedArray = __webpack_require__(200),
     copyArray = __webpack_require__(25),
-    initCloneObject = __webpack_require__(221),
-    isArguments = __webpack_require__(90),
-    isArray = __webpack_require__(3),
-    isArrayLikeObject = __webpack_require__(14),
+    initCloneObject = __webpack_require__(220),
+    isArguments = __webpack_require__(91),
+    isArray = __webpack_require__(2),
+    isArrayLikeObject = __webpack_require__(15),
     isBuffer = __webpack_require__(62),
-    isFunction = __webpack_require__(48),
+    isFunction = __webpack_require__(49),
     isObject = __webpack_require__(9),
-    isPlainObject = __webpack_require__(140),
-    isTypedArray = __webpack_require__(91),
-    safeGet = __webpack_require__(230),
-    toPlainObject = __webpack_require__(580);
+    isPlainObject = __webpack_require__(138),
+    isTypedArray = __webpack_require__(92),
+    safeGet = __webpack_require__(229),
+    toPlainObject = __webpack_require__(576);
 
 /**
  * A specialized version of `baseMerge` for arrays and objects which performs
@@ -49891,11 +48377,11 @@ module.exports = baseMergeDeep;
 
 
 /***/ }),
-/* 356 */
+/* 350 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var basePickBy = __webpack_require__(192),
-    hasIn = __webpack_require__(138);
+var basePickBy = __webpack_require__(191),
+    hasIn = __webpack_require__(136);
 
 /**
  * The base implementation of `_.pick` without support for individual
@@ -49916,10 +48402,10 @@ module.exports = basePick;
 
 
 /***/ }),
-/* 357 */
+/* 351 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53);
+var baseGet = __webpack_require__(45);
 
 /**
  * A specialized version of `baseProperty` which supports deep paths.
@@ -49938,7 +48424,7 @@ module.exports = basePropertyDeep;
 
 
 /***/ }),
-/* 358 */
+/* 352 */
 /***/ (function(module, exports) {
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -49972,10 +48458,10 @@ module.exports = baseRange;
 
 
 /***/ }),
-/* 359 */
+/* 353 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arraySample = __webpack_require__(174),
+var arraySample = __webpack_require__(173),
     values = __webpack_require__(64);
 
 /**
@@ -49993,11 +48479,11 @@ module.exports = baseSample;
 
 
 /***/ }),
-/* 360 */
+/* 354 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseClamp = __webpack_require__(76),
-    shuffleSelf = __webpack_require__(89),
+var baseClamp = __webpack_require__(77),
+    shuffleSelf = __webpack_require__(90),
     values = __webpack_require__(64);
 
 /**
@@ -50017,11 +48503,11 @@ module.exports = baseSampleSize;
 
 
 /***/ }),
-/* 361 */
+/* 355 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var constant = __webpack_require__(136),
-    defineProperty = __webpack_require__(214),
+var constant = __webpack_require__(134),
+    defineProperty = __webpack_require__(213),
     identity = __webpack_require__(33);
 
 /**
@@ -50045,10 +48531,10 @@ module.exports = baseSetToString;
 
 
 /***/ }),
-/* 362 */
+/* 356 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var shuffleSelf = __webpack_require__(89),
+var shuffleSelf = __webpack_require__(90),
     values = __webpack_require__(64);
 
 /**
@@ -50066,7 +48552,7 @@ module.exports = baseShuffle;
 
 
 /***/ }),
-/* 363 */
+/* 357 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseEach = __webpack_require__(36);
@@ -50094,7 +48580,7 @@ module.exports = baseSome;
 
 
 /***/ }),
-/* 364 */
+/* 358 */
 /***/ (function(module, exports) {
 
 /**
@@ -50121,7 +48607,7 @@ module.exports = baseSortBy;
 
 
 /***/ }),
-/* 365 */
+/* 359 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7);
@@ -50145,12 +48631,12 @@ module.exports = baseToPairs;
 
 
 /***/ }),
-/* 366 */
+/* 360 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49),
+var Symbol = __webpack_require__(50),
     arrayMap = __webpack_require__(7),
-    isArray = __webpack_require__(3),
+    isArray = __webpack_require__(2),
     isSymbol = __webpack_require__(41);
 
 /** Used as references for various `Number` constants. */
@@ -50188,7 +48674,32 @@ module.exports = baseToString;
 
 
 /***/ }),
-/* 367 */
+/* 361 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var trimmedEndIndex = __webpack_require__(424);
+
+/** Used to match leading whitespace. */
+var reTrimStart = /^\s+/;
+
+/**
+ * The base implementation of `_.trim`.
+ *
+ * @private
+ * @param {string} string The string to trim.
+ * @returns {string} Returns the trimmed string.
+ */
+function baseTrim(string) {
+  return string
+    ? string.slice(0, trimmedEndIndex(string) + 1).replace(reTrimStart, '')
+    : string;
+}
+
+module.exports = baseTrim;
+
+
+/***/ }),
+/* 362 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1);
@@ -50208,7 +48719,7 @@ module.exports = castRest;
 
 
 /***/ }),
-/* 368 */
+/* 363 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20);
@@ -50232,10 +48743,10 @@ module.exports = castSlice;
 
 
 /***/ }),
-/* 369 */
+/* 364 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var cloneArrayBuffer = __webpack_require__(127);
+var cloneArrayBuffer = __webpack_require__(125);
 
 /**
  * Creates a clone of `dataView`.
@@ -50254,7 +48765,7 @@ module.exports = cloneDataView;
 
 
 /***/ }),
-/* 370 */
+/* 365 */
 /***/ (function(module, exports) {
 
 /** Used to match `RegExp` flags from their coerced string values. */
@@ -50277,10 +48788,10 @@ module.exports = cloneRegExp;
 
 
 /***/ }),
-/* 371 */
+/* 366 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49);
+var Symbol = __webpack_require__(50);
 
 /** Used to convert symbols to primitives and strings. */
 var symbolProto = Symbol ? Symbol.prototype : undefined,
@@ -50301,10 +48812,10 @@ module.exports = cloneSymbol;
 
 
 /***/ }),
-/* 372 */
+/* 367 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var compareAscending = __webpack_require__(202);
+var compareAscending = __webpack_require__(201);
 
 /**
  * Used by `_.orderBy` to compare multiple properties of a value to another
@@ -50351,11 +48862,11 @@ module.exports = compareMultiple;
 
 
 /***/ }),
-/* 373 */
+/* 368 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
-    getSymbols = __webpack_require__(131);
+    getSymbols = __webpack_require__(129);
 
 /**
  * Copies own symbols of `source` to `object`.
@@ -50373,11 +48884,11 @@ module.exports = copySymbols;
 
 
 /***/ }),
-/* 374 */
+/* 369 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
-    getSymbolsIn = __webpack_require__(219);
+    getSymbolsIn = __webpack_require__(218);
 
 /**
  * Copies own and inherited symbols of `source` to `object`.
@@ -50395,7 +48906,7 @@ module.exports = copySymbolsIn;
 
 
 /***/ }),
-/* 375 */
+/* 370 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var root = __webpack_require__(12);
@@ -50407,7 +48918,7 @@ module.exports = coreJsData;
 
 
 /***/ }),
-/* 376 */
+/* 371 */
 /***/ (function(module, exports) {
 
 /**
@@ -50434,10 +48945,10 @@ module.exports = countHolders;
 
 
 /***/ }),
-/* 377 */
+/* 372 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createCtor = __webpack_require__(84),
+var createCtor = __webpack_require__(85),
     root = __webpack_require__(12);
 
 /** Used to compose bitmasks for function metadata. */
@@ -50468,15 +48979,15 @@ module.exports = createBind;
 
 
 /***/ }),
-/* 378 */
+/* 373 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
-    createCtor = __webpack_require__(84),
-    createHybrid = __webpack_require__(209),
-    createRecurry = __webpack_require__(212),
+    createCtor = __webpack_require__(85),
+    createHybrid = __webpack_require__(208),
+    createRecurry = __webpack_require__(211),
     getHolder = __webpack_require__(55),
-    replaceHolders = __webpack_require__(47),
+    replaceHolders = __webpack_require__(48),
     root = __webpack_require__(12);
 
 /**
@@ -50520,11 +49031,11 @@ module.exports = createCurry;
 
 
 /***/ }),
-/* 379 */
+/* 374 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
-    createCtor = __webpack_require__(84),
+    createCtor = __webpack_require__(85),
     root = __webpack_require__(12);
 
 /** Used to compose bitmasks for function metadata. */
@@ -50569,12 +49080,12 @@ module.exports = createPartial;
 
 
 /***/ }),
-/* 380 */
+/* 375 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Set = __webpack_require__(169),
-    noop = __webpack_require__(142),
-    setToArray = __webpack_require__(134);
+var Set = __webpack_require__(168),
+    noop = __webpack_require__(140),
+    setToArray = __webpack_require__(132);
 
 /** Used as references for various `Number` constants. */
 var INFINITY = 1 / 0;
@@ -50594,10 +49105,10 @@ module.exports = createSet;
 
 
 /***/ }),
-/* 381 */
+/* 376 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseMerge = __webpack_require__(118),
+var baseMerge = __webpack_require__(116),
     isObject = __webpack_require__(9);
 
 /**
@@ -50628,10 +49139,10 @@ module.exports = customDefaultsMerge;
 
 
 /***/ }),
-/* 382 */
+/* 377 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isPlainObject = __webpack_require__(140);
+var isPlainObject = __webpack_require__(138);
 
 /**
  * Used by `_.omit` to customize its `_.cloneDeep` use to only clone plain
@@ -50650,15 +49161,15 @@ module.exports = customOmitClone;
 
 
 /***/ }),
-/* 383 */
+/* 378 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49),
-    Uint8Array = __webpack_require__(170),
+var Symbol = __webpack_require__(50),
+    Uint8Array = __webpack_require__(169),
     eq = __webpack_require__(32),
-    equalArrays = __webpack_require__(215),
-    mapToArray = __webpack_require__(224),
-    setToArray = __webpack_require__(134);
+    equalArrays = __webpack_require__(214),
+    mapToArray = __webpack_require__(223),
+    setToArray = __webpack_require__(132);
 
 /** Used to compose bitmasks for value comparisons. */
 var COMPARE_PARTIAL_FLAG = 1,
@@ -50768,10 +49279,10 @@ module.exports = equalByTag;
 
 
 /***/ }),
-/* 384 */
+/* 379 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getAllKeys = __webpack_require__(217);
+var getAllKeys = __webpack_require__(216);
 
 /** Used to compose bitmasks for value comparisons. */
 var COMPARE_PARTIAL_FLAG = 1;
@@ -50812,10 +49323,11 @@ function equalObjects(object, other, bitmask, customizer, equalFunc, stack) {
       return false;
     }
   }
-  // Assume cyclic values are equal.
-  var stacked = stack.get(object);
-  if (stacked && stack.get(other)) {
-    return stacked == other;
+  // Check that cyclic values are equal.
+  var objStacked = stack.get(object);
+  var othStacked = stack.get(other);
+  if (objStacked && othStacked) {
+    return objStacked == other && othStacked == object;
   }
   var result = true;
   stack.set(object, other);
@@ -50863,10 +49375,10 @@ module.exports = equalObjects;
 
 
 /***/ }),
-/* 385 */
+/* 380 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var isStrictComparable = __webpack_require__(223),
+var isStrictComparable = __webpack_require__(222),
     keys = __webpack_require__(13);
 
 /**
@@ -50893,10 +49405,10 @@ module.exports = getMatchData;
 
 
 /***/ }),
-/* 386 */
+/* 381 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49);
+var Symbol = __webpack_require__(50);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -50945,7 +49457,7 @@ module.exports = getRawTag;
 
 
 /***/ }),
-/* 387 */
+/* 382 */
 /***/ (function(module, exports) {
 
 /**
@@ -50964,7 +49476,7 @@ module.exports = getValue;
 
 
 /***/ }),
-/* 388 */
+/* 383 */
 /***/ (function(module, exports) {
 
 /** Used to match wrap detail comments. */
@@ -50987,7 +49499,7 @@ module.exports = getWrapDetails;
 
 
 /***/ }),
-/* 389 */
+/* 384 */
 /***/ (function(module, exports) {
 
 /** Used to compose unicode character classes. */
@@ -51019,10 +49531,10 @@ module.exports = hasUnicode;
 
 
 /***/ }),
-/* 390 */
+/* 385 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var nativeCreate = __webpack_require__(88);
+var nativeCreate = __webpack_require__(89);
 
 /**
  * Removes all key-value entries from the hash.
@@ -51040,7 +49552,7 @@ module.exports = hashClear;
 
 
 /***/ }),
-/* 391 */
+/* 386 */
 /***/ (function(module, exports) {
 
 /**
@@ -51063,10 +49575,10 @@ module.exports = hashDelete;
 
 
 /***/ }),
-/* 392 */
+/* 387 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var nativeCreate = __webpack_require__(88);
+var nativeCreate = __webpack_require__(89);
 
 /** Used to stand-in for `undefined` hash values. */
 var HASH_UNDEFINED = '__lodash_hash_undefined__';
@@ -51099,10 +49611,10 @@ module.exports = hashGet;
 
 
 /***/ }),
-/* 393 */
+/* 388 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var nativeCreate = __webpack_require__(88);
+var nativeCreate = __webpack_require__(89);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -51128,10 +49640,10 @@ module.exports = hashHas;
 
 
 /***/ }),
-/* 394 */
+/* 389 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var nativeCreate = __webpack_require__(88);
+var nativeCreate = __webpack_require__(89);
 
 /** Used to stand-in for `undefined` hash values. */
 var HASH_UNDEFINED = '__lodash_hash_undefined__';
@@ -51157,7 +49669,7 @@ module.exports = hashSet;
 
 
 /***/ }),
-/* 395 */
+/* 390 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -51189,14 +49701,14 @@ module.exports = initCloneArray;
 
 
 /***/ }),
-/* 396 */
+/* 391 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var cloneArrayBuffer = __webpack_require__(127),
-    cloneDataView = __webpack_require__(369),
-    cloneRegExp = __webpack_require__(370),
-    cloneSymbol = __webpack_require__(371),
-    cloneTypedArray = __webpack_require__(201);
+var cloneArrayBuffer = __webpack_require__(125),
+    cloneDataView = __webpack_require__(364),
+    cloneRegExp = __webpack_require__(365),
+    cloneSymbol = __webpack_require__(366),
+    cloneTypedArray = __webpack_require__(200);
 
 /** `Object#toString` result references. */
 var boolTag = '[object Boolean]',
@@ -51272,7 +49784,7 @@ module.exports = initCloneByTag;
 
 
 /***/ }),
-/* 397 */
+/* 392 */
 /***/ (function(module, exports) {
 
 /** Used to match wrap detail comments. */
@@ -51301,12 +49813,12 @@ module.exports = insertWrapDetails;
 
 
 /***/ }),
-/* 398 */
+/* 393 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Symbol = __webpack_require__(49),
-    isArguments = __webpack_require__(90),
-    isArray = __webpack_require__(3);
+var Symbol = __webpack_require__(50),
+    isArguments = __webpack_require__(91),
+    isArray = __webpack_require__(2);
 
 /** Built-in value references. */
 var spreadableSymbol = Symbol ? Symbol.isConcatSpreadable : undefined;
@@ -51327,7 +49839,7 @@ module.exports = isFlattenable;
 
 
 /***/ }),
-/* 399 */
+/* 394 */
 /***/ (function(module, exports) {
 
 /**
@@ -51348,10 +49860,10 @@ module.exports = isKeyable;
 
 
 /***/ }),
-/* 400 */
+/* 395 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var coreJsData = __webpack_require__(375);
+var coreJsData = __webpack_require__(370);
 
 /** Used to detect methods masquerading as native. */
 var maskSrcKey = (function() {
@@ -51374,7 +49886,7 @@ module.exports = isMasked;
 
 
 /***/ }),
-/* 401 */
+/* 396 */
 /***/ (function(module, exports) {
 
 /**
@@ -51393,10 +49905,10 @@ module.exports = listCacheClear;
 
 
 /***/ }),
-/* 402 */
+/* 397 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var assocIndexOf = __webpack_require__(75);
+var assocIndexOf = __webpack_require__(76);
 
 /** Used for built-in method references. */
 var arrayProto = Array.prototype;
@@ -51434,10 +49946,10 @@ module.exports = listCacheDelete;
 
 
 /***/ }),
-/* 403 */
+/* 398 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var assocIndexOf = __webpack_require__(75);
+var assocIndexOf = __webpack_require__(76);
 
 /**
  * Gets the list cache value for `key`.
@@ -51459,10 +49971,10 @@ module.exports = listCacheGet;
 
 
 /***/ }),
-/* 404 */
+/* 399 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var assocIndexOf = __webpack_require__(75);
+var assocIndexOf = __webpack_require__(76);
 
 /**
  * Checks if a list cache value for `key` exists.
@@ -51481,10 +49993,10 @@ module.exports = listCacheHas;
 
 
 /***/ }),
-/* 405 */
+/* 400 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var assocIndexOf = __webpack_require__(75);
+var assocIndexOf = __webpack_require__(76);
 
 /**
  * Sets the list cache `key` to `value`.
@@ -51513,12 +50025,12 @@ module.exports = listCacheSet;
 
 
 /***/ }),
-/* 406 */
+/* 401 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var Hash = __webpack_require__(327),
-    ListCache = __webpack_require__(71),
-    Map = __webpack_require__(109);
+var Hash = __webpack_require__(321),
+    ListCache = __webpack_require__(72),
+    Map = __webpack_require__(107);
 
 /**
  * Removes all key-value entries from the map.
@@ -51540,10 +50052,10 @@ module.exports = mapCacheClear;
 
 
 /***/ }),
-/* 407 */
+/* 402 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getMapData = __webpack_require__(85);
+var getMapData = __webpack_require__(86);
 
 /**
  * Removes `key` and its value from the map.
@@ -51564,10 +50076,10 @@ module.exports = mapCacheDelete;
 
 
 /***/ }),
-/* 408 */
+/* 403 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getMapData = __webpack_require__(85);
+var getMapData = __webpack_require__(86);
 
 /**
  * Gets the map value for `key`.
@@ -51586,10 +50098,10 @@ module.exports = mapCacheGet;
 
 
 /***/ }),
-/* 409 */
+/* 404 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getMapData = __webpack_require__(85);
+var getMapData = __webpack_require__(86);
 
 /**
  * Checks if a map value for `key` exists.
@@ -51608,10 +50120,10 @@ module.exports = mapCacheHas;
 
 
 /***/ }),
-/* 410 */
+/* 405 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var getMapData = __webpack_require__(85);
+var getMapData = __webpack_require__(86);
 
 /**
  * Sets the map `key` to `value`.
@@ -51636,10 +50148,10 @@ module.exports = mapCacheSet;
 
 
 /***/ }),
-/* 411 */
+/* 406 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var memoize = __webpack_require__(250);
+var memoize = __webpack_require__(249);
 
 /** Used as the maximum memoize cache size. */
 var MAX_MEMOIZE_SIZE = 500;
@@ -51668,12 +50180,12 @@ module.exports = memoizeCapped;
 
 
 /***/ }),
-/* 412 */
+/* 407 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var composeArgs = __webpack_require__(203),
-    composeArgsRight = __webpack_require__(204),
-    replaceHolders = __webpack_require__(47);
+var composeArgs = __webpack_require__(202),
+    composeArgsRight = __webpack_require__(203),
+    replaceHolders = __webpack_require__(48);
 
 /** Used as the internal argument placeholder. */
 var PLACEHOLDER = '__lodash_placeholder__';
@@ -51764,10 +50276,10 @@ module.exports = mergeData;
 
 
 /***/ }),
-/* 413 */
+/* 408 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var overArg = __webpack_require__(227);
+var overArg = __webpack_require__(226);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
 var nativeKeys = overArg(Object.keys, Object);
@@ -51776,7 +50288,7 @@ module.exports = nativeKeys;
 
 
 /***/ }),
-/* 414 */
+/* 409 */
 /***/ (function(module, exports) {
 
 /**
@@ -51802,7 +50314,7 @@ module.exports = nativeKeysIn;
 
 
 /***/ }),
-/* 415 */
+/* 410 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -51830,7 +50342,7 @@ module.exports = objectToString;
 
 
 /***/ }),
-/* 416 */
+/* 411 */
 /***/ (function(module, exports) {
 
 /** Used to lookup unminified function names. */
@@ -51840,7 +50352,7 @@ module.exports = realNames;
 
 
 /***/ }),
-/* 417 */
+/* 412 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyArray = __webpack_require__(25),
@@ -51875,7 +50387,7 @@ module.exports = reorder;
 
 
 /***/ }),
-/* 418 */
+/* 413 */
 /***/ (function(module, exports) {
 
 /** Used to stand-in for `undefined` hash values. */
@@ -51900,7 +50412,7 @@ module.exports = setCacheAdd;
 
 
 /***/ }),
-/* 419 */
+/* 414 */
 /***/ (function(module, exports) {
 
 /**
@@ -51920,7 +50432,7 @@ module.exports = setCacheHas;
 
 
 /***/ }),
-/* 420 */
+/* 415 */
 /***/ (function(module, exports) {
 
 /**
@@ -51944,10 +50456,10 @@ module.exports = setToPairs;
 
 
 /***/ }),
-/* 421 */
+/* 416 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ListCache = __webpack_require__(71);
+var ListCache = __webpack_require__(72);
 
 /**
  * Removes all key-value entries from the stack.
@@ -51965,7 +50477,7 @@ module.exports = stackClear;
 
 
 /***/ }),
-/* 422 */
+/* 417 */
 /***/ (function(module, exports) {
 
 /**
@@ -51989,7 +50501,7 @@ module.exports = stackDelete;
 
 
 /***/ }),
-/* 423 */
+/* 418 */
 /***/ (function(module, exports) {
 
 /**
@@ -52009,7 +50521,7 @@ module.exports = stackGet;
 
 
 /***/ }),
-/* 424 */
+/* 419 */
 /***/ (function(module, exports) {
 
 /**
@@ -52029,12 +50541,12 @@ module.exports = stackHas;
 
 
 /***/ }),
-/* 425 */
+/* 420 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ListCache = __webpack_require__(71),
-    Map = __webpack_require__(109),
-    MapCache = __webpack_require__(110);
+var ListCache = __webpack_require__(72),
+    Map = __webpack_require__(107),
+    MapCache = __webpack_require__(108);
 
 /** Used as the size to enable large array optimizations. */
 var LARGE_ARRAY_SIZE = 200;
@@ -52069,7 +50581,7 @@ module.exports = stackSet;
 
 
 /***/ }),
-/* 426 */
+/* 421 */
 /***/ (function(module, exports) {
 
 /**
@@ -52098,7 +50610,7 @@ module.exports = strictIndexOf;
 
 
 /***/ }),
-/* 427 */
+/* 422 */
 /***/ (function(module, exports) {
 
 /**
@@ -52125,12 +50637,12 @@ module.exports = strictLastIndexOf;
 
 
 /***/ }),
-/* 428 */
+/* 423 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var asciiSize = __webpack_require__(335),
-    hasUnicode = __webpack_require__(389),
-    unicodeSize = __webpack_require__(429);
+var asciiSize = __webpack_require__(329),
+    hasUnicode = __webpack_require__(384),
+    unicodeSize = __webpack_require__(425);
 
 /**
  * Gets the number of symbols in `string`.
@@ -52149,7 +50661,32 @@ module.exports = stringSize;
 
 
 /***/ }),
-/* 429 */
+/* 424 */
+/***/ (function(module, exports) {
+
+/** Used to match a single whitespace character. */
+var reWhitespace = /\s/;
+
+/**
+ * Used by `_.trim` and `_.trimEnd` to get the index of the last non-whitespace
+ * character of `string`.
+ *
+ * @private
+ * @param {string} string The string to inspect.
+ * @returns {number} Returns the index of the last non-whitespace character.
+ */
+function trimmedEndIndex(string) {
+  var index = string.length;
+
+  while (index-- && reWhitespace.test(string.charAt(index))) {}
+  return index;
+}
+
+module.exports = trimmedEndIndex;
+
+
+/***/ }),
+/* 425 */
 /***/ (function(module, exports) {
 
 /** Used to compose unicode character classes. */
@@ -52199,11 +50736,11 @@ module.exports = unicodeSize;
 
 
 /***/ }),
-/* 430 */
+/* 426 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEach = __webpack_require__(50),
-    arrayIncludes = __webpack_require__(74);
+var arrayEach = __webpack_require__(51),
+    arrayIncludes = __webpack_require__(75);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_BIND_FLAG = 1,
@@ -52251,11 +50788,11 @@ module.exports = updateWrapDetails;
 
 
 /***/ }),
-/* 431 */
+/* 427 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var LazyWrapper = __webpack_require__(107),
-    LodashWrapper = __webpack_require__(108),
+var LazyWrapper = __webpack_require__(105),
+    LodashWrapper = __webpack_require__(106),
     copyArray = __webpack_require__(25);
 
 /**
@@ -52280,7 +50817,7 @@ module.exports = wrapperClone;
 
 
 /***/ }),
-/* 432 */
+/* 428 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toInteger = __webpack_require__(6);
@@ -52328,87 +50865,87 @@ module.exports = after;
 
 
 /***/ }),
-/* 433 */
+/* 429 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'chunk': __webpack_require__(440),
-  'compact': __webpack_require__(442),
-  'concat': __webpack_require__(443),
-  'difference': __webpack_require__(455),
-  'differenceBy': __webpack_require__(456),
-  'differenceWith': __webpack_require__(457),
-  'drop': __webpack_require__(458),
-  'dropRight': __webpack_require__(459),
-  'dropRightWhile': __webpack_require__(460),
-  'dropWhile': __webpack_require__(461),
-  'fill': __webpack_require__(469),
-  'findIndex': __webpack_require__(243),
-  'findLastIndex': __webpack_require__(244),
-  'first': __webpack_require__(475),
-  'flatten': __webpack_require__(245),
-  'flattenDeep': __webpack_require__(479),
-  'flattenDepth': __webpack_require__(480),
-  'fromPairs': __webpack_require__(488),
-  'head': __webpack_require__(248),
-  'indexOf': __webpack_require__(496),
-  'initial': __webpack_require__(497),
-  'intersection': __webpack_require__(498),
-  'intersectionBy': __webpack_require__(499),
-  'intersectionWith': __webpack_require__(500),
-  'join': __webpack_require__(509),
+  'chunk': __webpack_require__(436),
+  'compact': __webpack_require__(438),
+  'concat': __webpack_require__(439),
+  'difference': __webpack_require__(451),
+  'differenceBy': __webpack_require__(452),
+  'differenceWith': __webpack_require__(453),
+  'drop': __webpack_require__(454),
+  'dropRight': __webpack_require__(455),
+  'dropRightWhile': __webpack_require__(456),
+  'dropWhile': __webpack_require__(457),
+  'fill': __webpack_require__(465),
+  'findIndex': __webpack_require__(242),
+  'findLastIndex': __webpack_require__(243),
+  'first': __webpack_require__(471),
+  'flatten': __webpack_require__(244),
+  'flattenDeep': __webpack_require__(475),
+  'flattenDepth': __webpack_require__(476),
+  'fromPairs': __webpack_require__(484),
+  'head': __webpack_require__(247),
+  'indexOf': __webpack_require__(492),
+  'initial': __webpack_require__(493),
+  'intersection': __webpack_require__(494),
+  'intersectionBy': __webpack_require__(495),
+  'intersectionWith': __webpack_require__(496),
+  'join': __webpack_require__(505),
   'last': __webpack_require__(23),
-  'lastIndexOf': __webpack_require__(511),
-  'nth': __webpack_require__(521),
-  'pull': __webpack_require__(535),
-  'pullAll': __webpack_require__(256),
-  'pullAllBy': __webpack_require__(536),
-  'pullAllWith': __webpack_require__(537),
-  'pullAt': __webpack_require__(538),
-  'remove': __webpack_require__(546),
-  'reverse': __webpack_require__(549),
-  'slice': __webpack_require__(556),
-  'sortedIndex': __webpack_require__(559),
-  'sortedIndexBy': __webpack_require__(560),
-  'sortedIndexOf': __webpack_require__(561),
-  'sortedLastIndex': __webpack_require__(562),
-  'sortedLastIndexBy': __webpack_require__(563),
-  'sortedLastIndexOf': __webpack_require__(564),
-  'sortedUniq': __webpack_require__(565),
-  'sortedUniqBy': __webpack_require__(566),
-  'tail': __webpack_require__(571),
-  'take': __webpack_require__(572),
-  'takeRight': __webpack_require__(573),
-  'takeRightWhile': __webpack_require__(574),
-  'takeWhile': __webpack_require__(575),
-  'union': __webpack_require__(583),
-  'unionBy': __webpack_require__(584),
-  'unionWith': __webpack_require__(585),
-  'uniq': __webpack_require__(586),
-  'uniqBy': __webpack_require__(587),
-  'uniqWith': __webpack_require__(588),
-  'unzip': __webpack_require__(146),
-  'unzipWith': __webpack_require__(260),
-  'without': __webpack_require__(594),
-  'xor': __webpack_require__(597),
-  'xorBy': __webpack_require__(598),
-  'xorWith': __webpack_require__(599),
-  'zip': __webpack_require__(600),
-  'zipObject': __webpack_require__(601),
-  'zipObjectDeep': __webpack_require__(602),
-  'zipWith': __webpack_require__(603)
+  'lastIndexOf': __webpack_require__(507),
+  'nth': __webpack_require__(517),
+  'pull': __webpack_require__(531),
+  'pullAll': __webpack_require__(255),
+  'pullAllBy': __webpack_require__(532),
+  'pullAllWith': __webpack_require__(533),
+  'pullAt': __webpack_require__(534),
+  'remove': __webpack_require__(542),
+  'reverse': __webpack_require__(545),
+  'slice': __webpack_require__(552),
+  'sortedIndex': __webpack_require__(555),
+  'sortedIndexBy': __webpack_require__(556),
+  'sortedIndexOf': __webpack_require__(557),
+  'sortedLastIndex': __webpack_require__(558),
+  'sortedLastIndexBy': __webpack_require__(559),
+  'sortedLastIndexOf': __webpack_require__(560),
+  'sortedUniq': __webpack_require__(561),
+  'sortedUniqBy': __webpack_require__(562),
+  'tail': __webpack_require__(567),
+  'take': __webpack_require__(568),
+  'takeRight': __webpack_require__(569),
+  'takeRightWhile': __webpack_require__(570),
+  'takeWhile': __webpack_require__(571),
+  'union': __webpack_require__(579),
+  'unionBy': __webpack_require__(580),
+  'unionWith': __webpack_require__(581),
+  'uniq': __webpack_require__(582),
+  'uniqBy': __webpack_require__(583),
+  'uniqWith': __webpack_require__(584),
+  'unzip': __webpack_require__(144),
+  'unzipWith': __webpack_require__(259),
+  'without': __webpack_require__(590),
+  'xor': __webpack_require__(593),
+  'xorBy': __webpack_require__(594),
+  'xorWith': __webpack_require__(595),
+  'zip': __webpack_require__(596),
+  'zipObject': __webpack_require__(597),
+  'zipObjectDeep': __webpack_require__(598),
+  'zipWith': __webpack_require__(599)
 };
 
 
 /***/ }),
-/* 434 */
+/* 430 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var assignValue = __webpack_require__(58),
     copyObject = __webpack_require__(26),
     createAssigner = __webpack_require__(54),
     isArrayLike = __webpack_require__(22),
-    isPrototype = __webpack_require__(87),
+    isPrototype = __webpack_require__(88),
     keys = __webpack_require__(13);
 
 /** Used for built-in method references. */
@@ -52465,7 +51002,7 @@ module.exports = assign;
 
 
 /***/ }),
-/* 435 */
+/* 431 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
@@ -52508,10 +51045,10 @@ module.exports = assignWith;
 
 
 /***/ }),
-/* 436 */
+/* 432 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseAt = __webpack_require__(177),
+var baseAt = __webpack_require__(176),
     flatRest = __webpack_require__(39);
 
 /**
@@ -52537,12 +51074,12 @@ module.exports = at;
 
 
 /***/ }),
-/* 437 */
+/* 433 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
     baseRest = __webpack_require__(1),
-    isError = __webpack_require__(505);
+    isError = __webpack_require__(501);
 
 /**
  * Attempts to invoke `func`, returning either the result or the caught error
@@ -52578,12 +51115,12 @@ module.exports = attempt;
 
 
 /***/ }),
-/* 438 */
+/* 434 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEach = __webpack_require__(50),
+var arrayEach = __webpack_require__(51),
     baseAssignValue = __webpack_require__(29),
-    bind = __webpack_require__(240),
+    bind = __webpack_require__(239),
     flatRest = __webpack_require__(39),
     toKey = __webpack_require__(27);
 
@@ -52625,13 +51162,13 @@ module.exports = bindAll;
 
 
 /***/ }),
-/* 439 */
+/* 435 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
     createWrap = __webpack_require__(31),
     getHolder = __webpack_require__(55),
-    replaceHolders = __webpack_require__(47);
+    replaceHolders = __webpack_require__(48);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_BIND_FLAG = 1,
@@ -52699,7 +51236,7 @@ module.exports = bindKey;
 
 
 /***/ }),
-/* 440 */
+/* 436 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -52755,10 +51292,10 @@ module.exports = chunk;
 
 
 /***/ }),
-/* 441 */
+/* 437 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseClamp = __webpack_require__(76),
+var baseClamp = __webpack_require__(77),
     toNumber = __webpack_require__(63);
 
 /**
@@ -52800,7 +51337,7 @@ module.exports = clamp;
 
 
 /***/ }),
-/* 442 */
+/* 438 */
 /***/ (function(module, exports) {
 
 /**
@@ -52837,13 +51374,13 @@ module.exports = compact;
 
 
 /***/ }),
-/* 443 */
+/* 439 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayPush = __webpack_require__(51),
+var arrayPush = __webpack_require__(52),
     baseFlatten = __webpack_require__(11),
     copyArray = __webpack_require__(25),
-    isArray = __webpack_require__(3);
+    isArray = __webpack_require__(2);
 
 /**
  * Creates a new array concatenating `array` with any additional arrays
@@ -52886,7 +51423,7 @@ module.exports = concat;
 
 
 /***/ }),
-/* 444 */
+/* 440 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
@@ -52952,11 +51489,11 @@ module.exports = cond;
 
 
 /***/ }),
-/* 445 */
+/* 441 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseClone = __webpack_require__(59),
-    baseConforms = __webpack_require__(338);
+    baseConforms = __webpack_require__(332);
 
 /** Used to compose bitmasks for cloning. */
 var CLONE_DEEP_FLAG = 1;
@@ -52993,11 +51530,11 @@ module.exports = conforms;
 
 
 /***/ }),
-/* 446 */
+/* 442 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
-    createAggregator = __webpack_require__(83);
+    createAggregator = __webpack_require__(84);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -53039,11 +51576,11 @@ module.exports = countBy;
 
 
 /***/ }),
-/* 447 */
+/* 443 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseAssign = __webpack_require__(176),
-    baseCreate = __webpack_require__(52);
+var baseAssign = __webpack_require__(175),
+    baseCreate = __webpack_require__(53);
 
 /**
  * Creates an object that inherits from the `prototype` object. If a
@@ -53088,7 +51625,7 @@ module.exports = create;
 
 
 /***/ }),
-/* 448 */
+/* 444 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var createWrap = __webpack_require__(31);
@@ -53151,7 +51688,7 @@ module.exports = curry;
 
 
 /***/ }),
-/* 449 */
+/* 445 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var createWrap = __webpack_require__(31);
@@ -53211,7 +51748,7 @@ module.exports = curryRight;
 
 
 /***/ }),
-/* 450 */
+/* 446 */
 /***/ (function(module, exports) {
 
 /**
@@ -53242,13 +51779,13 @@ module.exports = defaultTo;
 
 
 /***/ }),
-/* 451 */
+/* 447 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
     eq = __webpack_require__(32),
     isIterateeCall = __webpack_require__(21),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -53312,13 +51849,13 @@ module.exports = defaults;
 
 
 /***/ }),
-/* 452 */
+/* 448 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
     baseRest = __webpack_require__(1),
-    customDefaultsMerge = __webpack_require__(381),
-    mergeWith = __webpack_require__(251);
+    customDefaultsMerge = __webpack_require__(376),
+    mergeWith = __webpack_require__(250);
 
 /**
  * This method is like `_.defaults` except that it recursively assigns
@@ -53348,10 +51885,10 @@ module.exports = defaultsDeep;
 
 
 /***/ }),
-/* 453 */
+/* 449 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseDelay = __webpack_require__(178),
+var baseDelay = __webpack_require__(177),
     baseRest = __webpack_require__(1);
 
 /**
@@ -53380,10 +51917,10 @@ module.exports = defer;
 
 
 /***/ }),
-/* 454 */
+/* 450 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseDelay = __webpack_require__(178),
+var baseDelay = __webpack_require__(177),
     baseRest = __webpack_require__(1),
     toNumber = __webpack_require__(63);
 
@@ -53414,13 +51951,13 @@ module.exports = delay;
 
 
 /***/ }),
-/* 455 */
+/* 451 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseDifference = __webpack_require__(60),
     baseFlatten = __webpack_require__(11),
     baseRest = __webpack_require__(1),
-    isArrayLikeObject = __webpack_require__(14);
+    isArrayLikeObject = __webpack_require__(15);
 
 /**
  * Creates an array of `array` values not included in the other given arrays
@@ -53453,14 +51990,14 @@ module.exports = difference;
 
 
 /***/ }),
-/* 456 */
+/* 452 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseDifference = __webpack_require__(60),
     baseFlatten = __webpack_require__(11),
     baseIteratee = __webpack_require__(0),
     baseRest = __webpack_require__(1),
-    isArrayLikeObject = __webpack_require__(14),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -53503,13 +52040,13 @@ module.exports = differenceBy;
 
 
 /***/ }),
-/* 457 */
+/* 453 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseDifference = __webpack_require__(60),
     baseFlatten = __webpack_require__(11),
     baseRest = __webpack_require__(1),
-    isArrayLikeObject = __webpack_require__(14),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -53549,7 +52086,7 @@ module.exports = differenceWith;
 
 
 /***/ }),
-/* 458 */
+/* 454 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -53593,7 +52130,7 @@ module.exports = drop;
 
 
 /***/ }),
-/* 459 */
+/* 455 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -53638,11 +52175,11 @@ module.exports = dropRight;
 
 
 /***/ }),
-/* 460 */
+/* 456 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseWhile = __webpack_require__(81);
+    baseWhile = __webpack_require__(82);
 
 /**
  * Creates a slice of `array` excluding elements dropped from the end.
@@ -53689,11 +52226,11 @@ module.exports = dropRightWhile;
 
 
 /***/ }),
-/* 461 */
+/* 457 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseWhile = __webpack_require__(81);
+    baseWhile = __webpack_require__(82);
 
 /**
  * Creates a slice of `array` excluding elements dropped from the beginning.
@@ -53740,41 +52277,41 @@ module.exports = dropWhile;
 
 
 /***/ }),
-/* 462 */
+/* 458 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__(245);
+
+
+/***/ }),
+/* 459 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__(246);
 
 
 /***/ }),
-/* 463 */
+/* 460 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(247);
+module.exports = __webpack_require__(257);
 
 
 /***/ }),
-/* 464 */
+/* 461 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__(258);
 
 
 /***/ }),
-/* 465 */
+/* 462 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(259);
-
-
-/***/ }),
-/* 466 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var arrayEvery = __webpack_require__(172),
-    baseEvery = __webpack_require__(340),
+var arrayEvery = __webpack_require__(171),
+    baseEvery = __webpack_require__(334),
     baseIteratee = __webpack_require__(0),
-    isArray = __webpack_require__(3),
+    isArray = __webpack_require__(2),
     isIterateeCall = __webpack_require__(21);
 
 /**
@@ -53830,24 +52367,24 @@ module.exports = every;
 
 
 /***/ }),
-/* 467 */
+/* 463 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__(236);
+
+
+/***/ }),
+/* 464 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__(237);
 
 
 /***/ }),
-/* 468 */
+/* 465 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(238);
-
-
-/***/ }),
-/* 469 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var baseFill = __webpack_require__(341),
+var baseFill = __webpack_require__(335),
     isIterateeCall = __webpack_require__(21);
 
 /**
@@ -53895,13 +52432,13 @@ module.exports = fill;
 
 
 /***/ }),
-/* 470 */
+/* 466 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
-    baseFilter = __webpack_require__(180),
+    baseFilter = __webpack_require__(179),
     baseIteratee = __webpack_require__(0),
-    isArray = __webpack_require__(3);
+    isArray = __webpack_require__(2);
 
 /**
  * Iterates over elements of `collection`, returning an array of all elements
@@ -53939,6 +52476,10 @@ var arrayFilter = __webpack_require__(35),
  * // The `_.property` iteratee shorthand.
  * _.filter(users, 'active');
  * // => objects for ['barney']
+ *
+ * // Combining several predicates using `_.overEvery` or `_.overSome`.
+ * _.filter(users, _.overSome([{ 'age': 36 }, ['age', 40]]));
+ * // => objects for ['fred', 'barney']
  */
 function filter(collection, predicate) {
   var func = isArray(collection) ? arrayFilter : baseFilter;
@@ -53949,11 +52490,11 @@ module.exports = filter;
 
 
 /***/ }),
-/* 471 */
+/* 467 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createFind = __webpack_require__(207),
-    findIndex = __webpack_require__(243);
+var createFind = __webpack_require__(206),
+    findIndex = __webpack_require__(242);
 
 /**
  * Iterates over elements of `collection`, returning the first element
@@ -53997,10 +52538,10 @@ module.exports = find;
 
 
 /***/ }),
-/* 472 */
+/* 468 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindKey = __webpack_require__(181),
+var baseFindKey = __webpack_require__(180),
     baseForOwn = __webpack_require__(44),
     baseIteratee = __webpack_require__(0);
 
@@ -54047,11 +52588,11 @@ module.exports = findKey;
 
 
 /***/ }),
-/* 473 */
+/* 469 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createFind = __webpack_require__(207),
-    findLastIndex = __webpack_require__(244);
+var createFind = __webpack_require__(206),
+    findLastIndex = __webpack_require__(243);
 
 /**
  * This method is like `_.find` except that it iterates over elements of
@@ -54078,11 +52619,11 @@ module.exports = findLast;
 
 
 /***/ }),
-/* 474 */
+/* 470 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindKey = __webpack_require__(181),
-    baseForOwnRight = __webpack_require__(114),
+var baseFindKey = __webpack_require__(180),
+    baseForOwnRight = __webpack_require__(112),
     baseIteratee = __webpack_require__(0);
 
 /**
@@ -54128,18 +52669,18 @@ module.exports = findLastKey;
 
 
 /***/ }),
-/* 475 */
+/* 471 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(248);
+module.exports = __webpack_require__(247);
 
 
 /***/ }),
-/* 476 */
+/* 472 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
-    map = __webpack_require__(92);
+    map = __webpack_require__(93);
 
 /**
  * Creates a flattened array of values by running each element in `collection`
@@ -54170,11 +52711,11 @@ module.exports = flatMap;
 
 
 /***/ }),
-/* 477 */
+/* 473 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
-    map = __webpack_require__(92);
+    map = __webpack_require__(93);
 
 /** Used as references for various `Number` constants. */
 var INFINITY = 1 / 0;
@@ -54207,11 +52748,11 @@ module.exports = flatMapDeep;
 
 
 /***/ }),
-/* 478 */
+/* 474 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
-    map = __webpack_require__(92),
+    map = __webpack_require__(93),
     toInteger = __webpack_require__(6);
 
 /**
@@ -54244,7 +52785,7 @@ module.exports = flatMapDepth;
 
 
 /***/ }),
-/* 479 */
+/* 475 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11);
@@ -54275,7 +52816,7 @@ module.exports = flattenDeep;
 
 
 /***/ }),
-/* 480 */
+/* 476 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
@@ -54314,7 +52855,7 @@ module.exports = flattenDepth;
 
 
 /***/ }),
-/* 481 */
+/* 477 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var createWrap = __webpack_require__(31);
@@ -54348,10 +52889,10 @@ module.exports = flip;
 
 
 /***/ }),
-/* 482 */
+/* 478 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createFlow = __webpack_require__(208);
+var createFlow = __webpack_require__(207);
 
 /**
  * Creates a function that returns the result of invoking the given functions
@@ -54381,10 +52922,10 @@ module.exports = flow;
 
 
 /***/ }),
-/* 483 */
+/* 479 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createFlow = __webpack_require__(208);
+var createFlow = __webpack_require__(207);
 
 /**
  * This method is like `_.flow` except that it creates a function that
@@ -54413,12 +52954,12 @@ module.exports = flowRight;
 
 
 /***/ }),
-/* 484 */
+/* 480 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFor = __webpack_require__(113),
+var baseFor = __webpack_require__(111),
     castFunction = __webpack_require__(24),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * Iterates over own and inherited enumerable string keyed properties of an
@@ -54458,12 +52999,12 @@ module.exports = forIn;
 
 
 /***/ }),
-/* 485 */
+/* 481 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseForRight = __webpack_require__(182),
+var baseForRight = __webpack_require__(181),
     castFunction = __webpack_require__(24),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * This method is like `_.forIn` except that it iterates over properties of
@@ -54501,7 +53042,7 @@ module.exports = forInRight;
 
 
 /***/ }),
-/* 486 */
+/* 482 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseForOwn = __webpack_require__(44),
@@ -54543,10 +53084,10 @@ module.exports = forOwn;
 
 
 /***/ }),
-/* 487 */
+/* 483 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseForOwnRight = __webpack_require__(114),
+var baseForOwnRight = __webpack_require__(112),
     castFunction = __webpack_require__(24);
 
 /**
@@ -54583,7 +53124,7 @@ module.exports = forOwnRight;
 
 
 /***/ }),
-/* 488 */
+/* 484 */
 /***/ (function(module, exports) {
 
 /**
@@ -54617,41 +53158,41 @@ module.exports = fromPairs;
 
 
 /***/ }),
-/* 489 */
+/* 485 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-  'after': __webpack_require__(432),
-  'ary': __webpack_require__(236),
-  'before': __webpack_require__(239),
-  'bind': __webpack_require__(240),
-  'bindKey': __webpack_require__(439),
-  'curry': __webpack_require__(448),
-  'curryRight': __webpack_require__(449),
-  'debounce': __webpack_require__(242),
-  'defer': __webpack_require__(453),
-  'delay': __webpack_require__(454),
-  'flip': __webpack_require__(481),
-  'memoize': __webpack_require__(250),
-  'negate': __webpack_require__(141),
-  'once': __webpack_require__(525),
-  'overArgs': __webpack_require__(528),
-  'partial': __webpack_require__(253),
-  'partialRight': __webpack_require__(531),
-  'rearg': __webpack_require__(542),
-  'rest': __webpack_require__(547),
-  'spread': __webpack_require__(567),
-  'throttle': __webpack_require__(576),
-  'unary': __webpack_require__(582),
-  'wrap': __webpack_require__(595)
+  'after': __webpack_require__(428),
+  'ary': __webpack_require__(235),
+  'before': __webpack_require__(238),
+  'bind': __webpack_require__(239),
+  'bindKey': __webpack_require__(435),
+  'curry': __webpack_require__(444),
+  'curryRight': __webpack_require__(445),
+  'debounce': __webpack_require__(241),
+  'defer': __webpack_require__(449),
+  'delay': __webpack_require__(450),
+  'flip': __webpack_require__(477),
+  'memoize': __webpack_require__(249),
+  'negate': __webpack_require__(139),
+  'once': __webpack_require__(521),
+  'overArgs': __webpack_require__(524),
+  'partial': __webpack_require__(252),
+  'partialRight': __webpack_require__(527),
+  'rearg': __webpack_require__(538),
+  'rest': __webpack_require__(543),
+  'spread': __webpack_require__(563),
+  'throttle': __webpack_require__(572),
+  'unary': __webpack_require__(578),
+  'wrap': __webpack_require__(591)
 };
 
 
 /***/ }),
-/* 490 */
+/* 486 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFunctions = __webpack_require__(115),
+var baseFunctions = __webpack_require__(113),
     keys = __webpack_require__(13);
 
 /**
@@ -54685,11 +53226,11 @@ module.exports = functions;
 
 
 /***/ }),
-/* 491 */
+/* 487 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFunctions = __webpack_require__(115),
-    keysIn = __webpack_require__(15);
+var baseFunctions = __webpack_require__(113),
+    keysIn = __webpack_require__(14);
 
 /**
  * Creates an array of function property names from own and inherited
@@ -54722,11 +53263,11 @@ module.exports = functionsIn;
 
 
 /***/ }),
-/* 492 */
+/* 488 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
-    createAggregator = __webpack_require__(83);
+    createAggregator = __webpack_require__(84);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -54769,11 +53310,11 @@ module.exports = groupBy;
 
 
 /***/ }),
-/* 493 */
+/* 489 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseHas = __webpack_require__(342),
-    hasPath = __webpack_require__(220);
+var baseHas = __webpack_require__(336),
+    hasPath = __webpack_require__(219);
 
 /**
  * Checks if `path` is a direct property of `object`.
@@ -54810,11 +53351,11 @@ module.exports = has;
 
 
 /***/ }),
-/* 494 */
+/* 490 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseInRange = __webpack_require__(344),
-    toFinite = __webpack_require__(93),
+var baseInRange = __webpack_require__(338),
+    toFinite = __webpack_require__(94),
     toNumber = __webpack_require__(63);
 
 /**
@@ -54871,12 +53412,12 @@ module.exports = inRange;
 
 
 /***/ }),
-/* 495 */
+/* 491 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIndexOf = __webpack_require__(78),
+var baseIndexOf = __webpack_require__(79),
     isArrayLike = __webpack_require__(22),
-    isString = __webpack_require__(249),
+    isString = __webpack_require__(248),
     toInteger = __webpack_require__(6),
     values = __webpack_require__(64);
 
@@ -54930,10 +53471,10 @@ module.exports = includes;
 
 
 /***/ }),
-/* 496 */
+/* 492 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIndexOf = __webpack_require__(78),
+var baseIndexOf = __webpack_require__(79),
     toInteger = __webpack_require__(6);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -54978,7 +53519,7 @@ module.exports = indexOf;
 
 
 /***/ }),
-/* 497 */
+/* 493 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20);
@@ -55006,13 +53547,13 @@ module.exports = initial;
 
 
 /***/ }),
-/* 498 */
+/* 494 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    baseIntersection = __webpack_require__(116),
+    baseIntersection = __webpack_require__(114),
     baseRest = __webpack_require__(1),
-    castArrayLikeObject = __webpack_require__(126);
+    castArrayLikeObject = __webpack_require__(124);
 
 /**
  * Creates an array of unique values that are included in all given arrays
@@ -55042,14 +53583,14 @@ module.exports = intersection;
 
 
 /***/ }),
-/* 499 */
+/* 495 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    baseIntersection = __webpack_require__(116),
+    baseIntersection = __webpack_require__(114),
     baseIteratee = __webpack_require__(0),
     baseRest = __webpack_require__(1),
-    castArrayLikeObject = __webpack_require__(126),
+    castArrayLikeObject = __webpack_require__(124),
     last = __webpack_require__(23);
 
 /**
@@ -55093,13 +53634,13 @@ module.exports = intersectionBy;
 
 
 /***/ }),
-/* 500 */
+/* 496 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    baseIntersection = __webpack_require__(116),
+    baseIntersection = __webpack_require__(114),
     baseRest = __webpack_require__(1),
-    castArrayLikeObject = __webpack_require__(126),
+    castArrayLikeObject = __webpack_require__(124),
     last = __webpack_require__(23);
 
 /**
@@ -55140,11 +53681,11 @@ module.exports = intersectionWith;
 
 
 /***/ }),
-/* 501 */
+/* 497 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var constant = __webpack_require__(136),
-    createInverter = __webpack_require__(210),
+var constant = __webpack_require__(134),
+    createInverter = __webpack_require__(209),
     identity = __webpack_require__(33);
 
 /** Used for built-in method references. */
@@ -55188,11 +53729,11 @@ module.exports = invert;
 
 
 /***/ }),
-/* 502 */
+/* 498 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    createInverter = __webpack_require__(210);
+    createInverter = __webpack_require__(209);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -55250,10 +53791,10 @@ module.exports = invertBy;
 
 
 /***/ }),
-/* 503 */
+/* 499 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseInvoke = __webpack_require__(79),
+var baseInvoke = __webpack_require__(80),
     baseRest = __webpack_require__(1);
 
 /**
@@ -55280,12 +53821,12 @@ module.exports = invoke;
 
 
 /***/ }),
-/* 504 */
+/* 500 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
     baseEach = __webpack_require__(36),
-    baseInvoke = __webpack_require__(79),
+    baseInvoke = __webpack_require__(80),
     baseRest = __webpack_require__(1),
     isArrayLike = __webpack_require__(22);
 
@@ -55327,12 +53868,12 @@ module.exports = invokeMap;
 
 
 /***/ }),
-/* 505 */
+/* 501 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseGetTag = __webpack_require__(37),
     isObjectLike = __webpack_require__(17),
-    isPlainObject = __webpack_require__(140);
+    isPlainObject = __webpack_require__(138);
 
 /** `Object#toString` result references. */
 var domExcTag = '[object DOMException]',
@@ -55369,12 +53910,12 @@ module.exports = isError;
 
 
 /***/ }),
-/* 506 */
+/* 502 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsMap = __webpack_require__(349),
+var baseIsMap = __webpack_require__(343),
     baseUnary = __webpack_require__(30),
-    nodeUtil = __webpack_require__(133);
+    nodeUtil = __webpack_require__(131);
 
 /* Node.js helper references. */
 var nodeIsMap = nodeUtil && nodeUtil.isMap;
@@ -55402,12 +53943,12 @@ module.exports = isMap;
 
 
 /***/ }),
-/* 507 */
+/* 503 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseIsSet = __webpack_require__(352),
+var baseIsSet = __webpack_require__(346),
     baseUnary = __webpack_require__(30),
-    nodeUtil = __webpack_require__(133);
+    nodeUtil = __webpack_require__(131);
 
 /* Node.js helper references. */
 var nodeIsSet = nodeUtil && nodeUtil.isSet;
@@ -55435,7 +53976,7 @@ module.exports = isSet;
 
 
 /***/ }),
-/* 508 */
+/* 504 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseClone = __webpack_require__(59),
@@ -55494,7 +54035,7 @@ module.exports = iteratee;
 
 
 /***/ }),
-/* 509 */
+/* 505 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -55526,11 +54067,11 @@ module.exports = join;
 
 
 /***/ }),
-/* 510 */
+/* 506 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
-    createAggregator = __webpack_require__(83);
+    createAggregator = __webpack_require__(84);
 
 /**
  * Creates an object composed of keys generated from the results of running
@@ -55568,12 +54109,12 @@ module.exports = keyBy;
 
 
 /***/ }),
-/* 511 */
+/* 507 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseFindIndex = __webpack_require__(77),
-    baseIsNaN = __webpack_require__(185),
-    strictLastIndexOf = __webpack_require__(427),
+var baseFindIndex = __webpack_require__(78),
+    baseIsNaN = __webpack_require__(184),
+    strictLastIndexOf = __webpack_require__(422),
     toInteger = __webpack_require__(6);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
@@ -55620,7 +54161,7 @@ module.exports = lastIndexOf;
 
 
 /***/ }),
-/* 512 */
+/* 508 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
@@ -55662,7 +54203,7 @@ module.exports = mapKeys;
 
 
 /***/ }),
-/* 513 */
+/* 509 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseAssignValue = __webpack_require__(29),
@@ -55711,11 +54252,11 @@ module.exports = mapValues;
 
 
 /***/ }),
-/* 514 */
+/* 510 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseClone = __webpack_require__(59),
-    baseMatches = __webpack_require__(188);
+    baseMatches = __webpack_require__(187);
 
 /** Used to compose bitmasks for cloning. */
 var CLONE_DEEP_FLAG = 1;
@@ -55732,6 +54273,9 @@ var CLONE_DEEP_FLAG = 1;
  * values against any array or object value, respectively. See `_.isEqual`
  * for a list of supported value comparisons.
  *
+ * **Note:** Multiple values can be checked by combining several matchers
+ * using `_.overSome`
+ *
  * @static
  * @memberOf _
  * @since 3.0.0
@@ -55747,6 +54291,10 @@ var CLONE_DEEP_FLAG = 1;
  *
  * _.filter(objects, _.matches({ 'a': 4, 'c': 6 }));
  * // => [{ 'a': 4, 'b': 5, 'c': 6 }]
+ *
+ * // Checking for several possible values
+ * _.filter(objects, _.overSome([_.matches({ 'a': 1 }), _.matches({ 'a': 4 })]));
+ * // => [{ 'a': 1, 'b': 2, 'c': 3 }, { 'a': 4, 'b': 5, 'c': 6 }]
  */
 function matches(source) {
   return baseMatches(baseClone(source, CLONE_DEEP_FLAG));
@@ -55756,11 +54304,11 @@ module.exports = matches;
 
 
 /***/ }),
-/* 515 */
+/* 511 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseClone = __webpack_require__(59),
-    baseMatchesProperty = __webpack_require__(189);
+    baseMatchesProperty = __webpack_require__(188);
 
 /** Used to compose bitmasks for cloning. */
 var CLONE_DEEP_FLAG = 1;
@@ -55773,6 +54321,9 @@ var CLONE_DEEP_FLAG = 1;
  * **Note:** Partial comparisons will match empty array and empty object
  * `srcValue` values against any array or object value, respectively. See
  * `_.isEqual` for a list of supported value comparisons.
+ *
+ * **Note:** Multiple values can be checked by combining several matchers
+ * using `_.overSome`
  *
  * @static
  * @memberOf _
@@ -55790,6 +54341,10 @@ var CLONE_DEEP_FLAG = 1;
  *
  * _.find(objects, _.matchesProperty('a', 4));
  * // => { 'a': 4, 'b': 5, 'c': 6 }
+ *
+ * // Checking for several possible values
+ * _.filter(objects, _.overSome([_.matchesProperty('a', 1), _.matchesProperty('a', 4)]));
+ * // => [{ 'a': 1, 'b': 2, 'c': 3 }, { 'a': 4, 'b': 5, 'c': 6 }]
  */
 function matchesProperty(path, srcValue) {
   return baseMatchesProperty(path, baseClone(srcValue, CLONE_DEEP_FLAG));
@@ -55799,10 +54354,10 @@ module.exports = matchesProperty;
 
 
 /***/ }),
-/* 516 */
+/* 512 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseMerge = __webpack_require__(118),
+var baseMerge = __webpack_require__(116),
     createAssigner = __webpack_require__(54);
 
 /**
@@ -55844,10 +54399,10 @@ module.exports = merge;
 
 
 /***/ }),
-/* 517 */
+/* 513 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseInvoke = __webpack_require__(79),
+var baseInvoke = __webpack_require__(80),
     baseRest = __webpack_require__(1);
 
 /**
@@ -55884,10 +54439,10 @@ module.exports = method;
 
 
 /***/ }),
-/* 518 */
+/* 514 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseInvoke = __webpack_require__(79),
+var baseInvoke = __webpack_require__(80),
     baseRest = __webpack_require__(1);
 
 /**
@@ -55923,14 +54478,14 @@ module.exports = methodOf;
 
 
 /***/ }),
-/* 519 */
+/* 515 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEach = __webpack_require__(50),
-    arrayPush = __webpack_require__(51),
-    baseFunctions = __webpack_require__(115),
+var arrayEach = __webpack_require__(51),
+    arrayPush = __webpack_require__(52),
+    baseFunctions = __webpack_require__(113),
     copyArray = __webpack_require__(25),
-    isFunction = __webpack_require__(48),
+    isFunction = __webpack_require__(49),
     isObject = __webpack_require__(9),
     keys = __webpack_require__(13);
 
@@ -56003,7 +54558,7 @@ module.exports = mixin;
 
 
 /***/ }),
-/* 520 */
+/* 516 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var root = __webpack_require__(12);
@@ -56032,10 +54587,10 @@ module.exports = now;
 
 
 /***/ }),
-/* 521 */
+/* 517 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseNth = __webpack_require__(190),
+var baseNth = __webpack_require__(189),
     toInteger = __webpack_require__(6);
 
 /**
@@ -56067,10 +54622,10 @@ module.exports = nth;
 
 
 /***/ }),
-/* 522 */
+/* 518 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseNth = __webpack_require__(190),
+var baseNth = __webpack_require__(189),
     baseRest = __webpack_require__(1),
     toInteger = __webpack_require__(6);
 
@@ -56105,17 +54660,17 @@ module.exports = nthArg;
 
 
 /***/ }),
-/* 523 */
+/* 519 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
     baseClone = __webpack_require__(59),
-    baseUnset = __webpack_require__(124),
+    baseUnset = __webpack_require__(122),
     castPath = __webpack_require__(38),
     copyObject = __webpack_require__(26),
-    customOmitClone = __webpack_require__(382),
+    customOmitClone = __webpack_require__(377),
     flatRest = __webpack_require__(39),
-    getAllKeysIn = __webpack_require__(129);
+    getAllKeysIn = __webpack_require__(127);
 
 /** Used to compose bitmasks for cloning. */
 var CLONE_DEEP_FLAG = 1,
@@ -56168,12 +54723,12 @@ module.exports = omit;
 
 
 /***/ }),
-/* 524 */
+/* 520 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    negate = __webpack_require__(141),
-    pickBy = __webpack_require__(254);
+    negate = __webpack_require__(139),
+    pickBy = __webpack_require__(253);
 
 /**
  * The opposite of `_.pickBy`; this method creates an object composed of
@@ -56203,10 +54758,10 @@ module.exports = omitBy;
 
 
 /***/ }),
-/* 525 */
+/* 521 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var before = __webpack_require__(239);
+var before = __webpack_require__(238);
 
 /**
  * Creates a function that is restricted to invoking `func` once. Repeat calls
@@ -56234,11 +54789,11 @@ module.exports = once;
 
 
 /***/ }),
-/* 526 */
+/* 522 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseOrderBy = __webpack_require__(191),
-    isArray = __webpack_require__(3);
+var baseOrderBy = __webpack_require__(190),
+    isArray = __webpack_require__(2);
 
 /**
  * This method is like `_.sortBy` except that it allows specifying the sort
@@ -56287,11 +54842,11 @@ module.exports = orderBy;
 
 
 /***/ }),
-/* 527 */
+/* 523 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    createOver = __webpack_require__(128);
+    createOver = __webpack_require__(126);
 
 /**
  * Creates a function that invokes `iteratees` with the arguments it receives
@@ -56317,7 +54872,7 @@ module.exports = over;
 
 
 /***/ }),
-/* 528 */
+/* 524 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
@@ -56326,8 +54881,8 @@ var apply = __webpack_require__(16),
     baseIteratee = __webpack_require__(0),
     baseRest = __webpack_require__(1),
     baseUnary = __webpack_require__(30),
-    castRest = __webpack_require__(367),
-    isArray = __webpack_require__(3);
+    castRest = __webpack_require__(362),
+    isArray = __webpack_require__(2);
 
 /* Built-in method references for those with the same name as other `lodash` methods. */
 var nativeMin = Math.min;
@@ -56384,15 +54939,19 @@ module.exports = overArgs;
 
 
 /***/ }),
-/* 529 */
+/* 525 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEvery = __webpack_require__(172),
-    createOver = __webpack_require__(128);
+var arrayEvery = __webpack_require__(171),
+    createOver = __webpack_require__(126);
 
 /**
  * Creates a function that checks if **all** of the `predicates` return
  * truthy when invoked with the arguments it receives.
+ *
+ * Following shorthands are possible for providing predicates.
+ * Pass an `Object` and it will be used as an parameter for `_.matches` to create the predicate.
+ * Pass an `Array` of parameters for `_.matchesProperty` and the predicate will be created using them.
  *
  * @static
  * @memberOf _
@@ -56420,15 +54979,19 @@ module.exports = overEvery;
 
 
 /***/ }),
-/* 530 */
+/* 526 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arraySome = __webpack_require__(112),
-    createOver = __webpack_require__(128);
+var arraySome = __webpack_require__(110),
+    createOver = __webpack_require__(126);
 
 /**
  * Creates a function that checks if **any** of the `predicates` return
  * truthy when invoked with the arguments it receives.
+ *
+ * Following shorthands are possible for providing predicates.
+ * Pass an `Object` and it will be used as an parameter for `_.matches` to create the predicate.
+ * Pass an `Array` of parameters for `_.matchesProperty` and the predicate will be created using them.
  *
  * @static
  * @memberOf _
@@ -56449,6 +55012,9 @@ var arraySome = __webpack_require__(112),
  *
  * func(NaN);
  * // => false
+ *
+ * var matchesFunc = _.overSome([{ 'a': 1 }, { 'a': 2 }])
+ * var matchesPropertyFunc = _.overSome([['a', 1], ['a', 2]])
  */
 var overSome = createOver(arraySome);
 
@@ -56456,13 +55022,13 @@ module.exports = overSome;
 
 
 /***/ }),
-/* 531 */
+/* 527 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
     createWrap = __webpack_require__(31),
     getHolder = __webpack_require__(55),
-    replaceHolders = __webpack_require__(47);
+    replaceHolders = __webpack_require__(48);
 
 /** Used to compose bitmasks for function metadata. */
 var WRAP_PARTIAL_RIGHT_FLAG = 64;
@@ -56511,10 +55077,10 @@ module.exports = partialRight;
 
 
 /***/ }),
-/* 532 */
+/* 528 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createAggregator = __webpack_require__(83);
+var createAggregator = __webpack_require__(84);
 
 /**
  * Creates an array of elements split into two groups, the first of which
@@ -56560,10 +55126,10 @@ module.exports = partition;
 
 
 /***/ }),
-/* 533 */
+/* 529 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var basePick = __webpack_require__(356),
+var basePick = __webpack_require__(350),
     flatRest = __webpack_require__(39);
 
 /**
@@ -56591,10 +55157,10 @@ module.exports = pick;
 
 
 /***/ }),
-/* 534 */
+/* 530 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseGet = __webpack_require__(53);
+var baseGet = __webpack_require__(45);
 
 /**
  * The opposite of `_.property`; this method creates a function that returns
@@ -56627,11 +55193,11 @@ module.exports = propertyOf;
 
 
 /***/ }),
-/* 535 */
+/* 531 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
-    pullAll = __webpack_require__(256);
+    pullAll = __webpack_require__(255);
 
 /**
  * Removes all given values from `array` using
@@ -56662,11 +55228,11 @@ module.exports = pull;
 
 
 /***/ }),
-/* 536 */
+/* 532 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    basePullAll = __webpack_require__(120);
+    basePullAll = __webpack_require__(118);
 
 /**
  * This method is like `_.pullAll` except that it accepts `iteratee` which is
@@ -56701,10 +55267,10 @@ module.exports = pullAllBy;
 
 
 /***/ }),
-/* 537 */
+/* 533 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var basePullAll = __webpack_require__(120);
+var basePullAll = __webpack_require__(118);
 
 /**
  * This method is like `_.pullAll` except that it accepts `comparator` which
@@ -56739,13 +55305,13 @@ module.exports = pullAllWith;
 
 
 /***/ }),
-/* 538 */
+/* 534 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
-    baseAt = __webpack_require__(177),
-    basePullAt = __webpack_require__(193),
-    compareAscending = __webpack_require__(202),
+    baseAt = __webpack_require__(176),
+    basePullAt = __webpack_require__(192),
+    compareAscending = __webpack_require__(201),
     flatRest = __webpack_require__(39),
     isIndex = __webpack_require__(40);
 
@@ -56788,12 +55354,12 @@ module.exports = pullAt;
 
 
 /***/ }),
-/* 539 */
+/* 535 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseRandom = __webpack_require__(121),
+var baseRandom = __webpack_require__(119),
     isIterateeCall = __webpack_require__(21),
-    toFinite = __webpack_require__(93);
+    toFinite = __webpack_require__(94);
 
 /** Built-in method references without a dependency on `root`. */
 var freeParseFloat = parseFloat;
@@ -56876,10 +55442,10 @@ module.exports = random;
 
 
 /***/ }),
-/* 540 */
+/* 536 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createRange = __webpack_require__(211);
+var createRange = __webpack_require__(210);
 
 /**
  * Creates an array of numbers (positive and/or negative) progressing from
@@ -56928,10 +55494,10 @@ module.exports = range;
 
 
 /***/ }),
-/* 541 */
+/* 537 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var createRange = __webpack_require__(211);
+var createRange = __webpack_require__(210);
 
 /**
  * This method is like `_.range` except that it populates values in
@@ -56975,7 +55541,7 @@ module.exports = rangeRight;
 
 
 /***/ }),
-/* 542 */
+/* 538 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var createWrap = __webpack_require__(31),
@@ -57014,14 +55580,14 @@ module.exports = rearg;
 
 
 /***/ }),
-/* 543 */
+/* 539 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayReduce = __webpack_require__(331),
+var arrayReduce = __webpack_require__(325),
     baseEach = __webpack_require__(36),
     baseIteratee = __webpack_require__(0),
-    baseReduce = __webpack_require__(194),
-    isArray = __webpack_require__(3);
+    baseReduce = __webpack_require__(193),
+    isArray = __webpack_require__(2);
 
 /**
  * Reduces `collection` to a value which is the accumulated result of running
@@ -57071,14 +55637,14 @@ module.exports = reduce;
 
 
 /***/ }),
-/* 544 */
+/* 540 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayReduceRight = __webpack_require__(332),
-    baseEachRight = __webpack_require__(179),
+var arrayReduceRight = __webpack_require__(326),
+    baseEachRight = __webpack_require__(178),
     baseIteratee = __webpack_require__(0),
-    baseReduce = __webpack_require__(194),
-    isArray = __webpack_require__(3);
+    baseReduce = __webpack_require__(193),
+    isArray = __webpack_require__(2);
 
 /**
  * This method is like `_.reduce` except that it iterates over elements of
@@ -57113,14 +55679,14 @@ module.exports = reduceRight;
 
 
 /***/ }),
-/* 545 */
+/* 541 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
-    baseFilter = __webpack_require__(180),
+    baseFilter = __webpack_require__(179),
     baseIteratee = __webpack_require__(0),
-    isArray = __webpack_require__(3),
-    negate = __webpack_require__(141);
+    isArray = __webpack_require__(2),
+    negate = __webpack_require__(139);
 
 /**
  * The opposite of `_.filter`; this method returns the elements of `collection`
@@ -57165,11 +55731,11 @@ module.exports = reject;
 
 
 /***/ }),
-/* 546 */
+/* 542 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    basePullAt = __webpack_require__(193);
+    basePullAt = __webpack_require__(192);
 
 /**
  * Removes all elements from `array` that `predicate` returns truthy for
@@ -57224,7 +55790,7 @@ module.exports = remove;
 
 
 /***/ }),
-/* 547 */
+/* 543 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
@@ -57270,11 +55836,11 @@ module.exports = rest;
 
 
 /***/ }),
-/* 548 */
+/* 544 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var castPath = __webpack_require__(38),
-    isFunction = __webpack_require__(48),
+    isFunction = __webpack_require__(49),
     toKey = __webpack_require__(27);
 
 /**
@@ -57332,7 +55898,7 @@ module.exports = result;
 
 
 /***/ }),
-/* 549 */
+/* 545 */
 /***/ (function(module, exports) {
 
 /** Used for built-in method references. */
@@ -57372,12 +55938,12 @@ module.exports = reverse;
 
 
 /***/ }),
-/* 550 */
+/* 546 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arraySample = __webpack_require__(174),
-    baseSample = __webpack_require__(359),
-    isArray = __webpack_require__(3);
+var arraySample = __webpack_require__(173),
+    baseSample = __webpack_require__(353),
+    isArray = __webpack_require__(2);
 
 /**
  * Gets a random element from `collection`.
@@ -57402,12 +55968,12 @@ module.exports = sample;
 
 
 /***/ }),
-/* 551 */
+/* 547 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arraySampleSize = __webpack_require__(333),
-    baseSampleSize = __webpack_require__(360),
-    isArray = __webpack_require__(3),
+var arraySampleSize = __webpack_require__(327),
+    baseSampleSize = __webpack_require__(354),
+    isArray = __webpack_require__(2),
     isIterateeCall = __webpack_require__(21),
     toInteger = __webpack_require__(6);
 
@@ -57445,7 +56011,7 @@ module.exports = sampleSize;
 
 
 /***/ }),
-/* 552 */
+/* 548 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSet = __webpack_require__(61);
@@ -57486,7 +56052,7 @@ module.exports = set;
 
 
 /***/ }),
-/* 553 */
+/* 549 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSet = __webpack_require__(61);
@@ -57524,12 +56090,12 @@ module.exports = setWith;
 
 
 /***/ }),
-/* 554 */
+/* 550 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayShuffle = __webpack_require__(334),
-    baseShuffle = __webpack_require__(362),
-    isArray = __webpack_require__(3);
+var arrayShuffle = __webpack_require__(328),
+    baseShuffle = __webpack_require__(356),
+    isArray = __webpack_require__(2);
 
 /**
  * Creates an array of shuffled values, using a version of the
@@ -57555,14 +56121,14 @@ module.exports = shuffle;
 
 
 /***/ }),
-/* 555 */
+/* 551 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseKeys = __webpack_require__(186),
+var baseKeys = __webpack_require__(185),
     getTag = __webpack_require__(56),
     isArrayLike = __webpack_require__(22),
-    isString = __webpack_require__(249),
-    stringSize = __webpack_require__(428);
+    isString = __webpack_require__(248),
+    stringSize = __webpack_require__(423);
 
 /** `Object#toString` result references. */
 var mapTag = '[object Map]',
@@ -57607,7 +56173,7 @@ module.exports = size;
 
 
 /***/ }),
-/* 556 */
+/* 552 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -57650,13 +56216,13 @@ module.exports = slice;
 
 
 /***/ }),
-/* 557 */
+/* 553 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arraySome = __webpack_require__(112),
+var arraySome = __webpack_require__(110),
     baseIteratee = __webpack_require__(0),
-    baseSome = __webpack_require__(363),
-    isArray = __webpack_require__(3),
+    baseSome = __webpack_require__(357),
+    isArray = __webpack_require__(2),
     isIterateeCall = __webpack_require__(21);
 
 /**
@@ -57707,11 +56273,11 @@ module.exports = some;
 
 
 /***/ }),
-/* 558 */
+/* 554 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
-    baseOrderBy = __webpack_require__(191),
+    baseOrderBy = __webpack_require__(190),
     baseRest = __webpack_require__(1),
     isIterateeCall = __webpack_require__(21);
 
@@ -57734,15 +56300,15 @@ var baseFlatten = __webpack_require__(11),
  * var users = [
  *   { 'user': 'fred',   'age': 48 },
  *   { 'user': 'barney', 'age': 36 },
- *   { 'user': 'fred',   'age': 40 },
+ *   { 'user': 'fred',   'age': 30 },
  *   { 'user': 'barney', 'age': 34 }
  * ];
  *
  * _.sortBy(users, [function(o) { return o.user; }]);
- * // => objects for [['barney', 36], ['barney', 34], ['fred', 48], ['fred', 40]]
+ * // => objects for [['barney', 36], ['barney', 34], ['fred', 48], ['fred', 30]]
  *
  * _.sortBy(users, ['user', 'age']);
- * // => objects for [['barney', 34], ['barney', 36], ['fred', 40], ['fred', 48]]
+ * // => objects for [['barney', 34], ['barney', 36], ['fred', 30], ['fred', 48]]
  */
 var sortBy = baseRest(function(collection, iteratees) {
   if (collection == null) {
@@ -57761,10 +56327,10 @@ module.exports = sortBy;
 
 
 /***/ }),
-/* 559 */
+/* 555 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedIndex = __webpack_require__(80);
+var baseSortedIndex = __webpack_require__(81);
 
 /**
  * Uses a binary search to determine the lowest index at which `value`
@@ -57791,11 +56357,11 @@ module.exports = sortedIndex;
 
 
 /***/ }),
-/* 560 */
+/* 556 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseSortedIndexBy = __webpack_require__(122);
+    baseSortedIndexBy = __webpack_require__(120);
 
 /**
  * This method is like `_.sortedIndex` except that it accepts `iteratee`
@@ -57830,10 +56396,10 @@ module.exports = sortedIndexBy;
 
 
 /***/ }),
-/* 561 */
+/* 557 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedIndex = __webpack_require__(80),
+var baseSortedIndex = __webpack_require__(81),
     eq = __webpack_require__(32);
 
 /**
@@ -57867,10 +56433,10 @@ module.exports = sortedIndexOf;
 
 
 /***/ }),
-/* 562 */
+/* 558 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedIndex = __webpack_require__(80);
+var baseSortedIndex = __webpack_require__(81);
 
 /**
  * This method is like `_.sortedIndex` except that it returns the highest
@@ -57898,11 +56464,11 @@ module.exports = sortedLastIndex;
 
 
 /***/ }),
-/* 563 */
+/* 559 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseSortedIndexBy = __webpack_require__(122);
+    baseSortedIndexBy = __webpack_require__(120);
 
 /**
  * This method is like `_.sortedLastIndex` except that it accepts `iteratee`
@@ -57937,10 +56503,10 @@ module.exports = sortedLastIndexBy;
 
 
 /***/ }),
-/* 564 */
+/* 560 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedIndex = __webpack_require__(80),
+var baseSortedIndex = __webpack_require__(81),
     eq = __webpack_require__(32);
 
 /**
@@ -57974,10 +56540,10 @@ module.exports = sortedLastIndexOf;
 
 
 /***/ }),
-/* 565 */
+/* 561 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseSortedUniq = __webpack_require__(196);
+var baseSortedUniq = __webpack_require__(195);
 
 /**
  * This method is like `_.uniq` except that it's designed and optimized
@@ -58004,11 +56570,11 @@ module.exports = sortedUniq;
 
 
 /***/ }),
-/* 566 */
+/* 562 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseSortedUniq = __webpack_require__(196);
+    baseSortedUniq = __webpack_require__(195);
 
 /**
  * This method is like `_.uniqBy` except that it's designed and optimized
@@ -58036,13 +56602,13 @@ module.exports = sortedUniqBy;
 
 
 /***/ }),
-/* 567 */
+/* 563 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var apply = __webpack_require__(16),
-    arrayPush = __webpack_require__(51),
+    arrayPush = __webpack_require__(52),
     baseRest = __webpack_require__(1),
-    castSlice = __webpack_require__(368),
+    castSlice = __webpack_require__(363),
     toInteger = __webpack_require__(6);
 
 /** Error message constants. */
@@ -58105,7 +56671,7 @@ module.exports = spread;
 
 
 /***/ }),
-/* 568 */
+/* 564 */
 /***/ (function(module, exports) {
 
 /**
@@ -58134,7 +56700,7 @@ module.exports = stubObject;
 
 
 /***/ }),
-/* 569 */
+/* 565 */
 /***/ (function(module, exports) {
 
 /**
@@ -58158,7 +56724,7 @@ module.exports = stubString;
 
 
 /***/ }),
-/* 570 */
+/* 566 */
 /***/ (function(module, exports) {
 
 /**
@@ -58182,7 +56748,7 @@ module.exports = stubTrue;
 
 
 /***/ }),
-/* 571 */
+/* 567 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20);
@@ -58210,7 +56776,7 @@ module.exports = tail;
 
 
 /***/ }),
-/* 572 */
+/* 568 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -58253,7 +56819,7 @@ module.exports = take;
 
 
 /***/ }),
-/* 573 */
+/* 569 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSlice = __webpack_require__(20),
@@ -58298,11 +56864,11 @@ module.exports = takeRight;
 
 
 /***/ }),
-/* 574 */
+/* 570 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseWhile = __webpack_require__(81);
+    baseWhile = __webpack_require__(82);
 
 /**
  * Creates a slice of `array` with elements taken from the end. Elements are
@@ -58349,11 +56915,11 @@ module.exports = takeRightWhile;
 
 
 /***/ }),
-/* 575 */
+/* 571 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseWhile = __webpack_require__(81);
+    baseWhile = __webpack_require__(82);
 
 /**
  * Creates a slice of `array` with elements taken from the beginning. Elements
@@ -58400,10 +56966,10 @@ module.exports = takeWhile;
 
 
 /***/ }),
-/* 576 */
+/* 572 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var debounce = __webpack_require__(242),
+var debounce = __webpack_require__(241),
     isObject = __webpack_require__(9);
 
 /** Error message constants. */
@@ -58475,10 +57041,10 @@ module.exports = throttle;
 
 
 /***/ }),
-/* 577 */
+/* 573 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseTimes = __webpack_require__(123),
+var baseTimes = __webpack_require__(121),
     castFunction = __webpack_require__(24),
     toInteger = __webpack_require__(6);
 
@@ -58532,10 +57098,10 @@ module.exports = times;
 
 
 /***/ }),
-/* 578 */
+/* 574 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseClamp = __webpack_require__(76),
+var baseClamp = __webpack_require__(77),
     toInteger = __webpack_require__(6);
 
 /** Used as references for the maximum length and index of an array. */
@@ -58576,16 +57142,16 @@ module.exports = toLength;
 
 
 /***/ }),
-/* 579 */
+/* 575 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayMap = __webpack_require__(7),
     copyArray = __webpack_require__(25),
-    isArray = __webpack_require__(3),
+    isArray = __webpack_require__(2),
     isSymbol = __webpack_require__(41),
-    stringToPath = __webpack_require__(234),
+    stringToPath = __webpack_require__(233),
     toKey = __webpack_require__(27),
-    toString = __webpack_require__(145);
+    toString = __webpack_require__(143);
 
 /**
  * Converts `value` to a property path array.
@@ -58615,11 +57181,11 @@ module.exports = toPath;
 
 
 /***/ }),
-/* 580 */
+/* 576 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var copyObject = __webpack_require__(26),
-    keysIn = __webpack_require__(15);
+    keysIn = __webpack_require__(14);
 
 /**
  * Converts `value` to a plain object flattening inherited enumerable string
@@ -58653,19 +57219,19 @@ module.exports = toPlainObject;
 
 
 /***/ }),
-/* 581 */
+/* 577 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var arrayEach = __webpack_require__(50),
-    baseCreate = __webpack_require__(52),
+var arrayEach = __webpack_require__(51),
+    baseCreate = __webpack_require__(53),
     baseForOwn = __webpack_require__(44),
     baseIteratee = __webpack_require__(0),
-    getPrototype = __webpack_require__(86),
-    isArray = __webpack_require__(3),
+    getPrototype = __webpack_require__(87),
+    isArray = __webpack_require__(2),
     isBuffer = __webpack_require__(62),
-    isFunction = __webpack_require__(48),
+    isFunction = __webpack_require__(49),
     isObject = __webpack_require__(9),
-    isTypedArray = __webpack_require__(91);
+    isTypedArray = __webpack_require__(92);
 
 /**
  * An alternative to `_.reduce`; this method transforms `object` to a new
@@ -58724,10 +57290,10 @@ module.exports = transform;
 
 
 /***/ }),
-/* 582 */
+/* 578 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var ary = __webpack_require__(236);
+var ary = __webpack_require__(235);
 
 /**
  * Creates a function that accepts up to one argument, ignoring any
@@ -58752,13 +57318,13 @@ module.exports = unary;
 
 
 /***/ }),
-/* 583 */
+/* 579 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
     baseRest = __webpack_require__(1),
-    baseUniq = __webpack_require__(45),
-    isArrayLikeObject = __webpack_require__(14);
+    baseUniq = __webpack_require__(46),
+    isArrayLikeObject = __webpack_require__(15);
 
 /**
  * Creates an array of unique values, in order, from all given arrays using
@@ -58784,14 +57350,14 @@ module.exports = union;
 
 
 /***/ }),
-/* 584 */
+/* 580 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
     baseIteratee = __webpack_require__(0),
     baseRest = __webpack_require__(1),
-    baseUniq = __webpack_require__(45),
-    isArrayLikeObject = __webpack_require__(14),
+    baseUniq = __webpack_require__(46),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -58829,13 +57395,13 @@ module.exports = unionBy;
 
 
 /***/ }),
-/* 585 */
+/* 581 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseFlatten = __webpack_require__(11),
     baseRest = __webpack_require__(1),
-    baseUniq = __webpack_require__(45),
-    isArrayLikeObject = __webpack_require__(14),
+    baseUniq = __webpack_require__(46),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -58869,10 +57435,10 @@ module.exports = unionWith;
 
 
 /***/ }),
-/* 586 */
+/* 582 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUniq = __webpack_require__(45);
+var baseUniq = __webpack_require__(46);
 
 /**
  * Creates a duplicate-free version of an array, using
@@ -58900,11 +57466,11 @@ module.exports = uniq;
 
 
 /***/ }),
-/* 587 */
+/* 583 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseIteratee = __webpack_require__(0),
-    baseUniq = __webpack_require__(45);
+    baseUniq = __webpack_require__(46);
 
 /**
  * This method is like `_.uniq` except that it accepts `iteratee` which is
@@ -58937,10 +57503,10 @@ module.exports = uniqBy;
 
 
 /***/ }),
-/* 588 */
+/* 584 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUniq = __webpack_require__(45);
+var baseUniq = __webpack_require__(46);
 
 /**
  * This method is like `_.uniq` except that it accepts `comparator` which
@@ -58971,10 +57537,10 @@ module.exports = uniqWith;
 
 
 /***/ }),
-/* 589 */
+/* 585 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toString = __webpack_require__(145);
+var toString = __webpack_require__(143);
 
 /** Used to generate unique IDs. */
 var idCounter = 0;
@@ -59005,10 +57571,10 @@ module.exports = uniqueId;
 
 
 /***/ }),
-/* 590 */
+/* 586 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUnset = __webpack_require__(124);
+var baseUnset = __webpack_require__(122);
 
 /**
  * Removes the property at `path` of `object`.
@@ -59045,10 +57611,10 @@ module.exports = unset;
 
 
 /***/ }),
-/* 591 */
+/* 587 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUpdate = __webpack_require__(197),
+var baseUpdate = __webpack_require__(196),
     castFunction = __webpack_require__(24);
 
 /**
@@ -59086,10 +57652,10 @@ module.exports = update;
 
 
 /***/ }),
-/* 592 */
+/* 588 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseUpdate = __webpack_require__(197),
+var baseUpdate = __webpack_require__(196),
     castFunction = __webpack_require__(24);
 
 /**
@@ -59125,11 +57691,11 @@ module.exports = updateWith;
 
 
 /***/ }),
-/* 593 */
+/* 589 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var baseValues = __webpack_require__(198),
-    keysIn = __webpack_require__(15);
+var baseValues = __webpack_require__(197),
+    keysIn = __webpack_require__(14);
 
 /**
  * Creates an array of the own and inherited enumerable string keyed property
@@ -59163,12 +57729,12 @@ module.exports = valuesIn;
 
 
 /***/ }),
-/* 594 */
+/* 590 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseDifference = __webpack_require__(60),
     baseRest = __webpack_require__(1),
-    isArrayLikeObject = __webpack_require__(14);
+    isArrayLikeObject = __webpack_require__(15);
 
 /**
  * Creates an array excluding all given values using
@@ -59200,11 +57766,11 @@ module.exports = without;
 
 
 /***/ }),
-/* 595 */
+/* 591 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var castFunction = __webpack_require__(24),
-    partial = __webpack_require__(253);
+    partial = __webpack_require__(252);
 
 /**
  * Creates a function that provides `value` to `wrapper` as its first
@@ -59236,15 +57802,15 @@ module.exports = wrap;
 
 
 /***/ }),
-/* 596 */
+/* 592 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var LazyWrapper = __webpack_require__(107),
-    LodashWrapper = __webpack_require__(108),
-    baseLodash = __webpack_require__(117),
-    isArray = __webpack_require__(3),
+var LazyWrapper = __webpack_require__(105),
+    LodashWrapper = __webpack_require__(106),
+    baseLodash = __webpack_require__(115),
+    isArray = __webpack_require__(2),
     isObjectLike = __webpack_require__(17),
-    wrapperClone = __webpack_require__(431);
+    wrapperClone = __webpack_require__(427);
 
 /** Used for built-in method references. */
 var objectProto = Object.prototype;
@@ -59389,13 +57955,13 @@ module.exports = lodash;
 
 
 /***/ }),
-/* 597 */
+/* 593 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
     baseRest = __webpack_require__(1),
-    baseXor = __webpack_require__(125),
-    isArrayLikeObject = __webpack_require__(14);
+    baseXor = __webpack_require__(123),
+    isArrayLikeObject = __webpack_require__(15);
 
 /**
  * Creates an array of unique values that is the
@@ -59423,14 +57989,14 @@ module.exports = xor;
 
 
 /***/ }),
-/* 598 */
+/* 594 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
     baseIteratee = __webpack_require__(0),
     baseRest = __webpack_require__(1),
-    baseXor = __webpack_require__(125),
-    isArrayLikeObject = __webpack_require__(14),
+    baseXor = __webpack_require__(123),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -59468,13 +58034,13 @@ module.exports = xorBy;
 
 
 /***/ }),
-/* 599 */
+/* 595 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var arrayFilter = __webpack_require__(35),
     baseRest = __webpack_require__(1),
-    baseXor = __webpack_require__(125),
-    isArrayLikeObject = __webpack_require__(14),
+    baseXor = __webpack_require__(123),
+    isArrayLikeObject = __webpack_require__(15),
     last = __webpack_require__(23);
 
 /**
@@ -59508,11 +58074,11 @@ module.exports = xorWith;
 
 
 /***/ }),
-/* 600 */
+/* 596 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
-    unzip = __webpack_require__(146);
+    unzip = __webpack_require__(144);
 
 /**
  * Creates an array of grouped elements, the first of which contains the
@@ -59536,11 +58102,11 @@ module.exports = zip;
 
 
 /***/ }),
-/* 601 */
+/* 597 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var assignValue = __webpack_require__(58),
-    baseZipObject = __webpack_require__(199);
+    baseZipObject = __webpack_require__(198);
 
 /**
  * This method is like `_.fromPairs` except that it accepts two arrays,
@@ -59566,11 +58132,11 @@ module.exports = zipObject;
 
 
 /***/ }),
-/* 602 */
+/* 598 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseSet = __webpack_require__(61),
-    baseZipObject = __webpack_require__(199);
+    baseZipObject = __webpack_require__(198);
 
 /**
  * This method is like `_.zipObject` except that it supports property paths.
@@ -59595,11 +58161,11 @@ module.exports = zipObjectDeep;
 
 
 /***/ }),
-/* 603 */
+/* 599 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var baseRest = __webpack_require__(1),
-    unzipWith = __webpack_require__(260);
+    unzipWith = __webpack_require__(259);
 
 /**
  * This method is like `_.zip` except that it accepts `iteratee` to specify
@@ -59633,7 +58199,7 @@ module.exports = zipWith;
 
 
 /***/ }),
-/* 604 */
+/* 600 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -59730,7 +58296,7 @@ module.exports = shouldUseNative() ? Object.assign : function (target, source) {
 
 
 /***/ }),
-/* 605 */
+/* 601 */
 /***/ (function(module, exports) {
 
 var EMPTY_ARRAY_BUFFER = new ArrayBuffer(0);
@@ -59855,11 +58421,11 @@ module.exports = Buffer;
 
 
 /***/ }),
-/* 606 */
+/* 602 */
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var Texture = __webpack_require__(264);
+var Texture = __webpack_require__(263);
 
 /**
  * Helper class to create a webGL Framebuffer
@@ -60087,15 +58653,15 @@ module.exports = Framebuffer;
 
 
 /***/ }),
-/* 607 */
+/* 603 */
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var compileProgram = __webpack_require__(266),
-	extractAttributes = __webpack_require__(268),
-	extractUniforms = __webpack_require__(269),
-	setPrecision = __webpack_require__(272),
-	generateUniformAccessObject = __webpack_require__(270);
+var compileProgram = __webpack_require__(265),
+	extractAttributes = __webpack_require__(267),
+	extractUniforms = __webpack_require__(268),
+	setPrecision = __webpack_require__(271),
+	generateUniformAccessObject = __webpack_require__(269);
 
 /**
  * Helper class to create a webGL Shader
@@ -60187,12 +58753,12 @@ module.exports = Shader;
 
 
 /***/ }),
-/* 608 */
+/* 604 */
 /***/ (function(module, exports, __webpack_require__) {
 
 
 // state object//
-var setVertexAttribArrays = __webpack_require__( 265 );
+var setVertexAttribArrays = __webpack_require__( 264 );
 
 /**
  * Helper class to work with WebGL VertexArrayObjects (vaos)
@@ -60459,7 +59025,7 @@ VertexArrayObject.prototype.getSize = function()
 
 
 /***/ }),
-/* 609 */
+/* 605 */
 /***/ (function(module, exports) {
 
 
@@ -60491,22 +59057,22 @@ module.exports = createContext;
 
 
 /***/ }),
-/* 610 */
+/* 606 */
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = {
-    compileProgram: __webpack_require__(266),
-    defaultValue: __webpack_require__(267),
-    extractAttributes: __webpack_require__(268),
-    extractUniforms: __webpack_require__(269),
-    generateUniformAccessObject: __webpack_require__(270),
-    setPrecision: __webpack_require__(272),
-    mapSize: __webpack_require__(271),
-    mapType: __webpack_require__(147)
+    compileProgram: __webpack_require__(265),
+    defaultValue: __webpack_require__(266),
+    extractAttributes: __webpack_require__(267),
+    extractUniforms: __webpack_require__(268),
+    generateUniformAccessObject: __webpack_require__(269),
+    setPrecision: __webpack_require__(271),
+    mapSize: __webpack_require__(270),
+    mapType: __webpack_require__(145)
 };
 
 /***/ }),
-/* 611 */
+/* 607 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -60518,11 +59084,11 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _ismobilejs = __webpack_require__(106);
+var _ismobilejs = __webpack_require__(104);
 
 var _ismobilejs2 = _interopRequireDefault(_ismobilejs);
 
-var _accessibleTarget = __webpack_require__(273);
+var _accessibleTarget = __webpack_require__(272);
 
 var _accessibleTarget2 = _interopRequireDefault(_accessibleTarget);
 
@@ -61040,7 +59606,7 @@ core.CanvasRenderer.registerPlugin('accessibility', AccessibilityManager);
 //# sourceMappingURL=AccessibilityManager.js.map
 
 /***/ }),
-/* 612 */
+/* 608 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -61048,7 +59614,7 @@ core.CanvasRenderer.registerPlugin('accessibility', AccessibilityManager);
 
 exports.__esModule = true;
 
-var _accessibleTarget = __webpack_require__(273);
+var _accessibleTarget = __webpack_require__(272);
 
 Object.defineProperty(exports, 'accessibleTarget', {
   enumerable: true,
@@ -61057,7 +59623,7 @@ Object.defineProperty(exports, 'accessibleTarget', {
   }
 });
 
-var _AccessibilityManager = __webpack_require__(611);
+var _AccessibilityManager = __webpack_require__(607);
 
 Object.defineProperty(exports, 'AccessibilityManager', {
   enumerable: true,
@@ -61070,7 +59636,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 613 */
+/* 609 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -61082,7 +59648,7 @@ var _Container2 = __webpack_require__(66);
 
 var _Container3 = _interopRequireDefault(_Container2);
 
-var _RenderTexture = __webpack_require__(154);
+var _RenderTexture = __webpack_require__(152);
 
 var _RenderTexture2 = _interopRequireDefault(_RenderTexture);
 
@@ -61090,11 +59656,11 @@ var _Texture = __webpack_require__(42);
 
 var _Texture2 = _interopRequireDefault(_Texture);
 
-var _GraphicsData = __webpack_require__(279);
+var _GraphicsData = __webpack_require__(278);
 
 var _GraphicsData2 = _interopRequireDefault(_GraphicsData);
 
-var _Sprite = __webpack_require__(153);
+var _Sprite = __webpack_require__(151);
 
 var _Sprite2 = _interopRequireDefault(_Sprite);
 
@@ -61102,13 +59668,13 @@ var _math = __webpack_require__(10);
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _Bounds = __webpack_require__(148);
+var _Bounds = __webpack_require__(146);
 
 var _Bounds2 = _interopRequireDefault(_Bounds);
 
-var _bezierCurveTo2 = __webpack_require__(615);
+var _bezierCurveTo2 = __webpack_require__(611);
 
 var _bezierCurveTo3 = _interopRequireDefault(_bezierCurveTo2);
 
@@ -62460,7 +61026,7 @@ Graphics.CURVES = {
 //# sourceMappingURL=Graphics.js.map
 
 /***/ }),
-/* 614 */
+/* 610 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62472,7 +61038,7 @@ var _CanvasRenderer = __webpack_require__(67);
 
 var _CanvasRenderer2 = _interopRequireDefault(_CanvasRenderer);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -62784,7 +61350,7 @@ _CanvasRenderer2.default.registerPlugin('graphics', CanvasGraphicsRenderer);
 //# sourceMappingURL=CanvasGraphicsRenderer.js.map
 
 /***/ }),
-/* 615 */
+/* 611 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62839,7 +61405,7 @@ function bezierCurveTo(fromX, fromY, cpX, cpY, cpX2, cpY2, toX, toY, n) {
 //# sourceMappingURL=bezierCurveTo.js.map
 
 /***/ }),
-/* 616 */
+/* 612 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -62849,37 +61415,37 @@ exports.__esModule = true;
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _ObjectRenderer2 = __webpack_require__(96);
+var _ObjectRenderer2 = __webpack_require__(97);
 
 var _ObjectRenderer3 = _interopRequireDefault(_ObjectRenderer2);
 
-var _WebGLRenderer = __webpack_require__(95);
+var _WebGLRenderer = __webpack_require__(96);
 
 var _WebGLRenderer2 = _interopRequireDefault(_WebGLRenderer);
 
-var _WebGLGraphicsData = __webpack_require__(617);
+var _WebGLGraphicsData = __webpack_require__(613);
 
 var _WebGLGraphicsData2 = _interopRequireDefault(_WebGLGraphicsData);
 
-var _PrimitiveShader = __webpack_require__(618);
+var _PrimitiveShader = __webpack_require__(614);
 
 var _PrimitiveShader2 = _interopRequireDefault(_PrimitiveShader);
 
-var _buildPoly = __webpack_require__(620);
+var _buildPoly = __webpack_require__(616);
 
 var _buildPoly2 = _interopRequireDefault(_buildPoly);
 
-var _buildRectangle = __webpack_require__(621);
+var _buildRectangle = __webpack_require__(617);
 
 var _buildRectangle2 = _interopRequireDefault(_buildRectangle);
 
-var _buildRoundedRectangle = __webpack_require__(622);
+var _buildRoundedRectangle = __webpack_require__(618);
 
 var _buildRoundedRectangle2 = _interopRequireDefault(_buildRoundedRectangle);
 
-var _buildCircle = __webpack_require__(619);
+var _buildCircle = __webpack_require__(615);
 
 var _buildCircle2 = _interopRequireDefault(_buildCircle);
 
@@ -63109,7 +61675,7 @@ _WebGLRenderer2.default.registerPlugin('graphics', GraphicsRenderer);
 //# sourceMappingURL=GraphicsRenderer.js.map
 
 /***/ }),
-/* 617 */
+/* 613 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63257,7 +61823,7 @@ exports.default = WebGLGraphicsData;
 //# sourceMappingURL=WebGLGraphicsData.js.map
 
 /***/ }),
-/* 618 */
+/* 614 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63307,7 +61873,7 @@ exports.default = PrimitiveShader;
 //# sourceMappingURL=PrimitiveShader.js.map
 
 /***/ }),
-/* 619 */
+/* 615 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63316,11 +61882,11 @@ exports.default = PrimitiveShader;
 exports.__esModule = true;
 exports.default = buildCircle;
 
-var _buildLine = __webpack_require__(94);
+var _buildLine = __webpack_require__(95);
 
 var _buildLine2 = _interopRequireDefault(_buildLine);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _utils = __webpack_require__(5);
 
@@ -63407,7 +61973,7 @@ function buildCircle(graphicsData, webGLData, webGLDataNativeLines) {
 //# sourceMappingURL=buildCircle.js.map
 
 /***/ }),
-/* 620 */
+/* 616 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63416,13 +61982,13 @@ function buildCircle(graphicsData, webGLData, webGLDataNativeLines) {
 exports.__esModule = true;
 exports.default = buildPoly;
 
-var _buildLine = __webpack_require__(94);
+var _buildLine = __webpack_require__(95);
 
 var _buildLine2 = _interopRequireDefault(_buildLine);
 
 var _utils = __webpack_require__(5);
 
-var _earcut = __webpack_require__(104);
+var _earcut = __webpack_require__(102);
 
 var _earcut2 = _interopRequireDefault(_earcut);
 
@@ -63498,7 +62064,7 @@ function buildPoly(graphicsData, webGLData, webGLDataNativeLines) {
 //# sourceMappingURL=buildPoly.js.map
 
 /***/ }),
-/* 621 */
+/* 617 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63507,7 +62073,7 @@ function buildPoly(graphicsData, webGLData, webGLDataNativeLines) {
 exports.__esModule = true;
 exports.default = buildRectangle;
 
-var _buildLine = __webpack_require__(94);
+var _buildLine = __webpack_require__(95);
 
 var _buildLine2 = _interopRequireDefault(_buildLine);
 
@@ -63579,7 +62145,7 @@ function buildRectangle(graphicsData, webGLData, webGLDataNativeLines) {
 //# sourceMappingURL=buildRectangle.js.map
 
 /***/ }),
-/* 622 */
+/* 618 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63588,11 +62154,11 @@ function buildRectangle(graphicsData, webGLData, webGLDataNativeLines) {
 exports.__esModule = true;
 exports.default = buildRoundedRectangle;
 
-var _earcut = __webpack_require__(104);
+var _earcut = __webpack_require__(102);
 
 var _earcut2 = _interopRequireDefault(_earcut);
 
-var _buildLine = __webpack_require__(94);
+var _buildLine = __webpack_require__(95);
 
 var _buildLine2 = _interopRequireDefault(_buildLine);
 
@@ -63740,7 +62306,7 @@ function quadraticBezierCurve(fromX, fromY, cpX, cpY, toX, toY) {
 //# sourceMappingURL=buildRoundedRectangle.js.map
 
 /***/ }),
-/* 623 */
+/* 619 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63748,11 +62314,11 @@ function quadraticBezierCurve(fromX, fromY, cpX, cpY, toX, toY) {
 
 exports.__esModule = true;
 
-var _Rectangle = __webpack_require__(152);
+var _Rectangle = __webpack_require__(150);
 
 var _Rectangle2 = _interopRequireDefault(_Rectangle);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -63859,7 +62425,7 @@ exports.default = Circle;
 //# sourceMappingURL=Circle.js.map
 
 /***/ }),
-/* 624 */
+/* 620 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63867,11 +62433,11 @@ exports.default = Circle;
 
 exports.__esModule = true;
 
-var _Rectangle = __webpack_require__(152);
+var _Rectangle = __webpack_require__(150);
 
 var _Rectangle2 = _interopRequireDefault(_Rectangle);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -63986,7 +62552,7 @@ exports.default = Ellipse;
 //# sourceMappingURL=Ellipse.js.map
 
 /***/ }),
-/* 625 */
+/* 621 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -63994,11 +62560,11 @@ exports.default = Ellipse;
 
 exports.__esModule = true;
 
-var _Point = __webpack_require__(151);
+var _Point = __webpack_require__(149);
 
 var _Point2 = _interopRequireDefault(_Point);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
 
@@ -64122,7 +62688,7 @@ exports.default = Polygon;
 //# sourceMappingURL=Polygon.js.map
 
 /***/ }),
-/* 626 */
+/* 622 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64130,7 +62696,7 @@ exports.default = Polygon;
 
 exports.__esModule = true;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
@@ -64260,7 +62826,7 @@ exports.default = RoundedRectangle;
 //# sourceMappingURL=RoundedRectangle.js.map
 
 /***/ }),
-/* 627 */
+/* 623 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64268,7 +62834,7 @@ exports.default = RoundedRectangle;
 
 exports.__esModule = true;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
 
@@ -64465,7 +63031,7 @@ exports.default = CanvasMaskManager;
 //# sourceMappingURL=CanvasMaskManager.js.map
 
 /***/ }),
-/* 628 */
+/* 624 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64474,9 +63040,9 @@ exports.default = CanvasMaskManager;
 exports.__esModule = true;
 exports.default = mapCanvasBlendModesToPixi;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _canUseNewCanvasBlendModes = __webpack_require__(284);
+var _canUseNewCanvasBlendModes = __webpack_require__(283);
 
 var _canUseNewCanvasBlendModes2 = _interopRequireDefault(_canUseNewCanvasBlendModes);
 
@@ -64542,7 +63108,7 @@ function mapCanvasBlendModesToPixi() {
 //# sourceMappingURL=mapCanvasBlendModesToPixi.js.map
 
 /***/ }),
-/* 629 */
+/* 625 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64550,7 +63116,7 @@ function mapCanvasBlendModesToPixi() {
 
 exports.__esModule = true;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
@@ -64667,7 +63233,7 @@ exports.default = TextureGarbageCollector;
 //# sourceMappingURL=TextureGarbageCollector.js.map
 
 /***/ }),
-/* 630 */
+/* 626 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64677,9 +63243,9 @@ exports.__esModule = true;
 
 var _pixiGlCore = __webpack_require__(18);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _RenderTarget = __webpack_require__(97);
+var _RenderTarget = __webpack_require__(98);
 
 var _RenderTarget2 = _interopRequireDefault(_RenderTarget);
 
@@ -64938,7 +63504,7 @@ exports.default = TextureManager;
 //# sourceMappingURL=TextureManager.js.map
 
 /***/ }),
-/* 631 */
+/* 627 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -64946,7 +63512,7 @@ exports.default = TextureManager;
 
 exports.__esModule = true;
 
-var _mapWebGLBlendModesToPixi = __webpack_require__(638);
+var _mapWebGLBlendModesToPixi = __webpack_require__(634);
 
 var _mapWebGLBlendModesToPixi2 = _interopRequireDefault(_mapWebGLBlendModesToPixi);
 
@@ -65223,7 +63789,7 @@ exports.default = WebGLState;
 //# sourceMappingURL=WebGLState.js.map
 
 /***/ }),
-/* 632 */
+/* 628 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65290,7 +63856,7 @@ function extractUniformsFromString(string) {
 //# sourceMappingURL=extractUniformsFromSrc.js.map
 
 /***/ }),
-/* 633 */
+/* 629 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65355,7 +63921,7 @@ function calculateSpriteMatrix(outputMatrix, filterArea, textureSize, sprite) {
 //# sourceMappingURL=filterTransforms.js.map
 
 /***/ }),
-/* 634 */
+/* 630 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -65367,11 +63933,11 @@ var _WebGLManager2 = __webpack_require__(68);
 
 var _WebGLManager3 = _interopRequireDefault(_WebGLManager2);
 
-var _RenderTarget = __webpack_require__(97);
+var _RenderTarget = __webpack_require__(98);
 
 var _RenderTarget2 = _interopRequireDefault(_RenderTarget);
 
-var _Quad = __webpack_require__(287);
+var _Quad = __webpack_require__(286);
 
 var _Quad2 = _interopRequireDefault(_Quad);
 
@@ -65381,11 +63947,11 @@ var _Shader = __webpack_require__(65);
 
 var _Shader2 = _interopRequireDefault(_Shader);
 
-var _filterTransforms = __webpack_require__(633);
+var _filterTransforms = __webpack_require__(629);
 
 var filterTransforms = _interopRequireWildcard(_filterTransforms);
 
-var _bitTwiddle = __webpack_require__(103);
+var _bitTwiddle = __webpack_require__(101);
 
 var _bitTwiddle2 = _interopRequireDefault(_bitTwiddle);
 
@@ -66014,7 +64580,7 @@ exports.default = FilterManager;
 //# sourceMappingURL=FilterManager.js.map
 
 /***/ }),
-/* 635 */
+/* 631 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66026,7 +64592,7 @@ var _WebGLManager2 = __webpack_require__(68);
 
 var _WebGLManager3 = _interopRequireDefault(_WebGLManager2);
 
-var _SpriteMaskFilter = __webpack_require__(286);
+var _SpriteMaskFilter = __webpack_require__(285);
 
 var _SpriteMaskFilter2 = _interopRequireDefault(_SpriteMaskFilter);
 
@@ -66230,7 +64796,7 @@ exports.default = MaskManager;
 //# sourceMappingURL=MaskManager.js.map
 
 /***/ }),
-/* 636 */
+/* 632 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66388,7 +64954,7 @@ exports.default = StencilManager;
 //# sourceMappingURL=StencilManager.js.map
 
 /***/ }),
-/* 637 */
+/* 633 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66468,7 +65034,7 @@ function generateIfTestSrc(maxIfs) {
 //# sourceMappingURL=checkMaxIfStatmentsInShader.js.map
 
 /***/ }),
-/* 638 */
+/* 634 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66477,7 +65043,7 @@ function generateIfTestSrc(maxIfs) {
 exports.__esModule = true;
 exports.default = mapWebGLBlendModesToPixi;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 /**
  * Maps gl blend combinations to WebGL.
@@ -66522,7 +65088,7 @@ function mapWebGLBlendModesToPixi(gl) {
 //# sourceMappingURL=mapWebGLBlendModesToPixi.js.map
 
 /***/ }),
-/* 639 */
+/* 635 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66531,7 +65097,7 @@ function mapWebGLBlendModesToPixi(gl) {
 exports.__esModule = true;
 exports.default = mapWebGLDrawModesToPixi;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 /**
  * Generic Mask Stack data structure.
@@ -66559,7 +65125,7 @@ function mapWebGLDrawModesToPixi(gl) {
 //# sourceMappingURL=mapWebGLDrawModesToPixi.js.map
 
 /***/ }),
-/* 640 */
+/* 636 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66580,7 +65146,7 @@ function validateContext(gl) {
 //# sourceMappingURL=validateContext.js.map
 
 /***/ }),
-/* 641 */
+/* 637 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66592,11 +65158,11 @@ var _CanvasRenderer = __webpack_require__(67);
 
 var _CanvasRenderer2 = _interopRequireDefault(_CanvasRenderer);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _math = __webpack_require__(10);
 
-var _CanvasTinter = __webpack_require__(98);
+var _CanvasTinter = __webpack_require__(99);
 
 var _CanvasTinter2 = _interopRequireDefault(_CanvasTinter);
 
@@ -66738,7 +65304,7 @@ _CanvasRenderer2.default.registerPlugin('sprite', CanvasSpriteRenderer);
 //# sourceMappingURL=CanvasSpriteRenderer.js.map
 
 /***/ }),
-/* 642 */
+/* 638 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66796,7 +65362,7 @@ exports.default = Buffer;
 //# sourceMappingURL=BatchBuffer.js.map
 
 /***/ }),
-/* 643 */
+/* 639 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -66804,27 +65370,27 @@ exports.default = Buffer;
 
 exports.__esModule = true;
 
-var _ObjectRenderer2 = __webpack_require__(96);
+var _ObjectRenderer2 = __webpack_require__(97);
 
 var _ObjectRenderer3 = _interopRequireDefault(_ObjectRenderer2);
 
-var _WebGLRenderer = __webpack_require__(95);
+var _WebGLRenderer = __webpack_require__(96);
 
 var _WebGLRenderer2 = _interopRequireDefault(_WebGLRenderer);
 
-var _createIndicesForQuads = __webpack_require__(156);
+var _createIndicesForQuads = __webpack_require__(154);
 
 var _createIndicesForQuads2 = _interopRequireDefault(_createIndicesForQuads);
 
-var _generateMultiTextureShader = __webpack_require__(644);
+var _generateMultiTextureShader = __webpack_require__(640);
 
 var _generateMultiTextureShader2 = _interopRequireDefault(_generateMultiTextureShader);
 
-var _checkMaxIfStatmentsInShader = __webpack_require__(637);
+var _checkMaxIfStatmentsInShader = __webpack_require__(633);
 
 var _checkMaxIfStatmentsInShader2 = _interopRequireDefault(_checkMaxIfStatmentsInShader);
 
-var _BatchBuffer = __webpack_require__(642);
+var _BatchBuffer = __webpack_require__(638);
 
 var _BatchBuffer2 = _interopRequireDefault(_BatchBuffer);
 
@@ -66838,7 +65404,7 @@ var _pixiGlCore = __webpack_require__(18);
 
 var _pixiGlCore2 = _interopRequireDefault(_pixiGlCore);
 
-var _bitTwiddle = __webpack_require__(103);
+var _bitTwiddle = __webpack_require__(101);
 
 var _bitTwiddle2 = _interopRequireDefault(_bitTwiddle);
 
@@ -67354,7 +65920,7 @@ _WebGLRenderer2.default.registerPlugin('sprite', SpriteRenderer);
 //# sourceMappingURL=SpriteRenderer.js.map
 
 /***/ }),
-/* 644 */
+/* 640 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -67422,7 +65988,7 @@ function generateSampleSrc(maxTextures) {
 //# sourceMappingURL=generateMultiTextureShader.js.map
 
 /***/ }),
-/* 645 */
+/* 641 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -67432,7 +65998,7 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _Sprite2 = __webpack_require__(153);
+var _Sprite2 = __webpack_require__(151);
 
 var _Sprite3 = _interopRequireDefault(_Sprite2);
 
@@ -67444,21 +66010,21 @@ var _math = __webpack_require__(10);
 
 var _utils = __webpack_require__(5);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _settings = __webpack_require__(8);
 
 var _settings2 = _interopRequireDefault(_settings);
 
-var _TextStyle = __webpack_require__(289);
+var _TextStyle = __webpack_require__(288);
 
 var _TextStyle2 = _interopRequireDefault(_TextStyle);
 
-var _TextMetrics = __webpack_require__(288);
+var _TextMetrics = __webpack_require__(287);
 
 var _TextMetrics2 = _interopRequireDefault(_TextMetrics);
 
-var _trimCanvas = __webpack_require__(654);
+var _trimCanvas = __webpack_require__(650);
 
 var _trimCanvas2 = _interopRequireDefault(_trimCanvas);
 
@@ -68089,7 +66655,7 @@ exports.default = Text;
 //# sourceMappingURL=Text.js.map
 
 /***/ }),
-/* 646 */
+/* 642 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -68423,7 +66989,7 @@ exports.default = Spritesheet;
 //# sourceMappingURL=Spritesheet.js.map
 
 /***/ }),
-/* 647 */
+/* 643 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -68437,9 +67003,9 @@ var _settings = __webpack_require__(8);
 
 var _settings2 = _interopRequireDefault(_settings);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
-var _TickerListener = __webpack_require__(648);
+var _TickerListener = __webpack_require__(644);
 
 var _TickerListener2 = _interopRequireDefault(_TickerListener);
 
@@ -68901,7 +67467,7 @@ exports.default = Ticker;
 //# sourceMappingURL=Ticker.js.map
 
 /***/ }),
-/* 648 */
+/* 644 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69080,7 +67646,7 @@ exports.default = TickerListener;
 //# sourceMappingURL=TickerListener.js.map
 
 /***/ }),
-/* 649 */
+/* 645 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69099,7 +67665,7 @@ function canUploadSameBuffer() {
 //# sourceMappingURL=canUploadSameBuffer.js.map
 
 /***/ }),
-/* 650 */
+/* 646 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69108,7 +67674,7 @@ function canUploadSameBuffer() {
 exports.__esModule = true;
 exports.default = mapPremultipliedBlendModes;
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 /**
  * Corrects PixiJS blend, takes premultiplied alpha into account
@@ -69147,7 +67713,7 @@ function mapPremultipliedBlendModes() {
 //# sourceMappingURL=mapPremultipliedBlendModes.js.map
 
 /***/ }),
-/* 651 */
+/* 647 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69156,7 +67722,7 @@ function mapPremultipliedBlendModes() {
 exports.__esModule = true;
 exports.default = maxRecommendedTextures;
 
-var _ismobilejs = __webpack_require__(106);
+var _ismobilejs = __webpack_require__(104);
 
 var _ismobilejs2 = _interopRequireDefault(_ismobilejs);
 
@@ -69174,7 +67740,7 @@ function maxRecommendedTextures(max) {
 //# sourceMappingURL=maxRecommendedTextures.js.map
 
 /***/ }),
-/* 652 */
+/* 648 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69241,7 +67807,7 @@ function performMixins() {
 //# sourceMappingURL=mixin.js.map
 
 /***/ }),
-/* 653 */
+/* 649 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69312,7 +67878,7 @@ exports.default = {
 //# sourceMappingURL=pluginTarget.js.map
 
 /***/ }),
-/* 654 */
+/* 650 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -69395,7 +67961,7 @@ function trimCanvas(canvas) {
 //# sourceMappingURL=trimCanvas.js.map
 
 /***/ }),
-/* 655 */
+/* 651 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70556,7 +69122,7 @@ function deprecation(core) {
 //# sourceMappingURL=deprecation.js.map
 
 /***/ }),
-/* 656 */
+/* 652 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70741,7 +69307,7 @@ core.CanvasRenderer.registerPlugin('extract', CanvasExtract);
 //# sourceMappingURL=CanvasExtract.js.map
 
 /***/ }),
-/* 657 */
+/* 653 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -70749,7 +69315,7 @@ core.CanvasRenderer.registerPlugin('extract', CanvasExtract);
 
 exports.__esModule = true;
 
-var _WebGLExtract = __webpack_require__(658);
+var _WebGLExtract = __webpack_require__(654);
 
 Object.defineProperty(exports, 'webgl', {
   enumerable: true,
@@ -70758,7 +69324,7 @@ Object.defineProperty(exports, 'webgl', {
   }
 });
 
-var _CanvasExtract = __webpack_require__(656);
+var _CanvasExtract = __webpack_require__(652);
 
 Object.defineProperty(exports, 'canvas', {
   enumerable: true,
@@ -70771,7 +69337,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 658 */
+/* 654 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71011,7 +69577,7 @@ core.WebGLRenderer.registerPlugin('extract', WebGLExtract);
 //# sourceMappingURL=WebGLExtract.js.map
 
 /***/ }),
-/* 659 */
+/* 655 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71456,7 +70022,7 @@ exports.default = AnimatedSprite;
 //# sourceMappingURL=AnimatedSprite.js.map
 
 /***/ }),
-/* 660 */
+/* 656 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -71470,7 +70036,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _ObservablePoint = __webpack_require__(281);
+var _ObservablePoint = __webpack_require__(280);
 
 var _ObservablePoint2 = _interopRequireDefault(_ObservablePoint);
 
@@ -72106,7 +70672,7 @@ BitmapText.fonts = {};
 //# sourceMappingURL=BitmapText.js.map
 
 /***/ }),
-/* 661 */
+/* 657 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72120,7 +70686,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _CanvasTinter = __webpack_require__(98);
+var _CanvasTinter = __webpack_require__(99);
 
 var _CanvasTinter2 = _interopRequireDefault(_CanvasTinter);
 
@@ -72575,7 +71141,7 @@ exports.default = TilingSprite;
 //# sourceMappingURL=TilingSprite.js.map
 
 /***/ }),
-/* 662 */
+/* 658 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -72993,7 +71559,7 @@ DisplayObject.prototype._cacheAsBitmapDestroy = function _cacheAsBitmapDestroy(o
 //# sourceMappingURL=cacheAsBitmap.js.map
 
 /***/ }),
-/* 663 */
+/* 659 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73033,7 +71599,7 @@ core.Container.prototype.getChildByName = function getChildByName(name) {
 //# sourceMappingURL=getChildByName.js.map
 
 /***/ }),
-/* 664 */
+/* 660 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73072,7 +71638,7 @@ core.DisplayObject.prototype.getGlobalPosition = function getGlobalPosition() {
 //# sourceMappingURL=getGlobalPosition.js.map
 
 /***/ }),
-/* 665 */
+/* 661 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73084,7 +71650,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _const = __webpack_require__(2);
+var _const = __webpack_require__(3);
 
 var _path = __webpack_require__(28);
 
@@ -73239,7 +71805,7 @@ core.WebGLRenderer.registerPlugin('tilingSprite', TilingSpriteRenderer);
 //# sourceMappingURL=TilingSpriteRenderer.js.map
 
 /***/ }),
-/* 666 */
+/* 662 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73328,7 +71894,7 @@ exports.default = AlphaFilter;
 //# sourceMappingURL=AlphaFilter.js.map
 
 /***/ }),
-/* 667 */
+/* 663 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -73342,11 +71908,11 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _BlurXFilter = __webpack_require__(296);
+var _BlurXFilter = __webpack_require__(295);
 
 var _BlurXFilter2 = _interopRequireDefault(_BlurXFilter);
 
-var _BlurYFilter = __webpack_require__(297);
+var _BlurYFilter = __webpack_require__(296);
 
 var _BlurYFilter2 = _interopRequireDefault(_BlurYFilter);
 
@@ -73507,7 +72073,7 @@ exports.default = BlurFilter;
 //# sourceMappingURL=BlurFilter.js.map
 
 /***/ }),
-/* 668 */
+/* 664 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74063,7 +72629,7 @@ ColorMatrixFilter.prototype.grayscale = ColorMatrixFilter.prototype.greyscale;
 //# sourceMappingURL=ColorMatrixFilter.js.map
 
 /***/ }),
-/* 669 */
+/* 665 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74176,7 +72742,7 @@ exports.default = DisplacementFilter;
 //# sourceMappingURL=DisplacementFilter.js.map
 
 /***/ }),
-/* 670 */
+/* 666 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74235,7 +72801,7 @@ exports.default = FXAAFilter;
 //# sourceMappingURL=FXAAFilter.js.map
 
 /***/ }),
-/* 671 */
+/* 667 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74243,7 +72809,7 @@ exports.default = FXAAFilter;
 
 exports.__esModule = true;
 
-var _FXAAFilter = __webpack_require__(670);
+var _FXAAFilter = __webpack_require__(666);
 
 Object.defineProperty(exports, 'FXAAFilter', {
   enumerable: true,
@@ -74252,7 +72818,7 @@ Object.defineProperty(exports, 'FXAAFilter', {
   }
 });
 
-var _NoiseFilter = __webpack_require__(672);
+var _NoiseFilter = __webpack_require__(668);
 
 Object.defineProperty(exports, 'NoiseFilter', {
   enumerable: true,
@@ -74261,7 +72827,7 @@ Object.defineProperty(exports, 'NoiseFilter', {
   }
 });
 
-var _DisplacementFilter = __webpack_require__(669);
+var _DisplacementFilter = __webpack_require__(665);
 
 Object.defineProperty(exports, 'DisplacementFilter', {
   enumerable: true,
@@ -74270,7 +72836,7 @@ Object.defineProperty(exports, 'DisplacementFilter', {
   }
 });
 
-var _BlurFilter = __webpack_require__(667);
+var _BlurFilter = __webpack_require__(663);
 
 Object.defineProperty(exports, 'BlurFilter', {
   enumerable: true,
@@ -74279,7 +72845,7 @@ Object.defineProperty(exports, 'BlurFilter', {
   }
 });
 
-var _BlurXFilter = __webpack_require__(296);
+var _BlurXFilter = __webpack_require__(295);
 
 Object.defineProperty(exports, 'BlurXFilter', {
   enumerable: true,
@@ -74288,7 +72854,7 @@ Object.defineProperty(exports, 'BlurXFilter', {
   }
 });
 
-var _BlurYFilter = __webpack_require__(297);
+var _BlurYFilter = __webpack_require__(296);
 
 Object.defineProperty(exports, 'BlurYFilter', {
   enumerable: true,
@@ -74297,7 +72863,7 @@ Object.defineProperty(exports, 'BlurYFilter', {
   }
 });
 
-var _ColorMatrixFilter = __webpack_require__(668);
+var _ColorMatrixFilter = __webpack_require__(664);
 
 Object.defineProperty(exports, 'ColorMatrixFilter', {
   enumerable: true,
@@ -74306,7 +72872,7 @@ Object.defineProperty(exports, 'ColorMatrixFilter', {
   }
 });
 
-var _AlphaFilter = __webpack_require__(666);
+var _AlphaFilter = __webpack_require__(662);
 
 Object.defineProperty(exports, 'AlphaFilter', {
   enumerable: true,
@@ -74319,7 +72885,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 672 */
+/* 668 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74421,7 +72987,7 @@ exports.default = NoiseFilter;
 //# sourceMappingURL=NoiseFilter.js.map
 
 /***/ }),
-/* 673 */
+/* 669 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -74435,15 +73001,15 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _InteractionData = __webpack_require__(301);
+var _InteractionData = __webpack_require__(300);
 
 var _InteractionData2 = _interopRequireDefault(_InteractionData);
 
-var _InteractionEvent = __webpack_require__(302);
+var _InteractionEvent = __webpack_require__(301);
 
 var _InteractionEvent2 = _interopRequireDefault(_InteractionEvent);
 
-var _InteractionTrackingData = __webpack_require__(303);
+var _InteractionTrackingData = __webpack_require__(302);
 
 var _InteractionTrackingData2 = _interopRequireDefault(_InteractionTrackingData);
 
@@ -74451,7 +73017,7 @@ var _eventemitter = __webpack_require__(43);
 
 var _eventemitter2 = _interopRequireDefault(_eventemitter);
 
-var _interactiveTarget = __webpack_require__(304);
+var _interactiveTarget = __webpack_require__(303);
 
 var _interactiveTarget2 = _interopRequireDefault(_interactiveTarget);
 
@@ -76208,7 +74774,7 @@ core.CanvasRenderer.registerPlugin('interaction', InteractionManager);
 //# sourceMappingURL=InteractionManager.js.map
 
 /***/ }),
-/* 674 */
+/* 670 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -76216,7 +74782,7 @@ core.CanvasRenderer.registerPlugin('interaction', InteractionManager);
 
 exports.__esModule = true;
 
-var _InteractionData = __webpack_require__(301);
+var _InteractionData = __webpack_require__(300);
 
 Object.defineProperty(exports, 'InteractionData', {
   enumerable: true,
@@ -76225,7 +74791,7 @@ Object.defineProperty(exports, 'InteractionData', {
   }
 });
 
-var _InteractionManager = __webpack_require__(673);
+var _InteractionManager = __webpack_require__(669);
 
 Object.defineProperty(exports, 'InteractionManager', {
   enumerable: true,
@@ -76234,7 +74800,7 @@ Object.defineProperty(exports, 'InteractionManager', {
   }
 });
 
-var _interactiveTarget = __webpack_require__(304);
+var _interactiveTarget = __webpack_require__(303);
 
 Object.defineProperty(exports, 'interactiveTarget', {
   enumerable: true,
@@ -76243,7 +74809,7 @@ Object.defineProperty(exports, 'interactiveTarget', {
   }
 });
 
-var _InteractionTrackingData = __webpack_require__(303);
+var _InteractionTrackingData = __webpack_require__(302);
 
 Object.defineProperty(exports, 'InteractionTrackingData', {
   enumerable: true,
@@ -76252,7 +74818,7 @@ Object.defineProperty(exports, 'InteractionTrackingData', {
   }
 });
 
-var _InteractionEvent = __webpack_require__(302);
+var _InteractionEvent = __webpack_require__(301);
 
 Object.defineProperty(exports, 'InteractionEvent', {
   enumerable: true,
@@ -76265,7 +74831,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 675 */
+/* 671 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -76274,7 +74840,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 exports.__esModule = true;
 exports.shared = exports.Resource = exports.textureParser = exports.getResourcePath = exports.spritesheetParser = exports.parseBitmapFontData = exports.bitmapFontParser = exports.Loader = undefined;
 
-var _bitmapFontParser = __webpack_require__(305);
+var _bitmapFontParser = __webpack_require__(304);
 
 Object.defineProperty(exports, 'bitmapFontParser', {
     enumerable: true,
@@ -76289,7 +74855,7 @@ Object.defineProperty(exports, 'parseBitmapFontData', {
     }
 });
 
-var _spritesheetParser = __webpack_require__(306);
+var _spritesheetParser = __webpack_require__(305);
 
 Object.defineProperty(exports, 'spritesheetParser', {
     enumerable: true,
@@ -76304,7 +74870,7 @@ Object.defineProperty(exports, 'getResourcePath', {
     }
 });
 
-var _textureParser = __webpack_require__(307);
+var _textureParser = __webpack_require__(306);
 
 Object.defineProperty(exports, 'textureParser', {
     enumerable: true,
@@ -76313,7 +74879,7 @@ Object.defineProperty(exports, 'textureParser', {
     }
 });
 
-var _resourceLoader = __webpack_require__(70);
+var _resourceLoader = __webpack_require__(71);
 
 Object.defineProperty(exports, 'Resource', {
     enumerable: true,
@@ -76322,11 +74888,11 @@ Object.defineProperty(exports, 'Resource', {
     }
 });
 
-var _Application = __webpack_require__(274);
+var _Application = __webpack_require__(273);
 
 var _Application2 = _interopRequireDefault(_Application);
 
-var _loader = __webpack_require__(676);
+var _loader = __webpack_require__(672);
 
 var _loader2 = _interopRequireDefault(_loader);
 
@@ -76398,7 +74964,7 @@ AppPrototype.destroy = function destroy(removeView, stageOptions) {
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 676 */
+/* 672 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -76406,25 +74972,25 @@ AppPrototype.destroy = function destroy(removeView, stageOptions) {
 
 exports.__esModule = true;
 
-var _resourceLoader = __webpack_require__(70);
+var _resourceLoader = __webpack_require__(71);
 
 var _resourceLoader2 = _interopRequireDefault(_resourceLoader);
 
-var _blob = __webpack_require__(702);
+var _blob = __webpack_require__(698);
 
 var _eventemitter = __webpack_require__(43);
 
 var _eventemitter2 = _interopRequireDefault(_eventemitter);
 
-var _textureParser = __webpack_require__(307);
+var _textureParser = __webpack_require__(306);
 
 var _textureParser2 = _interopRequireDefault(_textureParser);
 
-var _spritesheetParser = __webpack_require__(306);
+var _spritesheetParser = __webpack_require__(305);
 
 var _spritesheetParser2 = _interopRequireDefault(_spritesheetParser);
 
-var _bitmapFontParser = __webpack_require__(305);
+var _bitmapFontParser = __webpack_require__(304);
 
 var _bitmapFontParser2 = _interopRequireDefault(_bitmapFontParser);
 
@@ -76574,7 +75140,7 @@ Resource.setExtensionXhrType('fnt', Resource.XHR_RESPONSE_TYPE.DOCUMENT);
 //# sourceMappingURL=loader.js.map
 
 /***/ }),
-/* 677 */
+/* 673 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -76584,11 +75150,11 @@ exports.__esModule = true;
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _Plane2 = __webpack_require__(308);
+var _Plane2 = __webpack_require__(307);
 
 var _Plane3 = _interopRequireDefault(_Plane2);
 
-var _CanvasTinter = __webpack_require__(98);
+var _CanvasTinter = __webpack_require__(99);
 
 var _CanvasTinter2 = _interopRequireDefault(_CanvasTinter);
 
@@ -76986,7 +75552,7 @@ exports.default = NineSlicePlane;
 //# sourceMappingURL=NineSlicePlane.js.map
 
 /***/ }),
-/* 678 */
+/* 674 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -76994,7 +75560,7 @@ exports.default = NineSlicePlane;
 
 exports.__esModule = true;
 
-var _Mesh2 = __webpack_require__(69);
+var _Mesh2 = __webpack_require__(70);
 
 var _Mesh3 = _interopRequireDefault(_Mesh2);
 
@@ -77227,7 +75793,7 @@ exports.default = Rope;
 //# sourceMappingURL=Rope.js.map
 
 /***/ }),
-/* 679 */
+/* 675 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -77239,7 +75805,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _Mesh = __webpack_require__(69);
+var _Mesh = __webpack_require__(70);
 
 var _Mesh2 = _interopRequireDefault(_Mesh);
 
@@ -77518,7 +76084,7 @@ core.CanvasRenderer.registerPlugin('mesh', MeshSpriteRenderer);
 //# sourceMappingURL=CanvasMeshRenderer.js.map
 
 /***/ }),
-/* 680 */
+/* 676 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -77526,7 +76092,7 @@ core.CanvasRenderer.registerPlugin('mesh', MeshSpriteRenderer);
 
 exports.__esModule = true;
 
-var _Mesh = __webpack_require__(69);
+var _Mesh = __webpack_require__(70);
 
 Object.defineProperty(exports, 'Mesh', {
   enumerable: true,
@@ -77535,7 +76101,7 @@ Object.defineProperty(exports, 'Mesh', {
   }
 });
 
-var _MeshRenderer = __webpack_require__(681);
+var _MeshRenderer = __webpack_require__(677);
 
 Object.defineProperty(exports, 'MeshRenderer', {
   enumerable: true,
@@ -77544,7 +76110,7 @@ Object.defineProperty(exports, 'MeshRenderer', {
   }
 });
 
-var _CanvasMeshRenderer = __webpack_require__(679);
+var _CanvasMeshRenderer = __webpack_require__(675);
 
 Object.defineProperty(exports, 'CanvasMeshRenderer', {
   enumerable: true,
@@ -77553,7 +76119,7 @@ Object.defineProperty(exports, 'CanvasMeshRenderer', {
   }
 });
 
-var _Plane = __webpack_require__(308);
+var _Plane = __webpack_require__(307);
 
 Object.defineProperty(exports, 'Plane', {
   enumerable: true,
@@ -77562,7 +76128,7 @@ Object.defineProperty(exports, 'Plane', {
   }
 });
 
-var _NineSlicePlane = __webpack_require__(677);
+var _NineSlicePlane = __webpack_require__(673);
 
 Object.defineProperty(exports, 'NineSlicePlane', {
   enumerable: true,
@@ -77571,7 +76137,7 @@ Object.defineProperty(exports, 'NineSlicePlane', {
   }
 });
 
-var _Rope = __webpack_require__(678);
+var _Rope = __webpack_require__(674);
 
 Object.defineProperty(exports, 'Rope', {
   enumerable: true,
@@ -77584,7 +76150,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 681 */
+/* 677 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -77600,7 +76166,7 @@ var _pixiGlCore = __webpack_require__(18);
 
 var _pixiGlCore2 = _interopRequireDefault(_pixiGlCore);
 
-var _Mesh = __webpack_require__(69);
+var _Mesh = __webpack_require__(70);
 
 var _Mesh2 = _interopRequireDefault(_Mesh);
 
@@ -77744,7 +76310,7 @@ core.WebGLRenderer.registerPlugin('mesh', MeshRenderer);
 //# sourceMappingURL=MeshRenderer.js.map
 
 /***/ }),
-/* 682 */
+/* 678 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78139,7 +76705,7 @@ exports.default = ParticleContainer;
 //# sourceMappingURL=ParticleContainer.js.map
 
 /***/ }),
-/* 683 */
+/* 679 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78147,7 +76713,7 @@ exports.default = ParticleContainer;
 
 exports.__esModule = true;
 
-var _ParticleContainer = __webpack_require__(682);
+var _ParticleContainer = __webpack_require__(678);
 
 Object.defineProperty(exports, 'ParticleContainer', {
   enumerable: true,
@@ -78156,7 +76722,7 @@ Object.defineProperty(exports, 'ParticleContainer', {
   }
 });
 
-var _ParticleRenderer = __webpack_require__(685);
+var _ParticleRenderer = __webpack_require__(681);
 
 Object.defineProperty(exports, 'ParticleRenderer', {
   enumerable: true,
@@ -78169,7 +76735,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 684 */
+/* 680 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78181,7 +76747,7 @@ var _pixiGlCore = __webpack_require__(18);
 
 var _pixiGlCore2 = _interopRequireDefault(_pixiGlCore);
 
-var _createIndicesForQuads = __webpack_require__(156);
+var _createIndicesForQuads = __webpack_require__(154);
 
 var _createIndicesForQuads2 = _interopRequireDefault(_createIndicesForQuads);
 
@@ -78423,7 +76989,7 @@ exports.default = ParticleBuffer;
 //# sourceMappingURL=ParticleBuffer.js.map
 
 /***/ }),
-/* 685 */
+/* 681 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78435,11 +77001,11 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _ParticleShader = __webpack_require__(686);
+var _ParticleShader = __webpack_require__(682);
 
 var _ParticleShader2 = _interopRequireDefault(_ParticleShader);
 
-var _ParticleBuffer = __webpack_require__(684);
+var _ParticleBuffer = __webpack_require__(680);
 
 var _ParticleBuffer2 = _interopRequireDefault(_ParticleBuffer);
 
@@ -78909,7 +77475,7 @@ core.WebGLRenderer.registerPlugin('particle', ParticleRenderer);
 //# sourceMappingURL=ParticleRenderer.js.map
 
 /***/ }),
-/* 686 */
+/* 682 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78957,7 +77523,7 @@ exports.default = ParticleShader;
 //# sourceMappingURL=ParticleShader.js.map
 
 /***/ }),
-/* 687 */
+/* 683 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78980,7 +77546,7 @@ if (!Math.sign) {
 //# sourceMappingURL=Math.sign.js.map
 
 /***/ }),
-/* 688 */
+/* 684 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -78997,13 +77563,13 @@ if (!Number.isInteger) {
 //# sourceMappingURL=Number.isInteger.js.map
 
 /***/ }),
-/* 689 */
+/* 685 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var _objectAssign = __webpack_require__(604);
+var _objectAssign = __webpack_require__(600);
 
 var _objectAssign2 = _interopRequireDefault(_objectAssign);
 
@@ -79017,19 +77583,19 @@ if (!Object.assign) {
 //# sourceMappingURL=Object.assign.js.map
 
 /***/ }),
-/* 690 */
+/* 686 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-__webpack_require__(689);
-
-__webpack_require__(691);
+__webpack_require__(685);
 
 __webpack_require__(687);
 
-__webpack_require__(688);
+__webpack_require__(683);
+
+__webpack_require__(684);
 
 if (!window.ArrayBuffer) {
     window.ArrayBuffer = Array;
@@ -79049,7 +77615,7 @@ if (!window.Uint16Array) {
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 691 */
+/* 687 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -79130,7 +77696,7 @@ if (!global.cancelAnimationFrame) {
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
 
 /***/ }),
-/* 692 */
+/* 688 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -79142,7 +77708,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _BasePrepare2 = __webpack_require__(157);
+var _BasePrepare2 = __webpack_require__(155);
 
 var _BasePrepare3 = _interopRequireDefault(_BasePrepare2);
 
@@ -79255,7 +77821,7 @@ core.CanvasRenderer.registerPlugin('prepare', CanvasPrepare);
 //# sourceMappingURL=CanvasPrepare.js.map
 
 /***/ }),
-/* 693 */
+/* 689 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -79263,7 +77829,7 @@ core.CanvasRenderer.registerPlugin('prepare', CanvasPrepare);
 
 exports.__esModule = true;
 
-var _WebGLPrepare = __webpack_require__(695);
+var _WebGLPrepare = __webpack_require__(691);
 
 Object.defineProperty(exports, 'webgl', {
   enumerable: true,
@@ -79272,7 +77838,7 @@ Object.defineProperty(exports, 'webgl', {
   }
 });
 
-var _CanvasPrepare = __webpack_require__(692);
+var _CanvasPrepare = __webpack_require__(688);
 
 Object.defineProperty(exports, 'canvas', {
   enumerable: true,
@@ -79281,7 +77847,7 @@ Object.defineProperty(exports, 'canvas', {
   }
 });
 
-var _BasePrepare = __webpack_require__(157);
+var _BasePrepare = __webpack_require__(155);
 
 Object.defineProperty(exports, 'BasePrepare', {
   enumerable: true,
@@ -79290,7 +77856,7 @@ Object.defineProperty(exports, 'BasePrepare', {
   }
 });
 
-var _CountLimiter = __webpack_require__(309);
+var _CountLimiter = __webpack_require__(308);
 
 Object.defineProperty(exports, 'CountLimiter', {
   enumerable: true,
@@ -79299,7 +77865,7 @@ Object.defineProperty(exports, 'CountLimiter', {
   }
 });
 
-var _TimeLimiter = __webpack_require__(694);
+var _TimeLimiter = __webpack_require__(690);
 
 Object.defineProperty(exports, 'TimeLimiter', {
   enumerable: true,
@@ -79312,7 +77878,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 //# sourceMappingURL=index.js.map
 
 /***/ }),
-/* 694 */
+/* 690 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -79375,7 +77941,7 @@ exports.default = TimeLimiter;
 //# sourceMappingURL=TimeLimiter.js.map
 
 /***/ }),
-/* 695 */
+/* 691 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -79387,7 +77953,7 @@ var _core = __webpack_require__(4);
 
 var core = _interopRequireWildcard(_core);
 
-var _BasePrepare2 = __webpack_require__(157);
+var _BasePrepare2 = __webpack_require__(155);
 
 var _BasePrepare3 = _interopRequireDefault(_BasePrepare2);
 
@@ -79502,7 +78068,7 @@ core.WebGLRenderer.registerPlugin('prepare', WebGLPrepare);
 //# sourceMappingURL=WebGLPrepare.js.map
 
 /***/ }),
-/* 696 */
+/* 692 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(module, global) {var __WEBPACK_AMD_DEFINE_RESULT__;/*! https://mths.be/punycode v1.4.1 by @mathias */
@@ -80041,7 +78607,7 @@ core.WebGLRenderer.registerPlugin('prepare', WebGLPrepare);
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(100)(module), __webpack_require__(34)))
 
 /***/ }),
-/* 697 */
+/* 693 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -80132,7 +78698,7 @@ var isArray = Array.isArray || function (xs) {
 
 
 /***/ }),
-/* 698 */
+/* 694 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -80224,18 +78790,18 @@ var objectKeys = Object.keys || function (obj) {
 
 
 /***/ }),
-/* 699 */
+/* 695 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-exports.decode = exports.parse = __webpack_require__(697);
-exports.encode = exports.stringify = __webpack_require__(698);
+exports.decode = exports.parse = __webpack_require__(693);
+exports.encode = exports.stringify = __webpack_require__(694);
 
 
 /***/ }),
-/* 700 */
+/* 696 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -80269,7 +78835,7 @@ module.exports = function removeItems (arr, startIdx, removeCount) {
 
 
 /***/ }),
-/* 701 */
+/* 697 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -80282,19 +78848,19 @@ var _typeof = typeof Symbol === "function" && typeof Symbol.iterator === "symbol
 
 var _createClass = function () { function defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } } return function (Constructor, protoProps, staticProps) { if (protoProps) defineProperties(Constructor.prototype, protoProps); if (staticProps) defineProperties(Constructor, staticProps); return Constructor; }; }();
 
-var _miniSignals = __webpack_require__(262);
+var _miniSignals = __webpack_require__(261);
 
 var _miniSignals2 = _interopRequireDefault(_miniSignals);
 
-var _parseUri = __webpack_require__(263);
+var _parseUri = __webpack_require__(262);
 
 var _parseUri2 = _interopRequireDefault(_parseUri);
 
-var _async = __webpack_require__(310);
+var _async = __webpack_require__(309);
 
 var async = _interopRequireWildcard(_async);
 
-var _Resource = __webpack_require__(159);
+var _Resource = __webpack_require__(157);
 
 function _interopRequireWildcard(obj) { if (obj && obj.__esModule) { return obj; } else { var newObj = {}; if (obj != null) { for (var key in obj) { if (Object.prototype.hasOwnProperty.call(obj, key)) newObj[key] = obj[key]; } } newObj.default = obj; return newObj; } }
 
@@ -81035,7 +79601,7 @@ Loader.use = function LoaderUseStatic(fn) {
 //# sourceMappingURL=Loader.js.map
 
 /***/ }),
-/* 702 */
+/* 698 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -81044,9 +79610,9 @@ Loader.use = function LoaderUseStatic(fn) {
 exports.__esModule = true;
 exports.blobMiddlewareFactory = blobMiddlewareFactory;
 
-var _Resource = __webpack_require__(159);
+var _Resource = __webpack_require__(157);
 
-var _b = __webpack_require__(311);
+var _b = __webpack_require__(310);
 
 var Url = window.URL || window.webkitURL;
 
@@ -81113,7 +79679,7 @@ function blobMiddlewareFactory() {
 //# sourceMappingURL=blob.js.map
 
 /***/ }),
-/* 703 */
+/* 699 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global, process) {(function (global, undefined) {
@@ -81303,10 +79869,10 @@ function blobMiddlewareFactory() {
     attachTo.clearImmediate = clearImmediate;
 }(typeof self === "undefined" ? typeof global === "undefined" ? this : global : self));
 
-/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34), __webpack_require__(158)))
+/* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34), __webpack_require__(156)))
 
 /***/ }),
-/* 704 */
+/* 700 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* WEBPACK VAR INJECTION */(function(global) {var scope = (typeof global !== "undefined" && global) ||
@@ -81362,7 +79928,7 @@ exports._unrefActive = exports.active = function(item) {
 };
 
 // setimmediate attaches itself to the global object
-__webpack_require__(703);
+__webpack_require__(699);
 // On some exotic environments, it's not clear which object `setimmediate` was
 // able to install onto.  Search each possibility in the same order as the
 // `setimmediate` library.
@@ -81376,7 +79942,957 @@ exports.clearImmediate = (typeof self !== "undefined" && self.clearImmediate) ||
 /* WEBPACK VAR INJECTION */}.call(exports, __webpack_require__(34)))
 
 /***/ }),
+/* 701 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+Object.defineProperty(__webpack_exports__, "__esModule", { value: true });
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0__src_modules_Game__ = __webpack_require__(313);
+
+document.addEventListener("DOMContentLoaded", () => {
+    const game = new __WEBPACK_IMPORTED_MODULE_0__src_modules_Game__["a" /* default */]({
+        spritesheet: "sprites.json",
+    });
+    game.load();
+}, false);
+
+
+/***/ }),
+/* 702 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony export (immutable) */ __webpack_exports__["b"] = parseLevelQueryString;
+/* harmony export (immutable) */ __webpack_exports__["a"] = urlContainsLevelData;
+// Level creator utility functions
+const urlQueryString = new URLSearchParams(window.location.search);
+function parseQueryParamAsInt(param) {
+    return parseInt(urlQueryString.get(param) || "0", 10);
+}
+function parseLevelQueryString() {
+    return {
+        id: -1,
+        title: urlQueryString.get("title") || "Generated Level",
+        waves: parseQueryParamAsInt("waves") || 1,
+        ducks: parseQueryParamAsInt("ducks") || 1,
+        pointsPerDuck: parseQueryParamAsInt("points") || 100,
+        speed: parseQueryParamAsInt("speed") || 8,
+        bullets: parseQueryParamAsInt("bullets") || 100,
+        radius: parseQueryParamAsInt("radius") || 60,
+        time: parseQueryParamAsInt("time") || 30,
+    };
+}
+function urlContainsLevelData() {
+    return window.location.href.indexOf("?") !== -1;
+}
+
+
+/***/ }),
+/* 703 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_gsap__ = __webpack_require__(167);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_util__ = __webpack_require__(260);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_util___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash_util__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_object__ = __webpack_require__(141);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_object___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash_object__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3__Sound__ = __webpack_require__(159);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__Character__ = __webpack_require__(311);
+
+
+
+
+
+class Dog extends __WEBPACK_IMPORTED_MODULE_4__Character__["a" /* default */] {
+    /**
+     * Dog Constructor
+     * @param options Configuration options
+     */
+    constructor(options) {
+        const states = [
+            {
+                name: "double",
+                animationSpeed: 0.1,
+            },
+            {
+                name: "single",
+                animationSpeed: 0.1,
+            },
+            {
+                name: "find",
+                animationSpeed: 0.1,
+            },
+            {
+                name: "jump",
+                animationSpeed: 0.1,
+                loop: false,
+            },
+            {
+                name: "laugh",
+                animationSpeed: 0.1,
+            },
+            {
+                name: "sniff",
+                animationSpeed: 0.1,
+            },
+        ];
+        super("dog", options.spritesheet, states);
+        this.toRetrieve = 0;
+        this.maxRetrieve = 3;
+        this.anchor.set(0.5, 0);
+        this.options = options;
+        this.sniffSoundId = null;
+    }
+    /**
+     * sniff
+     * @param opts Sniff animation options
+     */
+    sniff(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_object__["assign"])({
+            startPoint: this.position,
+            endPoint: this.position,
+            onStart: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+            onComplete: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+        }, opts);
+        this.sit({
+            point: options.startPoint,
+            pre: () => {
+                this.visible = false;
+            },
+        });
+        this.timeline.to(this.position, 2, {
+            x: options.endPoint.x,
+            y: options.endPoint.y,
+            ease: "Linear.easeNone",
+            onStart: () => {
+                this.visible = true;
+                this.parent.setChildIndex(this, this.parent.children.length - 1);
+                this.state = "sniff";
+                this.sniffSoundId = __WEBPACK_IMPORTED_MODULE_3__Sound__["a" /* default */].play("sniff");
+                options.onStart();
+            },
+            onComplete: () => {
+                __WEBPACK_IMPORTED_MODULE_3__Sound__["a" /* default */].stop(this.sniffSoundId);
+                options.onComplete();
+            },
+        });
+        return this;
+    }
+    /**
+     * upDownTween
+     * @param opts Up/down animation options
+     */
+    upDownTween(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_object__["assign"])({
+            startPoint: this.options.downPoint || this.position,
+            endPoint: this.options.upPoint || this.position,
+            onStart: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+            onComplete: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+        }, opts);
+        this.sit({
+            point: options.startPoint,
+        });
+        this.timeline.add(__WEBPACK_IMPORTED_MODULE_0_gsap__["b" /* TweenMax */].to(this.position, 0.4, {
+            y: options.endPoint.y,
+            yoyo: true,
+            repeat: 1,
+            repeatDelay: 0.5,
+            ease: "Linear.easeNone",
+            onStart: () => {
+                this.visible = true;
+                options.onStart.call(this);
+            },
+            onComplete: options.onComplete,
+        }));
+        return this;
+    }
+    /**
+     * find
+     * @param opts Find animation options
+     */
+    find(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_object__["assign"])({
+            onStart: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+            onComplete: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+        }, opts);
+        this.timeline.add(() => {
+            __WEBPACK_IMPORTED_MODULE_3__Sound__["a" /* default */].play("barkDucks");
+            this.state = "find";
+            options.onStart();
+        });
+        this.timeline.add(__WEBPACK_IMPORTED_MODULE_0_gsap__["b" /* TweenMax */].to(this.position, 0.2, {
+            y: "-=100",
+            ease: "Strong.easeOut",
+            delay: 0.4,
+            onStart: () => {
+                this.state = "jump";
+            },
+            onComplete: () => {
+                this.visible = false;
+                options.onComplete();
+            },
+        }));
+        return this;
+    }
+    /**
+     * sit
+     * @param opts Sit options
+     */
+    sit(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_object__["assign"])({
+            point: this.position,
+            onStart: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+            onComplete: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+            pre: __WEBPACK_IMPORTED_MODULE_1_lodash_util__["noop"],
+        }, opts);
+        this.timeline.add(() => {
+            if (options.pre) {
+                options.pre();
+            }
+            options.onStart();
+            this.position.set(options.point.x, options.point.y);
+            options.onComplete();
+        });
+        return this;
+    }
+    /**
+     * retrieve
+     */
+    retrieve() {
+        // To avoid ridiculous chains of animations that last forever we can limit this a bit
+        if (this.toRetrieve + 1 >= this.maxRetrieve) {
+            return this;
+        }
+        this.toRetrieve++;
+        this.upDownTween({
+            onStart: () => {
+                if (this.toRetrieve >= 2) {
+                    this.state = "double";
+                    this.toRetrieve -= 2;
+                }
+                else if (this.toRetrieve === 1) {
+                    this.state = "single";
+                    this.toRetrieve -= 1;
+                }
+            },
+        });
+        return this;
+    }
+    /**
+     * laugh
+     */
+    laugh() {
+        this.toRetrieve = 0;
+        this.upDownTween({
+            onStart: () => {
+                this.state = "laugh";
+                __WEBPACK_IMPORTED_MODULE_3__Sound__["a" /* default */].play("laugh");
+            },
+        });
+        return this;
+    }
+    /**
+     * isActive
+     */
+    isActive() {
+        return super.isActive() && this.toRetrieve > 0;
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Dog);
+
+
+/***/ }),
+/* 704 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash_number__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_lodash_number___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_lodash_number__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_object__ = __webpack_require__(141);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_object___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash_object__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_util__ = __webpack_require__(260);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_util___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash_util__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_pixi_js__ = __webpack_require__(69);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_pixi_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_pixi_js__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4__libs_utils__ = __webpack_require__(158);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__Character__ = __webpack_require__(311);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__Sound__ = __webpack_require__(159);
+
+
+
+
+
+
+
+const DEATH_ANIMATION_SECONDS = 0.6;
+const RANDOM_FLIGHT_DELTA = 300;
+class Duck extends __WEBPACK_IMPORTED_MODULE_5__Character__["a" /* default */] {
+    /**
+     * Duck constructor
+     * Method to instantiate a new Duck character
+     * @param options Duck configuration values
+     */
+    constructor(options) {
+        const spriteId = "duck/" + options.colorProfile;
+        const states = [
+            {
+                name: "left",
+                animationSpeed: 0.18,
+            },
+            {
+                name: "right",
+                animationSpeed: 0.18,
+            },
+            {
+                name: "top-left",
+                animationSpeed: 0.18,
+            },
+            {
+                name: "top-right",
+                animationSpeed: 0.18,
+            },
+            {
+                name: "dead",
+                animationSpeed: 0.18,
+            },
+            {
+                name: "shot",
+                animationSpeed: 0.18,
+            },
+        ];
+        super(spriteId, options.spritesheet, states);
+        this.speedVal = 1;
+        this.flightAnimationMs = 2800;
+        this.alive = true;
+        this.visible = true;
+        this.options = options;
+        this.anchor.set(0.5, 0.5);
+    }
+    /**
+     * randomFlight
+     * Method that causes the duck to randomly fly around a specific region of its parent
+     * @param opts Options for the flight tween
+     */
+    randomFlight(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_1_lodash_object__["assign"])({
+            minX: 0,
+            maxX: this.options.maxX || Infinity,
+            minY: 0,
+            maxY: this.options.maxY || Infinity,
+            randomFlightDelta: this.options.randomFlightDelta || RANDOM_FLIGHT_DELTA,
+            speed: 1,
+        }, opts);
+        let distance;
+        let destination;
+        do {
+            destination = new __WEBPACK_IMPORTED_MODULE_3_pixi_js__["Point"](__webpack_require__.i(__WEBPACK_IMPORTED_MODULE_0_lodash_number__["random"])(options.minX, options.maxX), __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_0_lodash_number__["random"])(options.minY, options.maxY));
+            distance = __WEBPACK_IMPORTED_MODULE_4__libs_utils__["b" /* pointDistance */](this.position, destination);
+        } while (distance < options.randomFlightDelta);
+        this.flyTo({
+            point: destination,
+            speed: options.speed,
+            onComplete: this.randomFlight.bind(this, options),
+        });
+    }
+    /**
+     * flyTo
+     * Method that adds an animation to the ducks timeline for flying to a specified point
+     * @param opts Flight options
+     */
+    flyTo(opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_1_lodash_object__["assign"])({
+            point: this.position,
+            speed: this.speed,
+            onStart: __WEBPACK_IMPORTED_MODULE_2_lodash_util__["noop"],
+            onComplete: __WEBPACK_IMPORTED_MODULE_2_lodash_util__["noop"],
+        }, opts);
+        this.speed = options.speed;
+        const direction = __WEBPACK_IMPORTED_MODULE_4__libs_utils__["c" /* directionOfTravel */](this.position, options.point);
+        const tweenSeconds = (this.flightAnimationMs + __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_0_lodash_number__["random"])(0, 300)) / 1000;
+        this.timeline.to(this.position, tweenSeconds, {
+            x: options.point.x,
+            y: options.point.y,
+            ease: "Linear.easeNone",
+            onStart: () => {
+                if (!this.alive) {
+                    this.stopAndClearTimeline();
+                }
+                this.play();
+                this.state = direction.replace("bottom", "top");
+                options.onStart();
+            },
+            onComplete: options.onComplete,
+        });
+        return this;
+    }
+    /**
+     * shot
+     * Method that animates the duck when the player shoots it
+     */
+    shot() {
+        if (!this.alive) {
+            return;
+        }
+        this.alive = false;
+        this.stopAndClearTimeline();
+        this.timeline.add(() => {
+            this.state = "shot";
+            __WEBPACK_IMPORTED_MODULE_6__Sound__["a" /* default */].play("quak", __WEBPACK_IMPORTED_MODULE_2_lodash_util__["noop"]);
+        });
+        this.timeline.to(this.position, DEATH_ANIMATION_SECONDS, {
+            y: this.options.maxY,
+            ease: "Linear.easeNone",
+            delay: 0.3,
+            onStart: () => {
+                this.state = "dead";
+            },
+            onComplete: () => {
+                __WEBPACK_IMPORTED_MODULE_6__Sound__["a" /* default */].play("thud", __WEBPACK_IMPORTED_MODULE_2_lodash_util__["noop"]);
+                this.visible = false;
+            },
+        });
+    }
+    /**
+     * isActive
+     * Helper that tells whether the duck is currently or is able to be animated.
+     * Because ducks have a complex death sequence, this method checks if a duck is visible
+     * in addition to the standard timeline animation check.
+     */
+    isActive() {
+        return this.visible || super.isActive();
+    }
+    /**
+     * speed - getter
+     * Returns the speed level, a number from 0 to 10
+     */
+    get speed() {
+        return this.speedVal;
+    }
+    /**
+     * speed - setter
+     * Method that determines how fast the duck should fly. Uses a 0-10 scale
+     * @param val A number from 0 (slow) to 10 (fast) that sets the length of the flight tween
+     */
+    set speed(val) {
+        let flightAnimationMs;
+        // Intentional fallthrough for speed calculations
+        switch (val) {
+            case 0:
+                flightAnimationMs = 3000;
+                break;
+            case 1:
+                flightAnimationMs = 2800;
+                break;
+            case 2:
+                flightAnimationMs = 2500;
+                break;
+            case 3:
+                flightAnimationMs = 2000;
+                break;
+            case 4:
+                flightAnimationMs = 1800;
+                break;
+            case 5:
+                flightAnimationMs = 1500;
+                break;
+            case 6:
+                flightAnimationMs = 1300;
+                break;
+            case 7:
+                flightAnimationMs = 1200;
+                break;
+            case 8:
+                flightAnimationMs = 800;
+                break;
+            case 9:
+                flightAnimationMs = 600;
+                break;
+            case 10:
+                flightAnimationMs = 500;
+                break;
+            default:
+                flightAnimationMs = 2800;
+        }
+        this.speedVal = val;
+        this.flightAnimationMs = flightAnimationMs;
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Duck);
+
+
+/***/ }),
 /* 705 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js__ = __webpack_require__(69);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_pixi_js__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_object__ = __webpack_require__(141);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_lodash_object___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_lodash_object__);
+
+
+/**
+ * Hud
+ * The heads up display class, or Hud is an abstraction that aids in the creation
+ * and visual updating of text boxes that display useful information to the
+ * user as they play the game.
+ *
+ * The instantiator of this class is responsible for displaying it at the proper
+ * depth in its parent container.
+ */
+class Hud extends __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Container"] {
+    constructor() {
+        super();
+        // Dynamic properties that get created by createTextBox and createTextureBasedCounter
+        this.bullets = 0;
+        this.round = 0;
+        this.ducks = 0;
+        this.bonus = 0;
+        this.hit = 0;
+        this.score = 0;
+    }
+    /**
+     * createTextBox
+     * This method defines a property key on the Hud object that when modified
+     * ensures the text box is visually updated. This is accomplished using ES6 getters
+     * and setters.
+     * @param name This name becomes a property key on the Hud object
+     * @param opts Object to convey style, location, anchor point, etc of the text box
+     */
+    createTextBox(name, opts) {
+        // set defaults, and allow them to be overwritten
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_1_lodash_object__["assign"])({
+            style: {
+                fontFamily: "Arial",
+                fontSize: "18px",
+                align: "left",
+                fill: "white",
+            },
+            location: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](0, 0),
+            anchor: {
+                x: 0.5,
+                y: 0.5,
+            },
+        }, opts);
+        this[name + "TextBox"] = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Text"]("", options.style);
+        const textBox = this[name + "TextBox"];
+        textBox.position.set(options.location.x, options.location.y);
+        textBox.anchor.set(options.anchor.x, options.anchor.y);
+        this.addChild(textBox);
+        Object.defineProperty(this, name, {
+            set: (val) => {
+                textBox.text = val;
+            },
+            get: () => {
+                return textBox.text;
+            },
+        });
+    }
+    /**
+     * createTextureBasedCounter
+     * Creates a container with sprite-based counters
+     * @param name Property name for the counter
+     * @param opts Options for the texture-based counter
+     */
+    createTextureBasedCounter(name, opts) {
+        const options = __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_1_lodash_object__["assign"])({
+            texture: "",
+            spritesheet: "",
+            location: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](0, 0),
+        }, opts);
+        this[name + "Container"] = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Container"]();
+        const container = this[name + "Container"];
+        container.position.set(options.location.x, options.location.y);
+        this.addChild(container);
+        Object.defineProperty(this, name, {
+            set: (val) => {
+                const gameTextures = __WEBPACK_IMPORTED_MODULE_0_pixi_js__["loader"].resources[options.spritesheet].textures;
+                const texture = gameTextures[options.texture];
+                const childCount = container.children.length;
+                if (options.max && val > options.max) {
+                    val = options.max;
+                }
+                if (childCount < val) {
+                    for (let i = childCount; i < val; i++) {
+                        const item = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["extras"].AnimatedSprite([texture]);
+                        let yPos = 0;
+                        let xPosDelta = i;
+                        if (options.rowMax && options.rowMax < val) {
+                            yPos = item.height * Math.floor(i / options.rowMax);
+                            xPosDelta = i % options.rowMax;
+                        }
+                        item.position.set(item.width * xPosDelta, yPos);
+                        container.addChild(item);
+                    }
+                }
+                else if (val !== childCount) {
+                    container.removeChildren(val, childCount);
+                }
+            },
+        });
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Hud);
+
+
+/***/ }),
+/* 706 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js__ = __webpack_require__(69);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_0_pixi_js___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_0_pixi_js__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_bluebird__ = __webpack_require__(314);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_1_bluebird___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_1_bluebird__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_collection__ = __webpack_require__(240);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_2_lodash_collection___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_lodash_function__ = __webpack_require__(485);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_3_lodash_function___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_3_lodash_function__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_lodash_number__ = __webpack_require__(251);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_4_lodash_number___default = __webpack_require__.n(__WEBPACK_IMPORTED_MODULE_4_lodash_number__);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_5__libs_utils__ = __webpack_require__(158);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_6__Duck__ = __webpack_require__(704);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_7__Dog__ = __webpack_require__(703);
+/* harmony import */ var __WEBPACK_IMPORTED_MODULE_8__Hud__ = __webpack_require__(705);
+
+
+
+
+
+
+
+
+
+const MAX_X = 800;
+const MAX_Y = 600;
+const DUCK_POINTS = {
+    ORIGIN: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y),
+};
+const DOG_POINTS = {
+    DOWN: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y),
+    UP: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y - 230),
+    SNIFF_START: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](0, MAX_Y - 130),
+    SNIFF_END: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y - 130),
+};
+const HUD_LOCATIONS = {
+    SCORE: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 10, 10),
+    WAVE_STATUS: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 11, MAX_Y - 30),
+    LEVEL_CREATOR_LINK: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 11, MAX_Y - 10),
+    FULL_SCREEN_LINK: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 130, MAX_Y - 10),
+    PAUSE_LINK: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 318, MAX_Y - 10),
+    MUTE_LINK: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X - 236, MAX_Y - 10),
+    GAME_STATUS: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y * 0.45),
+    REPLAY_BUTTON: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, MAX_Y * 0.56),
+    BULLET_STATUS: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](10, 10),
+    DEAD_DUCK_STATUS: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](10, MAX_Y * 0.91),
+    MISSED_DUCK_STATUS: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](10, MAX_Y * 0.95),
+};
+const FLASH_MS = 60;
+const FLASH_SCREEN = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Graphics"]();
+FLASH_SCREEN.beginFill(0xffffff);
+FLASH_SCREEN.drawRect(0, 0, MAX_X, MAX_Y);
+FLASH_SCREEN.endFill();
+FLASH_SCREEN.position.x = 0;
+FLASH_SCREEN.position.y = 0;
+class Stage extends __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Container"] {
+    /**
+     * Stage Constructor
+     * Container for the game
+     * @param opts Stage options
+     */
+    constructor(opts) {
+        super();
+        this.locked = false;
+        this.spritesheet = opts.spritesheet;
+        this.interactive = true;
+        this.ducks = [];
+        this.dog = new __WEBPACK_IMPORTED_MODULE_7__Dog__["a" /* default */]({
+            spritesheet: opts.spritesheet,
+            downPoint: DOG_POINTS.DOWN,
+            upPoint: DOG_POINTS.UP,
+        });
+        this.dog.visible = false;
+        this.flashScreen = FLASH_SCREEN;
+        this.flashScreen.visible = false;
+        this.hud = new __WEBPACK_IMPORTED_MODULE_8__Hud__["a" /* default */]();
+        this._setStage();
+        this.scaleToWindow();
+    }
+    static scoreBoxLocation() {
+        return HUD_LOCATIONS.SCORE;
+    }
+    static waveStatusBoxLocation() {
+        return HUD_LOCATIONS.WAVE_STATUS;
+    }
+    static gameStatusBoxLocation() {
+        return HUD_LOCATIONS.GAME_STATUS;
+    }
+    static pauseLinkBoxLocation() {
+        return HUD_LOCATIONS.PAUSE_LINK;
+    }
+    static muteLinkBoxLocation() {
+        return HUD_LOCATIONS.MUTE_LINK;
+    }
+    static fullscreenLinkBoxLocation() {
+        return HUD_LOCATIONS.FULL_SCREEN_LINK;
+    }
+    static levelCreatorLinkBoxLocation() {
+        return HUD_LOCATIONS.LEVEL_CREATOR_LINK;
+    }
+    static replayButtonLocation() {
+        return HUD_LOCATIONS.REPLAY_BUTTON;
+    }
+    static bulletStatusBoxLocation() {
+        return HUD_LOCATIONS.BULLET_STATUS;
+    }
+    static deadDuckStatusBoxLocation() {
+        return HUD_LOCATIONS.DEAD_DUCK_STATUS;
+    }
+    static missedDuckStatusBoxLocation() {
+        return HUD_LOCATIONS.MISSED_DUCK_STATUS;
+    }
+    pause() {
+        this.dog.timeline.pause();
+        this.ducks.forEach((duck) => {
+            duck.timeline.pause();
+        });
+    }
+    resume() {
+        this.dog.timeline.play();
+        this.ducks.forEach((duck) => {
+            duck.timeline.play();
+        });
+    }
+    /**
+     * scaleToWindow
+     * Helper method that scales the stage container to the window size
+     */
+    scaleToWindow() {
+        this.scale.set(window.innerWidth / MAX_X, window.innerHeight / MAX_Y);
+    }
+    /**
+     * _setStage
+     * Private method that adds all of the main pieces to the scene
+     */
+    _setStage() {
+        const background = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["extras"].AnimatedSprite([
+            __WEBPACK_IMPORTED_MODULE_0_pixi_js__["loader"].resources[this.spritesheet].textures["scene/back/0.png"],
+        ]);
+        background.position.set(0, 0);
+        const tree = new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["extras"].AnimatedSprite([
+            __WEBPACK_IMPORTED_MODULE_0_pixi_js__["loader"].resources[this.spritesheet].textures["scene/tree/0.png"],
+        ]);
+        tree.position.set(100, 237);
+        this.addChild(tree);
+        this.addChild(background);
+        this.addChild(this.dog);
+        this.addChild(this.flashScreen);
+        this.addChild(this.hud);
+        return this;
+    }
+    /**
+     * preLevelAnimation
+     * Helper method that runs the level intro animation with the dog and returns a promise that resolves
+     * when it's complete
+     */
+    preLevelAnimation() {
+        return new __WEBPACK_IMPORTED_MODULE_1_bluebird___default.a((resolve) => {
+            this.cleanUpDucks();
+            const sniffOpts = {
+                startPoint: DOG_POINTS.SNIFF_START,
+                endPoint: DOG_POINTS.SNIFF_END,
+            };
+            const findOpts = {
+                onComplete: () => {
+                    this.setChildIndex(this.dog, 0);
+                    resolve();
+                },
+            };
+            this.dog.sniff(sniffOpts).find(findOpts);
+        });
+    }
+    /**
+     * addDucks
+     * Helper method that adds ducks to the container and causes them to fly around randomly
+     * @param numDucks How many ducks to add to the stage
+     * @param speed Value from 0 (slow) to 10 (fast) that determines how fast the ducks will fly
+     */
+    addDucks(numDucks, speed) {
+        for (let i = 0; i < numDucks; i++) {
+            const duckColor = i % 2 === 0 ? "red" : "black";
+            const newDuck = new __WEBPACK_IMPORTED_MODULE_6__Duck__["a" /* default */]({
+                spritesheet: this.spritesheet,
+                colorProfile: duckColor,
+                maxX: MAX_X,
+                maxY: MAX_Y,
+            });
+            newDuck.position.set(DUCK_POINTS.ORIGIN.x, DUCK_POINTS.ORIGIN.y);
+            this.addChildAt(newDuck, 0);
+            newDuck.randomFlight({
+                speed,
+            });
+            this.ducks.push(newDuck);
+        }
+    }
+    /**
+     * shotsFired
+     * Click handler for the stage, scales the location of the click to ensure coordinate system
+     * alignment and then calculates if any of the ducks were hit and should be shot
+     * @param clickPoint Point where the container was clicked in real coordinates
+     * @param radius The "blast radius" of the player's weapon
+     * @returns The number of ducks hit with the shot
+     */
+    shotsFired(clickPoint, radius) {
+        // flash the screen
+        this.flashScreen.visible = true;
+        __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_3_lodash_function__["delay"])(() => {
+            this.flashScreen.visible = false;
+        }, FLASH_MS);
+        let ducksShot = 0;
+        for (let i = 0; i < this.ducks.length; i++) {
+            const duck = this.ducks[i];
+            const scaledClick = this.getScaledClickLocation(clickPoint);
+            if (duck["alive"] &&
+                __WEBPACK_IMPORTED_MODULE_5__libs_utils__["b" /* pointDistance */](duck.position, scaledClick) < radius) {
+                ducksShot++;
+                duck.shot();
+                duck.timeline.add(() => {
+                    if (!this.isLocked()) {
+                        this.dog.retrieve();
+                    }
+                });
+            }
+        }
+        return ducksShot;
+    }
+    clickedReplay(clickPoint) {
+        // this link is in the middle of the page, general radius search is sufficient here
+        return (__WEBPACK_IMPORTED_MODULE_5__libs_utils__["b" /* pointDistance */](this.getScaledClickLocation(clickPoint), HUD_LOCATIONS.REPLAY_BUTTON) < 200);
+    }
+    clickedLevelCreatorLink(clickPoint) {
+        const scaledClickPoint = this.getScaledClickLocation(clickPoint);
+        // with this link we have a very narrow hit box, radius search is not appropriate
+        return (__webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.x, HUD_LOCATIONS.LEVEL_CREATOR_LINK.x - 110, HUD_LOCATIONS.LEVEL_CREATOR_LINK.x) &&
+            __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.y, HUD_LOCATIONS.LEVEL_CREATOR_LINK.y - 30, HUD_LOCATIONS.LEVEL_CREATOR_LINK.y + 10));
+    }
+    clickedPauseLink(clickPoint) {
+        const scaledClickPoint = this.getScaledClickLocation(clickPoint);
+        return (__webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.x, HUD_LOCATIONS.PAUSE_LINK.x - 110, HUD_LOCATIONS.PAUSE_LINK.x) &&
+            __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.y, HUD_LOCATIONS.PAUSE_LINK.y - 30, HUD_LOCATIONS.PAUSE_LINK.y + 10));
+    }
+    clickedFullscreenLink(clickPoint) {
+        const scaledClickPoint = this.getScaledClickLocation(clickPoint);
+        return (__webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.x, HUD_LOCATIONS.FULL_SCREEN_LINK.x - 110, HUD_LOCATIONS.FULL_SCREEN_LINK.x) &&
+            __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.y, HUD_LOCATIONS.FULL_SCREEN_LINK.y - 30, HUD_LOCATIONS.FULL_SCREEN_LINK.y + 10));
+    }
+    clickedMuteLink(clickPoint) {
+        const scaledClickPoint = this.getScaledClickLocation(clickPoint);
+        return (__webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.x, HUD_LOCATIONS.MUTE_LINK.x - 110, HUD_LOCATIONS.MUTE_LINK.x) &&
+            __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_4_lodash_number__["inRange"])(scaledClickPoint.y, HUD_LOCATIONS.MUTE_LINK.y - 30, HUD_LOCATIONS.MUTE_LINK.y + 10));
+    }
+    getScaledClickLocation(clickPoint) {
+        const scale = this.scale;
+        return {
+            x: clickPoint.x / scale.x,
+            y: clickPoint.y / scale.y,
+        };
+    }
+    /**
+     * flyAway
+     * Helper method that causes the sky to change color and the ducks to fly away
+     * @returns Promise resolved when all the ducks have flown away
+     */
+    flyAway() {
+        this.dog.stopAndClearTimeline();
+        this.dog.laugh();
+        this.lock();
+        const duckPromises = [];
+        for (let i = 0; i < this.ducks.length; i++) {
+            const duck = this.ducks[i];
+            if (duck["alive"]) {
+                duckPromises.push(new __WEBPACK_IMPORTED_MODULE_1_bluebird___default.a((resolve) => {
+                    duck.stopAndClearTimeline();
+                    duck.flyTo({
+                        point: new __WEBPACK_IMPORTED_MODULE_0_pixi_js__["Point"](MAX_X / 2, -500),
+                        onComplete: resolve,
+                    });
+                }));
+            }
+        }
+        return __WEBPACK_IMPORTED_MODULE_1_bluebird___default.a.all(duckPromises)
+            .then(() => this.cleanUpDucks())
+            .then(() => this.unlock());
+    }
+    /**
+     * cleanUpDucks
+     * Helper that removes all ducks from the container and object
+     */
+    cleanUpDucks() {
+        for (let i = 0; i < this.ducks.length; i++) {
+            this.removeChild(this.ducks[i]);
+        }
+        this.ducks = [];
+    }
+    /**
+     * ducksAlive
+     * Helper that returns a boolean value depending on whether or not ducks are alive
+     */
+    ducksAlive() {
+        return __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__["some"])(this.ducks, (duck) => {
+            return duck["alive"];
+        });
+    }
+    /**
+     * ducksActive
+     * Helper that returns a boolean value depending on whether or not ducks are animating
+     */
+    ducksActive() {
+        return __webpack_require__.i(__WEBPACK_IMPORTED_MODULE_2_lodash_collection__["some"])(this.ducks, (duck) => {
+            return duck.isActive();
+        });
+    }
+    /**
+     * dogActive
+     * Helper proxy method that returns a boolean depending on whether the dog is animating
+     */
+    dogActive() {
+        return this.dog.isActive();
+    }
+    /**
+     * isActive
+     * High level helper to determine if things are animating on the stage
+     */
+    isActive() {
+        return this.dogActive() || this.ducksAlive() || this.ducksActive();
+    }
+    /**
+     * lock
+     * Lock the stage to prevent new animations from being added to timelines
+     */
+    lock() {
+        this.locked = true;
+    }
+    /**
+     * unlock
+     * Unlock the stage so that new animations can be added to timelines
+     */
+    unlock() {
+        this.locked = false;
+    }
+    /**
+     * isLocked
+     * Helper to tell if the stage is locked to new animations or not
+     */
+    isLocked() {
+        return this.locked;
+    }
+}
+/* harmony default export */ __webpack_exports__["a"] = (Stage);
+
+
+/***/ }),
+/* 707 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -81399,7 +80915,7 @@ module.exports = {
 
 
 /***/ }),
-/* 706 */
+/* 708 */
 /***/ (function(module, exports) {
 
 module.exports = function(originalModule) {
